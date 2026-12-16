@@ -72,8 +72,8 @@ Status: In Progress
 - [x] Public GitHub repository.
 - [x] Project branding.
 - [x] Project overview.
-- [ ] Public roadmap.
-- [ ] Development changelog.
+- [x] Public roadmap.
+- [x] Development changelog.
 - [ ] Security policy.
 - [ ] Ecosystem documentation.
 - [ ] Development Report #001.

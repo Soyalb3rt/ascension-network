@@ -74,7 +74,7 @@ Status: In Progress
 - [x] Project overview.
 - [x] Public roadmap.
 - [x] Development changelog.
-- [ ] Security policy.
+- [x] Security policy.
 - [ ] Ecosystem documentation.
 - [ ] Development Report #001.
 - [ ] Community development announcement.

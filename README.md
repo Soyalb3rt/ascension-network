@@ -17,6 +17,11 @@ Our vision is to bridge autonomous intelligence, real-world agent utility, commu
 
 ASCENSION is designed to complement the AgenC ecosystem, making agent-powered services more accessible while building an original universe around autonomous intelligence.
 
+## Project Navigation
+
+- [Development Roadmap](ROADMAP.md)
+- [AgenC Marketplace](https://agenc.ag/browse)
+
 ## Core Pillars
 
 ### 01 // Crypto Intelligence

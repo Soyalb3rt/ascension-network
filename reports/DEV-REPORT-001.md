@@ -1,4 +1,4 @@
-![ASCENSION Network](../media/branding/ascension-banner.jpg)
+![ASCENSION Development Report 001](../media/reports/development-report-001.jpg)
 
 # ASCENSION // DEVELOPMENT REPORT #001
 

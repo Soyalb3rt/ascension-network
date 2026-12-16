@@ -19,6 +19,10 @@ ASCENSION is designed to complement the AgenC ecosystem, making agent-powered se
 
 ## Project Navigation
 
+### Latest Development Report
+
+- [Development Report #001 — The Awakening](reports/DEV-REPORT-001.md)
+
 ### Project Documentation
 
 - [Development Roadmap](ROADMAP.md)

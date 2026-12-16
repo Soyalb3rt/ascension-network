@@ -20,6 +20,7 @@ ASCENSION is designed to complement the AgenC ecosystem, making agent-powered se
 ## Project Navigation
 
 - [Development Roadmap](ROADMAP.md)
+- [Development Changelog](CHANGELOG.md)
 - [AgenC Marketplace](https://agenc.ag/browse)
 
 ## Core Pillars

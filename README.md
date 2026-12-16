@@ -19,9 +19,21 @@ ASCENSION is designed to complement the AgenC ecosystem, making agent-powered se
 
 ## Project Navigation
 
+### Project Documentation
+
 - [Development Roadmap](ROADMAP.md)
 - [Development Changelog](CHANGELOG.md)
 - [Security Policy](SECURITY.md)
+
+### Core Divisions
+
+- [01 // Crypto Intelligence](docs/intelligence.md)
+- [02 // Agent Gateway](docs/agent-gateway.md)
+- [03 // ASCENSION RPG Universe](docs/rpg-universe.md)
+- [04 // Sustainable Economy](docs/economy.md)
+
+### Ecosystem Access
+
 - [AgenC Marketplace](https://agenc.ag/browse)
 
 ## Core Pillars

@@ -1305,10 +1305,11 @@ infrastructure.
 
 ```mermaid
 flowchart TD
-    A["SECURITY & ENVIRONMENT - COMPLETE"]
-    B["CORE INFRASTRUCTURE - COMPLETE"]
+    A["SECURITY & ENVIRONMENT — COMPLETE"]
+    B["CORE INFRASTRUCTURE — COMPLETE"]
     C["PUBLIC DEVELOPMENT HUB"]
-    D["DEVELOPMENT REPORT #002"]
+    D["DEVELOPMENT REPORT #002 — PUBLISHED"]
+    L["PUBLIC DEVELOPMENT ANNOUNCEMENT"]
     E["AGENC DESKTOP EVALUATION"]
     F["AGENC AGENT GATEWAY"]
     G["THE AWAKENING"]
@@ -1317,7 +1318,7 @@ flowchart TD
     J["ECONOMIC SECURITY ACCEPTANCE"]
     K["AUTHORIZED ECONOMIC ACTIVATION"]
 
-    A --> B --> C --> D --> E --> F --> G
+    A --> B --> C --> D --> L --> E --> F --> G
     G --> H
     H --> I --> J --> K
 
@@ -1326,9 +1327,9 @@ flowchart TD
     classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
     classDef future fill:#101014,stroke:#92949D,color:#E5D6B8,stroke-dasharray:5 5;
 
-    class A,B gold;
+    class A,B,D gold;
     class C crimson;
-    class D,E,F dark;
+    class L,E,F dark;
     class G,H,I,J,K future;
 
     linkStyle default stroke:#B49A70,stroke-width:1.5px;
@@ -1388,7 +1389,7 @@ not an official AgenC product.
 
 [![Overview](https://img.shields.io/badge/PROJECT-OVERVIEW-B49A70?style=for-the-badge&labelColor=101014)](../README.md)
 [![Roadmap](https://img.shields.io/badge/DEVELOPMENT-ROADMAP-92949D?style=for-the-badge&labelColor=101014)](../ROADMAP.md)
-[![Changelog](https://img.shields.io/badge/DEVELOPMENT-CHANGELOG-92949D?style=for-the-badge&labelColor=101014)](../CHANGELOG.md)
+[![Changelog](https://img.shields.io/badge/DEVELOPMENT-CHANGELOG-B49A70?style=for-the-badge&labelColor=101014)](../CHANGELOG.md)
 [![Security](https://img.shields.io/badge/NETWORK-SECURITY-651C2C?style=for-the-badge&labelColor=101014)](../SECURITY.md)
 
 [01 // Crypto Intelligence](intelligence.md) · [02 // Agent Gateway](agent-gateway.md) · [03 // RPG Universe](rpg-universe.md)

@@ -1,16 +1,17 @@
+
 <div align="center">
 
 <img src="media/branding/ascension-banner.jpg" width="100%" alt="ASCENSION Network">
 
 # ASCENSION // CHANGELOG
-
 ### DEVELOPMENT HISTORY & EVOLUTION
 
 *Every evolution leaves a signal.*
 
-![Version](https://img.shields.io/badge/MILESTONE-v0.1.1--alpha-B49A70?style=for-the-badge&labelColor=101014)
+![Version](https://img.shields.io/badge/MILESTONE-v0.2.0--alpha-B49A70?style=for-the-badge&labelColor=101014)
 ![Status](https://img.shields.io/badge/STATUS-ACTIVE_DEVELOPMENT-92949D?style=for-the-badge&labelColor=101014)
 ![Season](https://img.shields.io/badge/SEASON_00-AWAKENING-651C2C?style=for-the-badge&labelColor=101014)
+![Core](https://img.shields.io/badge/CORE_INFRASTRUCTURE-100%25-B49A70?style=for-the-badge&labelColor=101014)
 
 ---
 
@@ -20,12 +21,244 @@
 
 ## ◈ Development History
 
-This document tracks the development history of ASCENSION Network, including completed milestones, infrastructure improvements, new capabilities, and upcoming development priorities.
+This document tracks the evolution of ASCENSION Network through its development milestones, infrastructure improvements, implemented capabilities, and strategic objectives.
 
 | Milestone | Date | Codename |
 | :--- | :--- | :--- |
+| [v0.2.0-alpha](#020-alpha--2026-12-18) | 2026-12-18 | Core Infrastructure Closure |
 | [v0.1.1-alpha](#011-alpha--2026-12-16) | 2026-12-16 | Economic Foundation |
 | [v0.1.0-alpha](#010-alpha--2026-12-16) | 2026-12-16 | The Foundation |
+
+---
+
+## 0.2.0-alpha — 2026-12-18
+
+<div align="center">
+
+### CORE INFRASTRUCTURE CLOSURE
+
+![Milestone](https://img.shields.io/badge/MILESTONE-003-B49A70?style=for-the-badge&labelColor=101014)
+![Core](https://img.shields.io/badge/CORE_INFRASTRUCTURE-100%25-B49A70?style=for-the-badge&labelColor=101014)
+![Acceptance](https://img.shields.io/badge/PRODUCTION_ACCEPTANCE-VERIFIED-2E7D32?style=for-the-badge&labelColor=101014)
+
+*The foundation is complete. The network is evolving.*
+
+</div>
+
+The foundational infrastructure of ASCENSION Network has completed production acceptance.
+
+Alb3rT // Agent 001 has reached a verified operational baseline, establishing the foundation for future AgenC integration, expanded intelligence capabilities, and the ASCENSION universe.
+
+### Added // Network Security
+
+![Category](https://img.shields.io/badge/UPDATE-NETWORK_SECURITY-651C2C?style=flat-square&labelColor=101014)
+
+- Persistent moderation infrastructure.
+- Command permission matrices.
+- Protected operational channels.
+- Moderation case tracking.
+- Security event notifications.
+- Persistent audit records.
+- Protocol safety locks.
+- Controlled moderation execution.
+- Permission enforcement.
+
+### Added // ASCENSION Terminal
+
+![Category](https://img.shields.io/badge/UPDATE-ASCENSION_TERMINAL-B49A70?style=flat-square&labelColor=101014)
+
+- Centralized agent interface.
+- Network status information.
+- Persistent agent profiles.
+- Operational statistics.
+- Agent and network information commands.
+
+### Added // Administration
+
+![Category](https://img.shields.io/badge/UPDATE-ADMINISTRATION-B49A70?style=flat-square&labelColor=101014)
+
+- Administrative access controls.
+- Operational diagnostics.
+- Protected administrative workflows.
+- Confirmation mechanisms.
+- Maintenance safeguards.
+- Administrative recovery mechanisms.
+- Operational audit tracking.
+
+### Added // Production Integration
+
+![Category](https://img.shields.io/badge/UPDATE-PRODUCTION_INTEGRATION-B49A70?style=flat-square&labelColor=101014)
+
+| Validation Area | Status |
+| :--- | :--- |
+| Production Readiness Inspection | Completed |
+| Runtime Configuration & Security | Completed |
+| Full Application Recovery | Completed |
+| Process Supervision & Singleton | Completed |
+| Startup & Shutdown Lifecycle | Completed |
+| External Providers & Resilience | Completed |
+| End-to-End Functional Validation | Completed |
+| Persistence & Restart Recovery | Completed |
+| Final Production Acceptance | Completed |
+| Core Infrastructure Closure | Completed |
+
+### Improved // Intelligence Feed Reliability
+
+![Category](https://img.shields.io/badge/UPDATE-INTELLIGENCE_RELIABILITY-B49A70?style=flat-square&labelColor=101014)
+
+- Persistent delivery reservations.
+- Intelligence delivery tracking.
+- Transactional local delivery records.
+- Bounded delivery reconciliation.
+- Improved duplicate publication protection.
+- Historical intelligence record preservation.
+- Persistent delivery recovery.
+- Controlled restart validation.
+- Remote verification of newly tracked publications.
+
+### Improved // Runtime Lifecycle
+
+![Category](https://img.shields.io/badge/UPDATE-RUNTIME_RESILIENCE-92949D?style=flat-square&labelColor=101014)
+
+- Strengthened startup failure handling.
+- Improved partial resource cleanup.
+- Implemented idempotent shutdown.
+- Established a controlled shutdown deadline.
+- Improved asynchronous resource management.
+- Verified normal production shutdown.
+- Verified singleton enforcement.
+- Verified process supervision.
+
+### Fixed // Infrastructure Incidents
+
+| Development Area | Resolution |
+| :--- | :--- |
+| Partial Startup | Resolved |
+| Partial Resource Cleanup | Resolved |
+| Shutdown Idempotency | Resolved |
+| Shutdown Deadline | Implemented and validated in controlled scenarios |
+| News Delivery Traceability | Verified |
+| News Delivery Atomicity | Mitigated through persistent recovery |
+| SQLite Migration & Persistence | Verified |
+| Solana RSS Availability | Non-blocking maintenance |
+
+### Development Metrics
+
+<div align="center">
+
+![Modules](https://img.shields.io/badge/MODULES-7-B49A70?style=for-the-badge&labelColor=101014)
+![Commands](https://img.shields.io/badge/COMMANDS-23-B49A70?style=for-the-badge&labelColor=101014)
+![Validation](https://img.shields.io/badge/VALIDATION_CHECKS-45180-B49A70?style=for-the-badge&labelColor=101014)
+
+🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨
+
+**16/16 CORE INFRASTRUCTURE MILESTONES**
+
+</div>
+
+| Metric | Previous | Current |
+| :--- | ---: | ---: |
+| Core infrastructure milestones | 12/16 | 16/16 |
+| Core infrastructure progress | 75% | 100% |
+| Integrated modules | 4 | 7 |
+| Slash commands | 8 | 23 |
+| Command permission matrices | — | 23 |
+| Protected operational channels | — | 6 |
+| Protocol safety locks | — | 11 |
+| Production source files | — | 36 |
+| Accumulated automated validation checks | — | 45,180 |
+| Manual functional checks | — | 10/10 |
+| Controlled production restart cycles | — | 2/2 |
+| Remotely verified new intelligence deliveries | — | 4/4 |
+| Intelligence publications | — | 58 |
+
+Automated validation totals represent cumulative checks across development, integration, recovery, and acceptance runs rather than unique test cases.
+
+### Infrastructure Evolution
+
+```mermaid
+flowchart TD
+    A["ASCENSION CORE INFRASTRUCTURE"]
+    B["12/16 MILESTONES — 75%"]
+    C["13 // NETWORK SECURITY"]
+    D["14 // ASCENSION TERMINAL"]
+    E["15 // ADMINISTRATION"]
+    F["16 // PRODUCTION INTEGRATION"]
+    G["16/16 MILESTONES — 100%"]
+    H["VERIFIED OPERATIONAL BASELINE"]
+    I["THE AWAKENING — FUTURE MILESTONE"]
+
+    A --> B
+    B --> C --> D --> E --> F --> G
+    G --> H
+    H -.-> I
+
+    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
+    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
+    classDef titanium fill:#92949D,stroke:#E5D6B8,color:#101014;
+
+    class A,G gold;
+    class C,D,E,F dark;
+    class H crimson;
+    class B,I titanium;
+
+    linkStyle default stroke:#B49A70,stroke-width:1.5px;
+```
+
+### Security & Operational Status
+
+<div align="center">
+
+![Security](https://img.shields.io/badge/NETWORK_SECURITY-VERIFIED-2E7D32?style=for-the-badge&labelColor=101014)
+![Economy](https://img.shields.io/badge/ECONOMIC_PROTOCOL-LOCKED-651C2C?style=for-the-badge&labelColor=101014)
+
+</div>
+
+| Component | Status |
+| :--- | :--- |
+| Security & Environment | Completed |
+| Core Infrastructure | Completed |
+| Production Acceptance | Verified |
+| Persistent Storage | Verified |
+| Runtime Supervision | Verified |
+| Singleton Protection | Verified |
+| Remote Command Contract | Verified |
+| Recovery Baseline | Verified |
+| Economic Protocol | Locked |
+| Destructive Maintenance | Locked |
+| Production Payments | Disabled |
+
+### Validation Boundaries
+
+- Solana RSS provider maintenance remains non-blocking.
+- Delivery reconciliation uses bounded message history.
+- Ambiguous deliveries are not automatically resent.
+- Interrupted delivery recovery and forced shutdown behavior were evaluated using controlled fixtures.
+- Discord and SQLite do not share an atomic transaction.
+- Production acceptance does not constitute an independent security audit.
+
+### Next Development Objectives
+
+- Public Development Hub synchronization.
+- Development Report #002.
+- AgenC Desktop technical evaluation.
+- AgenC Agent Gateway integration.
+- Preparation for The Awakening.
+- Agent initialization.
+
+> [!IMPORTANT]
+> Core Infrastructure closure represents the completion of the foundational development phase. It does not represent the public launch of the entire ASCENSION universe or the activation of economic operations.
+
+<div align="center">
+
+[![Roadmap](https://img.shields.io/badge/EXPLORE-DEVELOPMENT_ROADMAP-B49A70?style=for-the-badge&labelColor=101014)](ROADMAP.md)
+
+**THE FOUNDATION IS COMPLETE.**
+
+**THE NETWORK IS EVOLVING.**
+
+</div>
 
 ---
 
@@ -43,44 +276,42 @@ This document tracks the development history of ASCENSION Network, including com
 
 </div>
 
-This milestone introduces the initial economic infrastructure supporting the ASCENSION ecosystem.
-
-The hybrid economic model establishes distinct roles for ALB3RT, AGENC, and SOL while maintaining accessibility to autonomous intelligence and community services.
+This milestone established the initial economic foundation of ASCENSION through a hybrid model assigning different functions to ALB3RT, AGENC, and SOL.
 
 ### Added // Hybrid Economic Model
 
 ![Category](https://img.shields.io/badge/UPDATE-ECONOMIC_ARCHITECTURE-B49A70?style=flat-square&labelColor=101014)
 
-- Defined the ALB3RT/AGENC liquidity foundation.
-- Established the one-time $50 USD equivalent agent initialization model.
-- Selected designated ALB3RT/AGENC LP tokens as the initialization payment asset.
-- Defined permanent liquidity locking for future initialization contributions.
-- Established SOL as the payment asset for optional commercial content.
-- Separated internal gameplay resources from blockchain payment assets.
-- Preserved free access to core Crypto Intelligence and Agent Gateway functionality.
-- Defined revenue-funded reward principles.
+- ALB3RT/AGENC liquidity foundation.
+- One-time initialization valued at $50 USD equivalent.
+- Designated ALB3RT/AGENC LP tokens for initialization.
+- Permanent locking of future initialization liquidity.
+- SOL payments for optional commercial content.
+- Separation of gameplay resources and blockchain payment assets.
+- Free access to core Crypto Intelligence and Agent Gateway functionality.
+- Revenue-funded reward principles.
 
 ### Added // Liquidity Infrastructure
 
 ![Category](https://img.shields.io/badge/UPDATE-LIQUIDITY_FOUNDATION-B49A70?style=flat-square&labelColor=101014)
 
-- Created the initial ALB3RT/AGENC liquidity pool on Raydium.
-- Established a Constant Product Market Maker (CPMM) position.
-- Configured a 0.25% trading fee tier.
-- Identified the designated LP token mint.
-- Validated LP token wallet visibility.
-- Tested LP token transfers.
-- Established access to the Raydium liquidity interface.
+- Initial ALB3RT/AGENC liquidity pool created on Raydium.
+- CPMM liquidity position established.
+- Trading fee tier configured at 0.25%.
+- Designated LP token mint identified.
+- LP token visibility validated.
+- LP transfers tested.
+- Raydium liquidity interface access established.
 
 ### Added // Permanent Liquidity
 
 ![Category](https://img.shields.io/badge/UPDATE-PERMANENT_LIQUIDITY-651C2C?style=flat-square&labelColor=101014)
 
-- Identified the Raydium Burn & Earn mechanism.
-- Completed an initial partial permanent liquidity lock.
-- Received the first Fee Key NFT.
-- Identified the eligible trading fee harvesting interface.
-- Defined the intended batch-based liquidity locking strategy.
+- Raydium Burn & Earn mechanism identified.
+- Initial partial permanent liquidity lock completed.
+- First Fee Key NFT received.
+- Eligible trading fee harvesting interface identified.
+- Batch-based liquidity locking strategy defined.
 
 <div align="center">
 
@@ -93,15 +324,13 @@ The hybrid economic model establishes distinct roles for ALB3RT, AGENC, and SOL 
 
 </div>
 
-The percentage represents the share of the initial LP position at the time of locking, not the percentage of the entire liquidity pool.
+The recorded percentage refers to the initial LP position rather than the entire liquidity pool.
 
-Actual trading fee harvesting remains pending validation.
+Trading fee harvesting remains pending validation.
 
 ### Added // Treasury Architecture
 
 ![Category](https://img.shields.io/badge/UPDATE-NETWORK_TREASURY-B49A70?style=flat-square&labelColor=101014)
-
-Established three designated wallet functions:
 
 | Treasury Division | Responsibility |
 | :--- | :--- |
@@ -109,11 +338,11 @@ Established three designated wallet functions:
 | ASCENSION // Operations | Infrastructure and development expenses |
 | ASCENSION // Rewards | Funded community and gameplay reward budgets |
 
-The operational treasury accounting system remains planned.
+Operational treasury accounting remains planned.
 
 ### Changed // Agent Initialization
 
-The previously proposed SOL-based initialization model has been replaced by an LP-based access model.
+The proposed initialization model transitioned from SOL to designated ALB3RT/AGENC LP tokens.
 
 | Parameter | Previous Model | Updated Model |
 | :--- | :--- | :--- |
@@ -124,7 +353,7 @@ The previously proposed SOL-based initialization model has been replaced by an L
 | Optional purchases | SOL | SOL |
 | Mandatory subscription | None | None |
 
-The updated model is designed to separate permanent liquidity contributions from spendable commercial revenue.
+The economic model separates permanent liquidity contributions from commercial revenue available for operations.
 
 ### Changed // Commercial Architecture
 
@@ -139,21 +368,21 @@ Planned products include:
 - Digital collectibles.
 - Seasonal content.
 
-Final product pricing remains pending.
+Final pricing remains pending.
 
 ### Changed // Public Documentation
 
-- Updated the project overview.
-- Expanded the Sustainable Economy documentation.
-- Introduced Stage 02-A in the development roadmap.
-- Defined the economic infrastructure development phases.
-- Updated the planned payment architecture.
-- Applied the Imperial visual identity to updated documentation.
-- Clarified production activation requirements.
+- Project overview expanded.
+- Sustainable Economy documentation updated.
+- Stage 02-A introduced in the roadmap.
+- Economic infrastructure phases defined.
+- Planned payment architecture updated.
+- Imperial visual identity applied.
+- Production activation requirements clarified.
 
 ### Economic Infrastructure Snapshot
 
-| Component | Current Configuration |
+| Component | Configuration at Milestone |
 | :--- | :--- |
 | Blockchain | Solana |
 | Liquidity protocol | Raydium |
@@ -204,7 +433,7 @@ flowchart TD
 
 The diagram represents the intended economic architecture.
 
-### Pending Validation
+### Pending Validation at Milestone
 
 - [ ] Actual trading fee harvesting.
 - [ ] Dynamic LP valuation.
@@ -219,7 +448,7 @@ The diagram represents the intended economic architecture.
 - [ ] Production economic integration testing.
 
 > [!IMPORTANT]
-> This milestone establishes the initial economic infrastructure. It does not represent the activation of public RPG payments, automated rewards, or a production software release.
+> This economic milestone did not activate public RPG payments, automated rewards, or a production software release.
 
 <div align="center">
 
@@ -242,57 +471,57 @@ The diagram represents the intended economic architecture.
 
 </div>
 
-The initial development milestone established the technical foundation of ASCENSION and its autonomous agent ecosystem.
+The first milestone established the technical foundation of ASCENSION and its agent-powered ecosystem.
 
 ### Core Infrastructure
 
-- Established the ASCENSION project architecture.
-- Introduced Alb3rT // Agent 001.
-- Implemented a modular application architecture.
-- Integrated persistent database storage.
-- Established asynchronous service management.
-- Implemented internal activity logging.
+- ASCENSION project architecture.
+- Alb3rT // Agent 001 identity.
+- Modular application architecture.
+- Persistent database storage.
+- Asynchronous service management.
+- Internal activity logging.
 
 ### Community & Network Access
 
-- Developed the network access interface.
-- Implemented automated welcome messages.
-- Developed interactive role management.
-- Established the Discord server structure.
-- Configured community access permissions.
+- Network access interface.
+- Automated welcome messages.
+- Interactive role management.
+- Discord server structure.
+- Community access permissions.
 
 ### Crypto Intelligence
 
-- Integrated cryptocurrency price tracking.
-- Implemented Solana token analytics.
-- Developed public wallet analytics.
-- Integrated token discovery capabilities.
-- Added support for BTC, ETH, SOL, JUP, AGENC, and ALB3RT.
+- Cryptocurrency price tracking.
+- Solana token analytics.
+- Public wallet analytics.
+- Token discovery capabilities.
+- BTC, ETH, SOL, JUP, AGENC, and ALB3RT support.
 
 ### Intelligence Feed V2
 
-- Integrated eight crypto and AI intelligence sources.
-- Implemented automated news classification.
-- Developed duplicate detection.
-- Added publication prioritization.
-- Implemented source diversity and publication limits.
-- Added automated market status updates.
+- Eight configured crypto and AI intelligence sources.
+- Automated news classification.
+- Duplicate detection.
+- Publication prioritization.
+- Source diversity and publication limits.
+- Automated market status updates.
 
 ### Autonomous Signal Alerts
 
-- Developed personalized price alerts.
-- Implemented persistent alert monitoring.
-- Added above-target and below-target conditions.
-- Developed automated notification delivery.
-- Implemented alert management and cancellation.
+- Personalized price alerts.
+- Persistent alert monitoring.
+- Above-target and below-target conditions.
+- Automated notifications.
+- Alert management and cancellation.
 
 ### Public Development Hub
 
-- Established the public GitHub repository.
-- Introduced the ASCENSION visual identity.
-- Published the project overview.
-- Published the development roadmap.
-- Established public development tracking.
+- Public GitHub repository.
+- ASCENSION visual identity.
+- Project overview.
+- Development roadmap.
+- Public development tracking.
 
 ### Development Metrics
 
@@ -336,39 +565,38 @@ The initial development milestone established the technical foundation of ASCENS
 
 ![Status](https://img.shields.io/badge/NEXT-DEVELOPMENT_CYCLE-92949D?style=for-the-badge&labelColor=101014)
 
-### Network Security
+### Public Development Hub
 
-- Moderation systems.
-- Security event reporting.
-- Administrative controls.
+- Core infrastructure documentation synchronization.
+- Development roadmap updates.
+- Security documentation updates.
+- Ecosystem documentation refinement.
+- Development Report #002.
 
-### Ascension Terminal
+### AgenC Desktop Evaluation
 
-- Centralized agent interface.
-- Network status overview.
-- Interactive navigation.
-
-### Administration
-
-- Administrative commands.
-- System configuration.
-- Operational monitoring.
-- Audit log management.
-
-### Production Integration
-
-- Discord permission validation.
-- Live command testing.
-- Service integration testing.
-- Production readiness review.
+- Supported integration interface evaluation.
+- Agent interaction capabilities.
+- Marketplace access compatibility.
+- Task lifecycle evaluation.
+- Authentication and authorization requirements.
+- Integration security assessment.
 
 ### AgenC Agent Gateway
 
 - Agent and service discovery.
-- Marketplace navigation.
+- AgenC Marketplace integration.
 - Structured task preparation.
 - Persistent task drafts.
 - Task tracking and notifications.
+- Non-custodial agent interaction.
+
+### The Awakening
+
+- Public launch preparation.
+- Community onboarding.
+- Network introduction.
+- Agent initialization preparation.
 
 ### Economic Integration
 
@@ -379,6 +607,7 @@ The initial development milestone established the technical foundation of ASCENS
 - Permanent liquidity batch procedures.
 - Treasury accounting.
 - Revenue allocation policies.
+- Revenue-funded reward controls.
 
 ### ASCENSION RPG
 
@@ -388,8 +617,39 @@ The initial development milestone established the technical foundation of ASCENS
 - Contract and combat systems.
 - Inventory and equipment.
 - Ascension Passes.
-- Cosmetic marketplace.
+- ASCENSION Armory.
 - Seasonal operations.
+
+### ASCENSION Armory
+
+- RPG equipment and accessories.
+- Character skins.
+- Cosmetic content.
+- Digital collectibles.
+- In-game utility.
+
+### Future Intelligence Expansions
+
+| System | Status |
+| :--- | :--- |
+| Radar | Planned |
+| Sentinel | Planned |
+| Intelligence Reports | Planned |
+| Watchtower | Planned |
+| Research Lab | Planned |
+| Treasury Explorer | Planned |
+| Operations | Planned |
+| Trading Arena | Planned |
+
+### On-Chain Utility
+
+- Expanded on-chain intelligence.
+- Transaction monitoring.
+- Treasury visibility.
+- Agent-powered blockchain workflows.
+- Solana ecosystem integrations.
+
+All unreleased capabilities remain subject to technical feasibility, development, security validation, and production acceptance.
 
 ---
 
@@ -397,7 +657,7 @@ The initial development milestone established the technical foundation of ASCENS
 
 <div align="center">
 
-![Core](https://img.shields.io/badge/CORE_INFRASTRUCTURE-75%25-B49A70?style=for-the-badge&labelColor=101014)
+![Core](https://img.shields.io/badge/CORE_INFRASTRUCTURE-100%25-B49A70?style=for-the-badge&labelColor=101014)
 ![Economy](https://img.shields.io/badge/ECONOMIC_MODEL-DEFINED-2E7D32?style=for-the-badge&labelColor=101014)
 ![Payments](https://img.shields.io/badge/PRODUCTION_PAYMENTS-DISABLED-651C2C?style=for-the-badge&labelColor=101014)
 
@@ -405,29 +665,68 @@ The initial development milestone established the technical foundation of ASCENS
 
 | Development Area | Status |
 | :--- | :--- |
-| Core application infrastructure | 🟡 75% |
-| Crypto Intelligence | 🟢 Locally tested |
-| Intelligence Feed V2 | 🟢 Locally tested |
-| Autonomous Signal Alerts | 🟢 Locally tested |
-| Public Development Hub | 🟡 In progress |
-| Network Security | 🟡 In development |
+| Security & Environment | 🟢 Completed — 100% |
+| Core application infrastructure | 🟢 Completed — 100% |
+| Crypto Intelligence | 🟢 Core accepted |
+| Intelligence Feed V2 | 🟢 Core accepted |
+| Autonomous Signal Alerts | 🟢 Core accepted |
+| Network Security | 🟢 Completed |
+| ASCENSION Terminal | 🟢 Completed |
+| Administration | 🟢 Completed |
+| Production Integration | 🟢 Completed |
+| Public Development Hub | 🟡 Synchronization in progress |
+| Development Report #002 | 🟡 Upcoming |
+| AgenC Desktop Evaluation | ⚪ Planned |
+| AgenC Agent Gateway | ⚪ Planned |
+| The Awakening | ⚪ Planned |
 | ALB3RT/AGENC liquidity pool | 🟢 Created |
 | LP transfer functionality | 🟢 Tested |
 | Initial permanent liquidity lock | 🟢 Completed |
 | Fee Key NFT issuance | 🟢 Completed |
 | Actual fee harvesting | 🟡 Pending validation |
-| Agent Gateway | ⚪ Planned |
 | Automated payment integration | ⚪ Planned |
+| Agent Initialization | ⚪ Planned |
 | RPG Engine | ⚪ Planned |
+| ASCENSION Armory | ⚪ Planned |
+| Future Intelligence Expansions | ⚪ Planned |
+| On-Chain Utility | ⚪ Planned |
 | Production payments | 🔴 Disabled |
 
 Core infrastructure progress is tracked independently of economic infrastructure milestones.
+
+### Road to The Awakening
+
+```mermaid
+flowchart TD
+    A["SECURITY & ENVIRONMENT — COMPLETE"]
+    B["CORE INFRASTRUCTURE — COMPLETE"]
+    C["PUBLIC DEVELOPMENT HUB"]
+    D["DEVELOPMENT REPORT #002"]
+    E["AGENC DESKTOP EVALUATION"]
+    F["AGENC AGENT GATEWAY"]
+    G["THE AWAKENING"]
+    H["AGENT INITIALIZATION"]
+
+    A --> B --> C --> D --> E --> F --> G --> H
+
+    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
+    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
+    classDef titanium fill:#92949D,stroke:#E5D6B8,color:#101014;
+
+    class A,B gold;
+    class C crimson;
+    class D,E,F,H dark;
+    class G crimson;
+
+    linkStyle default stroke:#B49A70,stroke-width:1.5px;
+```
 
 ---
 
 ## ◈ Versioning Policy
 
-ASCENSION uses development milestone versioning to track the evolution of its systems.
+ASCENSION uses milestone-based development versioning.
 
 | Classification | Meaning |
 | :--- | :--- |
@@ -435,7 +734,7 @@ ASCENSION uses development milestone versioning to track the evolution of its sy
 | Beta | Community testing and feature refinement |
 | Stable | Production-ready releases |
 
-Version numbers in this document represent development milestones and do not necessarily correspond to publicly available software releases.
+Version numbers in this document identify development milestones and do not necessarily indicate publicly available software releases.
 
 Infrastructure milestones may be recorded independently of application version changes.
 
@@ -443,9 +742,9 @@ Infrastructure milestones may be recorded independently of application version c
 
 ## ◈ Development Philosophy
 
-Build. Validate. Improve. Evolve.
+**Build. Validate. Improve. Evolve.**
 
-Every milestone brings ASCENSION closer to a unified experience combining autonomous intelligence, real-world agent utility, interactive entertainment, and sustainable economic infrastructure.
+ASCENSION is being developed as a unified experience combining autonomous intelligence, practical agent utility, interactive entertainment, and sustainable economic infrastructure.
 
 Development progress does not imply guaranteed financial returns, token appreciation, or future rewards.
 

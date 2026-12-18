@@ -965,26 +965,29 @@ remain under the control of the user.
 
 ```mermaid
 flowchart TD
-    A["SECURITY & ENVIRONMENT — COMPLETE"]
-    B["CORE INFRASTRUCTURE — COMPLETE"]
-    C["PUBLIC DEVELOPMENT HUB"]
-    D["DEVELOPMENT REPORT #002"]
-    E["AGENC DESKTOP EVALUATION"]
-    F["AGENC AGENT GATEWAY"]
-    G["THE AWAKENING"]
-    H["AGENT INITIALIZATION"]
+    A["STAGE 00<br/>Security & Environment<br/>100% COMPLETE"]
+    B["STAGE 01<br/>Core Infrastructure<br/>100% COMPLETE"]
+    C["STAGE 01-A<br/>Public Development Hub<br/>IN PROGRESS"]
+    D["Development Report #002<br/>PUBLISHED"]
+    E["Public Development Announcement"]
+    F["AgenC Desktop Evaluation"]
+    G["STAGE 01-B<br/>AgenC Agent Gateway"]
+    H["Gateway Acceptance"]
+    I["THE AWAKENING<br/>Public Launch"]
+    J["STAGE 02<br/>Agent Initialization"]
+    K["STAGE 02-A<br/>Economic Infrastructure"]
 
-    A --> B --> C --> D --> E --> F --> G --> H
+    A --> B --> C --> D --> E --> F --> G --> H --> I --> J --> K
 
-    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
-    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
-    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8;
-    classDef future fill:#101014,stroke:#92949D,color:#E5D6B8,stroke-dasharray:5 5;
+    classDef completed fill:#101014,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
+    classDef active fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
+    classDef planned fill:#101014,stroke:#92949D,color:#E5D6B8;
+    classDef awakening fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:3px;
 
-    class A,B gold;
-    class C crimson;
-    class D,E,F dark;
-    class G,H future;
+    class A,B,D completed;
+    class C active;
+    class E,F,G,H,J,K planned;
+    class I awakening;
 
     linkStyle default stroke:#B49A70,stroke-width:1.5px;
 ```

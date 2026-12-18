@@ -1,9 +1,9 @@
+
 <div align="center">
 
 <img src="../media/branding/ascension-banner.jpg" width="100%" alt="ASCENSION Network">
 
 # ASCENSION // SUSTAINABLE ECONOMY
-
 ### DIVISION 04 — ECONOMIC INFRASTRUCTURE
 
 *Utility creates value. Sustainability preserves it.*
@@ -11,11 +11,11 @@
 ![Division](https://img.shields.io/badge/DIVISION-04-B49A70?style=for-the-badge&labelColor=101014)
 ![Network](https://img.shields.io/badge/NETWORK-SOLANA-92949D?style=for-the-badge&labelColor=101014)
 ![Season](https://img.shields.io/badge/SEASON_00-AWAKENING-651C2C?style=for-the-badge&labelColor=101014)
-
 ![ALB3RT](https://img.shields.io/badge/ECOSYSTEM-ALB3RT-B49A70?style=flat-square&labelColor=101014)
 ![AGENC](https://img.shields.io/badge/ECOSYSTEM-AGENC-B49A70?style=flat-square&labelColor=101014)
 ![SOL](https://img.shields.io/badge/COMMERCE-SOL-92949D?style=flat-square&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-651C2C?style=flat-square&labelColor=101014)
+![Core](https://img.shields.io/badge/CORE_INFRASTRUCTURE-100%25-B49A70?style=for-the-badge&labelColor=101014)
+![Status](https://img.shields.io/badge/ECONOMIC_PROTOCOL-LOCKED-651C2C?style=for-the-badge&labelColor=101014)
 
 ---
 
@@ -25,11 +25,17 @@
 
 ## ◈ 00 // Economic Overview
 
-ASCENSION introduces a hybrid economic framework built around **ALB3RT, AGENC, and Solana**.
+ASCENSION introduces a hybrid economic framework
+built around ALB3RT, AGENC, and Solana.
 
-ALB3RT and AGENC form the liquidity foundation of the ASCENSION ecosystem, while SOL serves as the commercial payment asset for optional RPG content.
+ALB3RT and AGENC establish the liquidity foundation,
+while SOL supports optional digital commerce within
+the ASCENSION RPG universe.
 
-The architecture combines permanent ecosystem liquidity, digital entertainment, autonomous agent accessibility, and sustainable operational revenue.
+The economic architecture combines permanent
+liquidity development, interactive entertainment,
+accessible autonomous intelligence, and sustainable
+operational funding.
 
 <div align="center">
 
@@ -50,8 +56,44 @@ The architecture combines permanent ecosystem liquidity, digital entertainment, 
 - Entertainment-driven participation.
 - Long-term operational sustainability.
 - Accessibility to autonomous intelligence.
+- Security before economic activation.
 
-ASCENSION is designed to operate without depending on continuous recruitment or guaranteed financial returns.
+ASCENSION is designed to operate without relying
+on continuous recruitment or guaranteed financial
+returns.
+
+### Development Foundation
+
+<div align="center">
+
+![Foundation](https://img.shields.io/badge/CORE_FOUNDATION-COMPLETE-2E7D32?style=for-the-badge&labelColor=101014)
+![Economy](https://img.shields.io/badge/ECONOMIC_MODEL-DEFINED-B49A70?style=for-the-badge&labelColor=101014)
+![Payments](https://img.shields.io/badge/PRODUCTION_PAYMENTS-DISABLED-651C2C?style=for-the-badge&labelColor=101014)
+
+</div>
+
+On December 18, 2026, ASCENSION completed
+production acceptance of its foundational
+application infrastructure.
+
+The accepted foundation provides:
+
+- Persistent application storage.
+- Role-based authorization.
+- Persistent user profiles.
+- Administrative safeguards.
+- Operational audit records.
+- Runtime supervision.
+- Controlled recovery mechanisms.
+- Protocol safety locks.
+
+Economic integration remains a separate
+development milestone.
+
+> [!IMPORTANT]
+> Completion of the core infrastructure does not
+> authorize initialization payments, commercial
+> purchases, or automated reward distributions.
 
 ---
 
@@ -61,19 +103,24 @@ ASCENSION is designed to operate without depending on continuous recruitment or 
 
 ![Liquidity](https://img.shields.io/badge/LIQUIDITY-PERMANENT-B49A70?style=for-the-badge&labelColor=101014)
 
-The ALB3RT/AGENC liquidity pair establishes the foundation of the ASCENSION liquidity strategy.
+The designated ALB3RT/AGENC liquidity pair forms
+the foundation of the ASCENSION liquidity strategy.
 
-Agent initialization will require a one-time contribution equivalent to **$50 USD**, paid exclusively in LP tokens from the designated ALB3RT/AGENC liquidity pool.
+Future agent initialization will require a one-time
+contribution equivalent to $50 USD, paid in LP
+tokens from the designated liquidity pool.
 
-Initialization contributions are intended to support permanent ecosystem liquidity.
+Received initialization LP tokens are intended
+to support permanent ecosystem liquidity.
 
 ### Commercial Layer — SOL
 
 ![Commerce](https://img.shields.io/badge/PAYMENT_ASSET-SOL-92949D?style=for-the-badge&labelColor=101014)
 
-SOL will serve as the payment asset for optional digital entertainment products and supported RPG content.
+SOL will serve as the payment asset for optional
+digital entertainment products.
 
-Potential applications include:
+Potential commercial applications include:
 
 - Ascension Passes.
 - Character skins.
@@ -82,24 +129,32 @@ Potential applications include:
 - Digital collectibles.
 - Cosmetic bundles.
 - Optional seasonal content.
+- ASCENSION Armory commercial content.
 
-Product prices may be denominated in USD and dynamically converted into SOL.
+Product prices may be denominated in USD and
+dynamically converted into SOL.
+
+Final product pricing remains pending.
 
 ### Gameplay Layer — Network Credits
 
 ![Currency](https://img.shields.io/badge/INTERNAL_RESOURCE-NC-B49A70?style=for-the-badge&labelColor=101014)
 
-Network Credits (NC) are an internal gameplay resource intended to support:
+Network Credits are planned internal gameplay
+resources supporting:
 
 - Equipment acquisition.
 - Character upgrades.
 - Resource management.
 - Gameplay progression.
 - In-game customization.
+- Eligible ASCENSION Armory interactions.
 
-Network Credits are not intended to be publicly traded, withdrawn, or redeemed for cryptocurrency.
+Network Credits are not intended to be publicly
+traded, withdrawn, or redeemed for cryptocurrency.
 
-Experience Points (XP) represent gameplay progression and do not constitute a financial asset.
+Experience Points represent gameplay progression
+and do not constitute financial assets.
 
 ### Revenue Layer — Network Treasury
 
@@ -108,12 +163,50 @@ Experience Points (XP) represent gameplay progression and do not constitute a fi
 Potential revenue sources include:
 
 - ALB3RT creator fees allocated to ASCENSION.
-- Trading fees from locked ALB3RT/AGENC liquidity positions.
+- Eligible trading fees collected from permanently
+  locked ALB3RT/AGENC liquidity positions.
 - Optional digital content purchases in SOL.
 - Seasonal pass sales.
 - Future supported commercial integrations.
 
+Revenue availability depends on actual market
+activity, commercial participation, and successful
+collection.
+
 No revenue source is guaranteed.
+
+### Economic Architecture
+
+```mermaid
+flowchart TD
+    A["ASCENSION ECONOMIC INFRASTRUCTURE"]
+
+    A --> B["LIQUIDITY LAYER"]
+    A --> C["COMMERCIAL LAYER"]
+    A --> D["GAMEPLAY LAYER"]
+
+    B --> E["ALB3RT / AGENC LP"]
+    C --> F["SOL"]
+    D --> G["NETWORK CREDITS"]
+    D --> H["EXPERIENCE POINTS"]
+
+    E --> I["PERMANENT LIQUIDITY"]
+    F --> J["OPTIONAL DIGITAL CONTENT"]
+    G --> K["INTERNAL RPG UTILITY"]
+    H --> L["AGENT PROGRESSION"]
+
+    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
+    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
+    classDef titanium fill:#92949D,stroke:#E5D6B8,color:#101014;
+
+    class A gold;
+    class B,C,D crimson;
+    class E,F,G,H dark;
+    class I,J,K,L titanium;
+
+    linkStyle default stroke:#B49A70,stroke-width:1.5px;
+```
 
 ---
 
@@ -124,9 +217,7 @@ No revenue source is guaranteed.
 ### ASCENSION // INITIALIZATION PROTOCOL
 
 ![Price](https://img.shields.io/badge/INITIALIZATION-50_USD-B49A70?style=for-the-badge&labelColor=101014)
-
 ![Payment](https://img.shields.io/badge/PAYMENT-ALB3RT%2FAGENC_LP-651C2C?style=for-the-badge&labelColor=101014)
-
 ![Frequency](https://img.shields.io/badge/ACCESS-ONE_TIME_PAYMENT-92949D?style=for-the-badge&labelColor=101014)
 
 </div>
@@ -134,50 +225,93 @@ No revenue source is guaranteed.
 | Parameter | Configuration |
 | :--- | :--- |
 | Initialization price | **$50 USD equivalent** |
-| Payment asset | ALB3RT/AGENC LP tokens |
+| Payment asset | Designated ALB3RT/AGENC LP tokens |
+| Blockchain | Solana |
 | Payment frequency | One-time |
 | Mandatory subscription | None |
 | Contribution destination | ASCENSION Treasury |
 | Liquidity policy | Permanent locking in batches |
 | Production payments | Disabled |
 
-The initialization fee is intended to unlock persistent RPG participation for the operational lifetime of the service, subject to applicable community and gameplay rules.
+Initialization is intended to unlock persistent
+RPG participation for the operational lifetime
+of the service, subject to applicable community
+and gameplay rules.
 
-It is an access fee, not an investment, refundable deposit, or ownership claim over treasury assets.
+It is an access purchase rather than an
+investment deposit or ownership claim over
+treasury assets.
+
+Applicable consumer protection requirements
+remain respected.
 
 ### Dynamic LP Valuation
 
-The required LP amount will be calculated dynamically using:
+The required LP amount will be calculated using:
 
 - Verified liquidity pool reserves.
 - Reliable external market prices.
-- Effective LP supply.
+- Effective LP token supply.
 - Token decimal precision.
 - Time-limited payment quotations.
-- Market liquidity and price integrity controls.
+- Market liquidity requirements.
+- Price freshness validation.
+- Price integrity controls.
+- Abnormal market deviation safeguards.
 
-Payment quotations will be suspended whenever reliable valuation cannot be established.
+Quotations must be suspended whenever reliable
+valuation cannot be established.
 
 ### Initialization Workflow
 
 ```mermaid
 flowchart TD
-    A["01 // Generate Payment Quote"] --> B["02 // Add ALB3RT / AGENC Liquidity"]
-    B --> C["03 // Receive LP Tokens"]
-    C --> D["04 // Transfer Required LP"]
-    D --> E["05 // Verify Solana Transaction"]
-    E --> F["06 // Activate Agent Access"]
+    A["01 // GENERATE PAYMENT QUOTE"]
+    B{"ELIGIBLE LP AVAILABLE?"}
+    C["02 // ADD ALB3RT / AGENC LIQUIDITY"]
+    D["03 // RECEIVE LP TOKENS"]
+    E["04 // TRANSFER REQUIRED LP"]
+    F["05 // VERIFY SOLANA TRANSACTION"]
+    G["06 // ACTIVATE AGENT ACCESS"]
+
+    A --> B
+    B -->|No| C --> D --> E
+    B -->|Yes| E
+    E --> F --> G
 
     classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
-    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8,stroke-width:1px;
-    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
+    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8;
 
-    class A,B,C,D,E dark;
-    class F gold;
+    class A,C,D,E,F dark;
+    class B crimson;
+    class G gold;
+
+    linkStyle default stroke:#B49A70,stroke-width:1.5px;
 ```
 
+Users may use eligible LP tokens already held
+in their wallets.
+
+Initialization does not establish a claim
+against the permanently locked liquidity.
+
+### Activation Requirements
+
+- [ ] Dynamic LP valuation engine.
+- [ ] Reliable market price validation.
+- [ ] Quotation integrity controls.
+- [ ] Wallet ownership verification.
+- [ ] LP transaction verification.
+- [ ] Duplicate payment prevention.
+- [ ] Persistent initialization records.
+- [ ] Idempotent access activation.
+- [ ] Payment reconciliation procedures.
+- [ ] Treasury operational readiness.
+- [ ] Economic security acceptance.
+
 > [!IMPORTANT]
-> Public initialization payments remain disabled until the payment validation system has been implemented and tested.
+> Public initialization payments remain disabled.
 
 ---
 
@@ -192,7 +326,9 @@ flowchart TD
 
 </div>
 
-The initial ALB3RT/AGENC CPMM liquidity pool has been created on Raydium.
+The initial ALB3RT/AGENC CPMM liquidity pool
+was established on Raydium during the economic
+foundation milestone.
 
 | Parameter | Details |
 | :--- | :--- |
@@ -225,25 +361,43 @@ The initial ALB3RT/AGENC CPMM liquidity pool has been created on Raydium.
 <div align="center">
 
 [![Add Liquidity](https://img.shields.io/badge/RAYDIUM-ADD_LIQUIDITY-B49A70?style=for-the-badge&labelColor=101014)](https://raydium.io/liquidity/increase/?mode=add&pool_id=4hqnAyhYof4tRaw7vaEVboQjUVd2y95z3wZxA1xbyHUa)
-
 [![Pool Explorer](https://img.shields.io/badge/SOLSCAN-VIEW_POOL-92949D?style=for-the-badge&labelColor=101014)](https://solscan.io/account/4hqnAyhYof4tRaw7vaEVboQjUVd2y95z3wZxA1xbyHUa)
 [![LP Explorer](https://img.shields.io/badge/SOLSCAN-VIEW_LP_TOKEN-92949D?style=for-the-badge&labelColor=101014)](https://solscan.io/token/4eWbsPevNvYSJ88hRqnBDruJ7yzA4WooRQTdPhQVYPay)
 
 </div>
 
-The pool is operational for independent liquidity activity.
+The pool supports independent liquidity activity.
 
-ASCENSION has not yet activated public RPG initialization payments.
+Independent liquidity provision does not
+automatically grant ASCENSION RPG access.
+
+Public RPG initialization payments have not
+yet been activated.
+
+Pool configuration and current market conditions
+should be independently verified before any
+blockchain interaction.
 
 ---
 
 ## ◈ 04 // Permanent Liquidity Strategy
 
+<div align="center">
+
 ![Lock](https://img.shields.io/badge/MECHANISM-BURN_%26_EARN-B49A70?style=for-the-badge&labelColor=101014)
+![Status](https://img.shields.io/badge/INITIAL_LOCK-COMPLETED-2E7D32?style=for-the-badge&labelColor=101014)
 
-LP tokens received through future agent initialization payments are intended to be accumulated and permanently locked through Raydium Burn & Earn.
+</div>
 
-This mechanism permanently locks the liquidity position while preserving the right to claim eligible trading fees through a Fee Key NFT.
+LP tokens received through future agent
+initialization payments are intended to be
+accumulated and permanently locked through
+Raydium Burn & Earn.
+
+The mechanism permanently locks the designated
+liquidity position while preserving associated
+rights to collect eligible trading fees through
+a Fee Key NFT.
 
 ### Initial Technical Validation
 
@@ -270,26 +424,96 @@ This mechanism permanently locks the liquidity position while preserving the rig
 
 </div>
 
-The percentage represents the share of the initial LP position at the time of locking.
+The recorded percentage represents the share
+of the initial LP position at the time of
+locking, rather than the entire liquidity pool.
 
 ### Fee Key NFT #001
 
 `CpAUWWYRg1jH4ZSnAHccMkGFgqfmeenoSY4mBHjVh9tX`
 
+<div align="center">
+
 [![Fee Key](https://img.shields.io/badge/SOLSCAN-FEE_KEY_001-B49A70?style=for-the-badge&labelColor=101014)](https://solscan.io/token/CpAUWWYRg1jH4ZSnAHccMkGFgqfmeenoSY4mBHjVh9tX)
 
-Fee Key NFTs are intended to remain under treasury control.
+</div>
+
+Fee Key NFTs are intended to remain under
+treasury control.
+
+### Permanent Liquidity Lifecycle
+
+```mermaid
+flowchart TD
+    A["INITIALIZATION LP CONTRIBUTIONS"]
+    B["ASCENSION TREASURY"]
+    C["LP ACCUMULATION"]
+    D["AUTHORIZED BATCH LOCK"]
+    E["RAYDIUM BURN & EARN"]
+    F["PERMANENTLY LOCKED PRINCIPAL"]
+    G["FEE KEY NFT"]
+    H["ELIGIBLE TRADING FEES"]
+    I["COLLECTED TREASURY REVENUE"]
+
+    A --> B --> C --> D --> E
+    E --> F
+    E --> G --> H --> I
+
+    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
+    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8;
+    classDef titanium fill:#92949D,stroke:#E5D6B8,color:#101014;
+
+    class A,E,G gold;
+    class B,D,F crimson;
+    class C,H dark;
+    class I titanium;
+
+    linkStyle default stroke:#B49A70,stroke-width:1.5px;
+```
+
+### Operational Requirements
+
+Future locking procedures must establish:
+
+- Verified LP quantities.
+- Authorized treasury transactions.
+- Documented locking batches.
+- Transaction reference preservation.
+- Fee Key NFT ownership records.
+- Secure Fee Key NFT management.
+- Separate locked and unlocked LP accounting.
+- Verified fee collection records.
+
+Batch frequency and minimum locking quantities
+remain pending operational definition.
 
 > [!WARNING]
-> Permanently locked principal cannot be recovered or used to fund operating expenses. Only eligible trading fees may be claimed.
+> Permanently locked principal cannot be recovered
+> or used to fund operating expenses. Only eligible
+> trading fees may be collected.
 
-Actual fee harvesting remains pending technical validation.
+Actual fee harvesting remains pending technical
+validation.
+
+Permanent liquidity does not eliminate market,
+token, smart contract, or third-party protocol
+risks.
 
 ---
 
 ## ◈ 05 // Network Treasury
 
-The treasury architecture separates liquidity management, operational funding, and reward distribution.
+<div align="center">
+
+![Treasury](https://img.shields.io/badge/NETWORK-TREASURY-B49A70?style=for-the-badge&labelColor=101014)
+![Architecture](https://img.shields.io/badge/ARCHITECTURE-SEGREGATED-92949D?style=for-the-badge&labelColor=101014)
+
+</div>
+
+The treasury architecture separates liquidity
+management, operational funding, and reward
+distribution.
 
 ### ASCENSION // Treasury
 
@@ -301,6 +525,8 @@ Responsibilities:
 - Permanent liquidity operations.
 - Fee Key NFT management.
 - Allocated ALB3RT creator fee collection.
+- Eligible trading fee collection.
+- Commercial revenue accounting.
 - Treasury accounting.
 - Revenue allocation.
 
@@ -315,6 +541,7 @@ Responsibilities:
 - Service maintenance.
 - Security improvements.
 - Content production.
+- Authorized operational expenditures.
 
 ### ASCENSION // Rewards
 
@@ -327,14 +554,96 @@ Responsibilities:
 - Community competitions.
 - Special event rewards.
 - Transparent reward distribution.
+- Reward accounting.
 
-Public treasury reporting will be introduced before production economic activation.
+### Treasury Architecture
+
+```mermaid
+flowchart TD
+    A["ASCENSION TREASURY"]
+    B["LIQUIDITY MANAGEMENT"]
+    C["FEE KEY NFT MANAGEMENT"]
+    D["REALIZED REVENUE"]
+    E["ASCENSION OPERATIONS"]
+    F["ASCENSION REWARDS"]
+    G["STRATEGIC RESERVE"]
+    H["LIQUIDITY EXPANSION"]
+
+    A --> B
+    A --> C
+    A --> D
+
+    D --> E
+    D --> F
+    D --> G
+    D --> H
+
+    H --> B
+
+    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
+    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8;
+    classDef titanium fill:#92949D,stroke:#E5D6B8,color:#101014;
+
+    class A gold;
+    class B,C dark;
+    class D,F crimson;
+    class E,G,H titanium;
+
+    linkStyle default stroke:#B49A70,stroke-width:1.5px;
+```
+
+### Treasury Security Principles
+
+- Segregated wallet responsibilities.
+- Restricted signing credential access.
+- Explicit transaction authorization.
+- Verified receiving addresses.
+- Documented transaction records.
+- Periodic balance reconciliation.
+- Secure Fee Key NFT management.
+- Operational reserve management.
+- Controlled reward distribution.
+
+Treasury signing credentials must remain
+isolated from the Discord application runtime.
+
+Public treasury reporting will be introduced
+before production economic activation.
+
+The designated wallet structure does not
+constitute an independent security audit.
 
 ---
 
 ## ◈ 06 // Revenue Allocation
 
-Available net revenue may be allocated across:
+<div align="center">
+
+![Allocation](https://img.shields.io/badge/ALLOCATION-REVENUE_BASED-B49A70?style=for-the-badge&labelColor=101014)
+
+</div>
+
+The intended allocation model prioritizes
+operational continuity before discretionary
+distribution.
+
+### Revenue Recognition
+
+Available revenue may include:
+
+- Successfully collected trading fees.
+- Allocated and received ALB3RT creator fees.
+- Realized SOL commercial revenue.
+- Other approved and realized commercial income.
+
+Unrealized token appreciation and uncollected
+fees are not available operating revenue.
+
+Initialization LP contributions are excluded
+from spendable operating revenue.
+
+### Allocation Categories
 
 | Category | Purpose |
 | :--- | :--- |
@@ -344,46 +653,193 @@ Available net revenue may be allocated across:
 | Strategic Reserve | Operational continuity |
 | Marketing & Growth | Community and ecosystem expansion |
 
-Essential operating costs must be covered before discretionary allocations.
+Essential operating costs must be covered
+before discretionary allocations.
 
-Final allocation percentages will be established before production activation.
+### Allocation Sequence
 
-Initialization LP contributions are excluded from spendable operating revenue.
+```mermaid
+flowchart TD
+    A["REALIZED REVENUE"]
+    B["REVENUE RECONCILIATION"]
+    C["ESSENTIAL OPERATING COSTS"]
+    D["AVAILABLE NET REVENUE"]
+
+    A --> B --> C --> D
+
+    D --> E["DEVELOPMENT & OPERATIONS"]
+    D --> F["COMMUNITY REWARDS"]
+    D --> G["LIQUIDITY EXPANSION"]
+    D --> H["STRATEGIC RESERVE"]
+    D --> I["MARKETING & GROWTH"]
+
+    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
+    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8;
+    classDef titanium fill:#92949D,stroke:#E5D6B8,color:#101014;
+
+    class A gold;
+    class B,C dark;
+    class D crimson;
+    class E,F,G,H,I titanium;
+
+    linkStyle default stroke:#B49A70,stroke-width:1.5px;
+```
+
+### Allocation Policy Status
+
+| Parameter | Status |
+| :--- | :--- |
+| Revenue categories | Defined |
+| Essential operating cost priority | Defined |
+| LP principal exclusion | Defined |
+| Final allocation percentages | Pending |
+| Reserve requirements | Pending |
+| Distribution frequency | Pending |
+| Automated treasury accounting | Planned |
+| Production revenue allocation | Not activated |
+
+Final allocation percentages will be established
+before production economic activation.
+
+No fixed distribution percentage or recurring
+financial reward is currently promised.
 
 ---
 
 ## ◈ 07 // Sustainable Reward Framework
 
+<div align="center">
+
 ![Rewards](https://img.shields.io/badge/REWARDS-REVENUE_FUNDED-B49A70?style=for-the-badge&labelColor=101014)
 
-ASCENSION separates internal gameplay progression from externally valuable rewards.
+</div>
 
-Reward distribution will follow these principles:
+ASCENSION separates internal gameplay progression
+from externally valuable rewards.
+
+### Internal Gameplay Rewards
+
+Potential rewards include:
+
+- Experience Points.
+- Network Credits.
+- Equipment.
+- Achievements.
+- Character customization.
+- Cosmetic items.
+- Narrative progression.
+- Seasonal collectibles.
+
+These resources are intended to support
+entertainment and character progression.
+
+### Externally Valuable Rewards
+
+Future externally valuable rewards require:
+
+- Available and verified funding.
+- Predefined reward budgets.
+- Transparent eligibility requirements.
+- Controlled distribution procedures.
+- Duplicate claim prevention.
+- Persistent reward records.
+- Applicable legal and platform compliance.
+
+### Reward Distribution Principles
 
 - Rewards must be supported by available resources.
 - Reward budgets must be defined in advance.
 - Gameplay does not guarantee financial rewards.
-- Rewards must not depend on recruiting new participants.
+- Rewards must not depend on recruiting participants.
 - Permanent liquidity principal must not fund rewards.
 - Operational sustainability takes priority.
-- Rewards may be reduced or suspended when funding is insufficient.
+- Rewards may be reduced or suspended when funding
+  is insufficient.
 
-Internal gameplay rewards may include XP, Network Credits, equipment, achievements, and cosmetic items.
+### Reward Funding Model
 
-Externally valuable rewards remain subject to available budgets and applicable eligibility requirements.
+```mermaid
+flowchart TD
+    A["AVAILABLE NET REVENUE"]
+    B["AUTHORIZED REWARD ALLOCATION"]
+    C["FUNDED REWARD BUDGET"]
+    D{"FUNDING & ELIGIBILITY VERIFIED?"}
+    E["AUTHORIZED DISTRIBUTION"]
+    F["PERSISTENT REWARD RECORD"]
+    G["SUSPEND OR REVIEW"]
+
+    A --> B --> C --> D
+    D -->|Yes| E --> F
+    D -->|No| G
+
+    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
+    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8;
+    classDef success fill:#2E7D32,stroke:#B49A70,color:#FFFFFF;
+
+    class A,D gold;
+    class B,C,F dark;
+    class E success;
+    class G crimson;
+
+    linkStyle default stroke:#B49A70,stroke-width:1.5px;
+```
+
+The reward framework remains planned.
+
+Participation, initialization, and commercial
+purchases do not guarantee externally valuable
+rewards.
 
 ---
 
-## ◈ 08 // Ascension Marketplace
+## ◈ 08 // ASCENSION Armory
 
 <div align="center">
 
-![Marketplace](https://img.shields.io/badge/ASCENSION-MARKETPLACE-B49A70?style=for-the-badge&labelColor=101014)
+![Armory](https://img.shields.io/badge/ASCENSION-ARMORY-B49A70?style=for-the-badge&labelColor=101014)
 ![Currency](https://img.shields.io/badge/COMMERCE-SOL-92949D?style=for-the-badge&labelColor=101014)
+![Utility](https://img.shields.io/badge/UTILITY-RPG-B49A70?style=for-the-badge&labelColor=101014)
+![Status](https://img.shields.io/badge/STATUS-PLANNED-92949D?style=for-the-badge&labelColor=101014)
+
+*Your intelligence. Your identity.*
 
 </div>
 
-The internal RPG marketplace is intended to provide optional digital entertainment content.
+ASCENSION Armory is the planned internal RPG
+utility system for equipment, character
+customization, cosmetics, and digital
+collectibles.
+
+### Internal Gameplay Utility
+
+Eligible internal equipment and gameplay
+resources may be acquired through:
+
+- Gameplay progression.
+- Contract completion.
+- Achievement rewards.
+- Seasonal objectives.
+- Network Credit purchases.
+
+### Optional Commercial Content
+
+| Product | Payment Asset |
+| :--- | :--- |
+| Ascension Passes | SOL |
+| Character skins | SOL |
+| Seasonal cosmetics | SOL |
+| Profile customization | SOL |
+| Equipment appearances | SOL |
+| Cosmetic bundles | SOL |
+| Original collectible artwork | SOL |
+
+Ascension Passes remain an optional seasonal
+entertainment product.
+
+Commercial purchases are intended to use
+verified SOL transactions.
 
 ### Cosmetic Classification
 
@@ -395,41 +851,98 @@ The internal RPG marketplace is intended to provide optional digital entertainme
 | ![Legendary](https://img.shields.io/badge/LEGENDARY-B49A70?style=flat-square) | Exclusive cosmetic content |
 | ![Mythic](https://img.shields.io/badge/MYTHIC-651C2C?style=flat-square) | Special collectible content |
 
-### Planned Products
+### Armory Principles
 
-- Ascension Passes.
-- Character skins.
-- Seasonal cosmetics.
-- Profile customization.
-- Equipment appearances.
-- Cosmetic bundles.
-- Original collectible artwork.
+- Customization before speculation.
+- Optional commercial participation.
+- Entertainment-focused paid content.
+- No disproportionate competitive advantages.
+- Transparent product pricing.
+- Verified commercial payments.
+- Persistent ownership records.
+- Controlled item fulfillment.
 
-Purchases will be supported through verified SOL payments.
+Product pricing and availability will be
+announced before activation.
 
-The marketplace is intended to prioritize customization and entertainment rather than disproportionate competitive advantages.
+Blockchain-based collectibles may be explored
+during future development stages.
 
-Product pricing and availability will be announced before activation.
+### Commercial Fulfillment Requirements
 
-Blockchain-based collectibles may be explored in future development stages.
+- [ ] Digital item catalog.
+- [ ] Inventory architecture.
+- [ ] Product pricing.
+- [ ] SOL payment quotations.
+- [ ] Transaction verification.
+- [ ] Persistent purchase records.
+- [ ] Duplicate fulfillment prevention.
+- [ ] Item ownership validation.
+- [ ] Commercial reconciliation.
+- [ ] Production security acceptance.
+
+ASCENSION Armory corresponds to the planned
+Stage 07 development milestone.
+
+<div align="center">
+
+[![RPG](https://img.shields.io/badge/EXPLORE-RPG_UNIVERSE-B49A70?style=for-the-badge&labelColor=101014)](rpg-universe.md)
+
+</div>
 
 ---
 
 ## ◈ 09 // Agent Gateway Accessibility
 
+<div align="center">
+
 ![Gateway](https://img.shields.io/badge/AGENT_GATEWAY-FREE_ACCESS-B49A70?style=for-the-badge&labelColor=101014)
+![Intelligence](https://img.shields.io/badge/CRYPTO_INTELLIGENCE-FREE_ACCESS-2E7D32?style=for-the-badge&labelColor=101014)
 
-The core Agent Gateway experience is intended to remain accessible independently of paid RPG participation.
+</div>
 
-Users will be able to discover AgenC services, prepare custom task specifications, and explore autonomous agent capabilities through the planned Discord interface.
+Core Crypto Intelligence and Agent Gateway
+functionality are intended to remain accessible
+independently of paid RPG participation.
 
-Marketplace task creation, wallet authorization, payment, and execution will take place through the supported AgenC marketplace infrastructure.
+### Access Architecture
 
-ASCENSION will not require RPG initialization payments to access core Agent Gateway functionality.
+| Network Capability | Intended Access |
+| :--- | :--- |
+| Community participation | Free |
+| Core Crypto Intelligence | Free |
+| Core Agent Gateway | Free |
+| AgenC service discovery | Free core access |
+| RPG initialization | One-time LP payment |
+| Ascension Pass | Optional SOL purchase |
+| Commercial Armory content | Optional SOL purchase |
 
-AgenC marketplace payments and task rewards remain separate from the ASCENSION gameplay economy.
+Users will be able to explore AgenC services,
+prepare task specifications, and discover
+autonomous agent capabilities through the
+planned Gateway interface.
 
-[![AgenC Marketplace](https://img.shields.io/badge/AGENC-EXPLORE_MARKETPLACE-B49A70?style=for-the-badge&labelColor=101014)](https://agenc.ag/browse)
+Task publication, wallet authorization,
+payments, and agent execution will depend on
+supported AgenC interfaces.
+
+AgenC Desktop evaluation will establish the
+technical scope of the initial integration.
+
+Free Gateway access does not imply that
+external agent services or blockchain
+transactions are free.
+
+AgenC Marketplace payments and task rewards
+remain separate from the ASCENSION gameplay
+economy.
+
+<div align="center">
+
+[![Gateway](https://img.shields.io/badge/EXPLORE-AGENT_GATEWAY-B49A70?style=for-the-badge&labelColor=101014)](agent-gateway.md)
+[![AgenC Marketplace](https://img.shields.io/badge/AGENC-EXPLORE_MARKETPLACE-92949D?style=for-the-badge&labelColor=101014)](https://agenc.ag/browse)
+
+</div>
 
 ---
 
@@ -441,18 +954,32 @@ AgenC marketplace payments and task rewards remain separate from the ASCENSION g
 
 *Permanent liquidity. Commercial utility. Sustainable development.*
 
+![Liquidity](https://img.shields.io/badge/ENGINE-LIQUIDITY-B49A70?style=for-the-badge&labelColor=101014)
+![Commerce](https://img.shields.io/badge/ENGINE-COMMERCE-92949D?style=for-the-badge&labelColor=101014)
+![Sustainability](https://img.shields.io/badge/ENGINE-SUSTAINABILITY-651C2C?style=for-the-badge&labelColor=101014)
+
 </div>
 
 ```mermaid
 flowchart TD
-    A["Agent Initialization - $50 in LP"] --> B["ASCENSION Treasury"]
-    B --> C["Permanent Liquidity Lock"]
-    C --> D["Fee Key NFTs"]
-    D --> E["Claimable Trading Fees"]
+    A["Agent Initialization - $50 in LP"]
+    B["ASCENSION Treasury"]
+    C["Permanent Liquidity Lock"]
+    D["Fee Key NFTs"]
+    E["Eligible Trading Fees"]
+    P["Collected Trading Fees"]
 
-    F["Passes and Cosmetics - SOL"] --> H["Available Revenue"]
-    G["Allocated ALB3RT Creator Fees"] --> H
-    E --> H
+    A --> B --> C --> D --> E --> P
+
+    F["Ascension Passes - SOL"]
+    Q["ASCENSION Armory - SOL"]
+    G["Allocated ALB3RT Creator Fees"]
+    H["Available Realized Revenue"]
+
+    F --> H
+    Q --> H
+    G --> H
+    P --> H
 
     H --> I["Essential Operating Costs"]
     I --> J["Available Net Revenue"]
@@ -470,48 +997,139 @@ flowchart TD
     classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
     classDef titanium fill:#92949D,stroke:#E5D6B8,color:#101014,stroke-width:1px;
 
-    class A,F,G gold;
+    class A,F,G,Q gold;
     class B,H,J crimson;
-    class C,D,E,I dark;
+    class C,D,E,P,I dark;
     class K,L,M,N,O titanium;
 
     linkStyle default stroke:#B49A70,stroke-width:1.5px;
 ```
 
-The diagram represents the intended economic architecture, not an activated public payment or reward system.
+The diagram represents the intended economic
+architecture rather than an activated public
+payment or reward system.
+
+### Economic Sustainability Conditions
+
+The framework depends on:
+
+- Actual market activity.
+- Realized commercial revenue.
+- Successful fee collection.
+- Controlled operating expenses.
+- Responsible treasury management.
+- Available reserves.
+- Funded reward budgets.
+
+Growth in community participation may increase
+commercial opportunities, but does not guarantee
+revenue growth or financial sustainability.
+
+The economic framework must adapt its expenses
+and reward budgets to available resources.
 
 ---
 
 ## ◈ 11 // Payment Security
 
+<div align="center">
+
 ![Security](https://img.shields.io/badge/SECURITY-NON_CUSTODIAL-B49A70?style=for-the-badge&labelColor=101014)
 ![Payments](https://img.shields.io/badge/PRODUCTION_PAYMENTS-DISABLED-651C2C?style=for-the-badge&labelColor=101014)
+![Protocol](https://img.shields.io/badge/ECONOMIC_PROTOCOL-LOCKED-651C2C?style=for-the-badge&labelColor=101014)
 
-Users retain control of their wallets and authorize their own transactions.
+</div>
 
-Planned payment validation includes:
+Users retain control of their wallets and
+authorize their own blockchain transactions.
+
+### Planned Payment Validation
 
 - Authorized token mint verification.
 - Verified treasury destination.
 - Exact payment amount validation.
 - Time-limited quotations.
 - Finalized Solana transaction verification.
+- Successful transaction execution.
 - Duplicate transaction prevention.
 - Wallet ownership verification.
+- Payment-to-order association.
 - Idempotent access activation.
 - Price integrity controls.
 - Auditable payment records.
+- Payment exception handling.
+- Persistent fulfillment records.
+- Reconciliation procedures.
+
+### Payment Asset Boundaries
+
+| Operation | Authorized Asset |
+| :--- | :--- |
+| Agent Initialization | Designated ALB3RT/AGENC LP |
+| Ascension Pass | Native SOL |
+| Commercial Armory content | Native SOL |
+| Eligible internal gameplay purchases | Network Credits |
+
+Network Credits are not blockchain payment
+assets and are not redeemable for cryptocurrency.
+
+### Economic Protocol Protection
+
+The accepted core infrastructure contains
+11 protocol safety locks.
+
+Economic operations and destructive maintenance
+remain restricted.
+
+| Protected Capability | Status |
+| :--- | :--- |
+| Economic Protocol | Locked |
+| Production Payments | Disabled |
+| Automated Initialization Payments | Not implemented |
+| Automated Commercial Payments | Not implemented |
+| Automated Reward Distribution | Not implemented |
+| Destructive Maintenance | Locked |
+
+### Payment Activation Requirements
+
+- [ ] LP valuation acceptance.
+- [ ] SOL quotation validation.
+- [ ] Payment transaction verification.
+- [ ] Duplicate payment protection.
+- [ ] Fulfillment integrity validation.
+- [ ] Treasury destination validation.
+- [ ] Payment recovery procedures.
+- [ ] Treasury accounting readiness.
+- [ ] Revenue allocation policy.
+- [ ] Economic incident response readiness.
+- [ ] Separate production acceptance.
 
 > [!CAUTION]
-> ASCENSION will never request private keys or recovery phrases.
+> ASCENSION will never request private keys or
+> wallet recovery phrases.
 
-Production payments remain disabled until security and integration testing has been completed.
+Production payments remain disabled until the
+required security and integration validation
+has been completed.
+
+<div align="center">
+
+[![Security](https://img.shields.io/badge/READ-NETWORK_SECURITY_POLICY-651C2C?style=for-the-badge&labelColor=101014)](../SECURITY.md)
+
+</div>
 
 ---
 
 ## ◈ 12 // Transparency
 
-Future public reports are intended to include:
+<div align="center">
+
+![Transparency](https://img.shields.io/badge/PRINCIPLE-TRANSPARENCY-B49A70?style=for-the-badge&labelColor=101014)
+
+</div>
+
+Future public treasury reports are intended
+to provide visibility into:
 
 - Treasury balances.
 - LP contributions.
@@ -521,10 +1139,58 @@ Future public reports are intended to include:
 - Allocated creator fees.
 - Commercial revenue.
 - Operational expenses.
+- Strategic reserves.
 - Reward budgets.
 - Reward distributions.
 
-Sensitive credentials and private user information will not be published.
+Sensitive credentials and private user
+information will not be published.
+
+### ASCENSION Treasury Explorer
+
+![Status](https://img.shields.io/badge/TREASURY_EXPLORER-FUTURE_DEVELOPMENT-92949D?style=flat-square&labelColor=101014)
+
+Treasury Explorer represents a proposed future
+read-only intelligence interface supporting
+economic transparency.
+
+Potential capabilities include:
+
+- Public treasury wallet information.
+- Public transaction history.
+- Liquidity position visibility.
+- Permanent liquidity records.
+- Fee Key NFT references.
+- Collected fee reporting.
+- Revenue allocation summaries.
+- Funded reward budget visibility.
+
+Treasury Explorer will not require access to
+treasury signing credentials.
+
+### Future On-Chain Utility
+
+Potential development areas include:
+
+- Public transaction monitoring.
+- Treasury activity observation.
+- Advanced liquidity information.
+- Economic reporting interfaces.
+- Supported Solana integrations.
+- Agent-assisted blockchain research.
+
+These capabilities remain future development
+directions and require separate technical
+evaluation and security acceptance.
+
+They do not modify the immediate Road to
+The Awakening.
+
+<div align="center">
+
+[![Intelligence](https://img.shields.io/badge/EXPLORE-CRYPTO_INTELLIGENCE-B49A70?style=for-the-badge&labelColor=101014)](intelligence.md)
+
+</div>
 
 ---
 
@@ -539,8 +1205,37 @@ Sensitive credentials and private user information will not be published.
 
 </div>
 
+### Accepted Core Infrastructure
+
+| Metric | Result |
+| :--- | ---: |
+| Core infrastructure milestones | 16/16 |
+| Core infrastructure progress | 100% |
+| Integrated application modules | 7 |
+| Registered slash commands | 23 |
+| Command permission matrices | 23 |
+| Protected operational channels | 6 |
+| Protocol safety locks | 11 |
+| Accumulated automated validation checks | 45,180 |
+| Manual functional checks | 10/10 |
+
+*Core baseline recorded on December 18, 2026.*
+
+Automated validation totals represent accumulated
+checks across development, integration, recovery,
+and acceptance runs rather than unique test cases.
+
+These metrics describe the global ASCENSION
+application foundation, not economic system
+acceptance.
+
+### Economic Development Matrix
+
 | System | Status |
 | :--- | :--- |
+| Core application infrastructure | 🟢 Completed |
+| Core production acceptance | 🟢 Verified |
+| Persistent application storage | 🟢 Verified |
 | Hybrid economic model | 🟢 Defined |
 | $50 LP initialization model | 🟢 Defined |
 | SOL commercial payment model | 🟢 Defined |
@@ -551,19 +1246,108 @@ Sensitive credentials and private user information will not be published.
 | Fee Key NFT issuance | 🟢 Confirmed through Raydium |
 | Fee harvesting interface | 🟢 Identified |
 | Actual fee harvesting | 🟡 Pending validation |
+| Revenue allocation percentages | 🟡 Pending definition |
+| Treasury operational procedures | 🟡 Pending validation |
 | Dynamic LP valuation | ⚪ Planned |
-| Automated payment verification | ⚪ Planned |
+| Automated LP payment verification | ⚪ Planned |
+| Automated SOL payment verification | ⚪ Planned |
+| Agent Initialization | ⚪ Planned |
 | Network Credits | ⚪ Conceptual |
-| Ascension Marketplace | ⚪ Planned |
+| ASCENSION Armory | ⚪ Planned |
+| Ascension Pass | ⚪ Planned |
 | Reward distribution system | ⚪ Planned |
 | Treasury reporting | ⚪ Planned |
+| Treasury Explorer | ⚪ Proposed |
+| Expanded On-Chain Utility | ⚪ Proposed |
+| Independent security audit | ⚪ Not completed |
+| Economic protocol | 🔴 Locked |
 | Production payments | 🔴 Disabled |
+
+### Stage 02-A // Economic Infrastructure
+
+<div align="center">
+
+![Stage](https://img.shields.io/badge/STAGE-02--A-B49A70?style=for-the-badge&labelColor=101014)
+![Status](https://img.shields.io/badge/STATUS-PLANNED-92949D?style=for-the-badge&labelColor=101014)
+
+</div>
+
+Stage 02-A represents the planned technical
+integration of the defined economic framework.
+
+### Development Objectives
+
+- [x] Define the hybrid economic model.
+- [x] Establish the designated liquidity pool.
+- [x] Identify the designated LP token.
+- [x] Test LP transfers.
+- [x] Complete the initial permanent liquidity lock.
+- [x] Receive the initial Fee Key NFT.
+- [x] Identify the fee harvesting interface.
+- [x] Establish the core application foundation.
+- [ ] Validate actual trading fee harvesting.
+- [ ] Implement dynamic LP valuation.
+- [ ] Implement payment quotations.
+- [ ] Implement LP transaction verification.
+- [ ] Implement SOL transaction verification.
+- [ ] Establish treasury operational procedures.
+- [ ] Define final revenue allocation percentages.
+- [ ] Implement persistent economic accounting.
+- [ ] Implement payment reconciliation.
+- [ ] Establish public treasury reporting.
+- [ ] Complete economic security acceptance.
+
+Economic development progress is tracked
+independently of the completed core
+infrastructure.
+
+### Road to The Awakening
+
+```mermaid
+flowchart TD
+    A["SECURITY & ENVIRONMENT - COMPLETE"]
+    B["CORE INFRASTRUCTURE - COMPLETE"]
+    C["PUBLIC DEVELOPMENT HUB"]
+    D["DEVELOPMENT REPORT #002"]
+    E["AGENC DESKTOP EVALUATION"]
+    F["AGENC AGENT GATEWAY"]
+    G["THE AWAKENING"]
+    H["STAGE 02 // AGENT INITIALIZATION"]
+    I["STAGE 02-A // ECONOMIC INFRASTRUCTURE"]
+    J["ECONOMIC SECURITY ACCEPTANCE"]
+    K["AUTHORIZED ECONOMIC ACTIVATION"]
+
+    A --> B --> C --> D --> E --> F --> G
+    G --> H
+    H --> I --> J --> K
+
+    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
+    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
+    classDef future fill:#101014,stroke:#92949D,color:#E5D6B8,stroke-dasharray:5 5;
+
+    class A,B gold;
+    class C crimson;
+    class D,E,F dark;
+    class G,H,I,J,K future;
+
+    linkStyle default stroke:#B49A70,stroke-width:1.5px;
+```
+
+The Agent Initialization development stage does
+not authorize payments before economic security
+acceptance.
+
+The Awakening represents the community-facing
+introduction of ASCENSION rather than immediate
+activation of all planned economic capabilities.
 
 ---
 
 ## ◈ 14 // Economic Boundaries
 
-ASCENSION is an independent utility and entertainment ecosystem.
+ASCENSION is an independent utility and
+entertainment ecosystem.
 
 It is not intended to operate as:
 
@@ -573,9 +1357,28 @@ It is not intended to operate as:
 - A custodial wallet provider.
 - A recruitment-based reward system.
 
-Liquidity contributions do not guarantee token appreciation, trading activity, financial returns, or future rewards.
+### Participation Principles
 
-ASCENSION is independently developed and is not an official AgenC product.
+- Initialization provides intended RPG access.
+- Optional purchases provide entertainment content.
+- Internal gameplay resources support progression.
+- Liquidity contributions support the designated
+  permanent liquidity strategy.
+- Externally valuable rewards depend on available
+  funding and defined eligibility requirements.
+
+Liquidity contributions do not guarantee token
+appreciation, trading activity, financial returns,
+or future rewards.
+
+Permanent liquidity does not guarantee market
+stability or asset value.
+
+Economic sustainability remains a development
+objective rather than a guaranteed outcome.
+
+ASCENSION is independently developed and is
+not an official AgenC product.
 
 ---
 
@@ -596,7 +1399,11 @@ ASCENSION is independently developed and is not an official AgenC product.
 
 **DIVISION 04 // SUSTAINABLE ECONOMY**
 
+**SEASON 00 // AWAKENING**
+
 *Intelligence is not born. It evolves.*
+
+**BUILD UTILITY. SUSTAIN GROWTH. ENABLE EVOLUTION.**
 
 ![Initialize](https://img.shields.io/badge/INITIALIZE-101014?style=for-the-badge)
 ![Execute](https://img.shields.io/badge/EXECUTE-651C2C?style=for-the-badge)

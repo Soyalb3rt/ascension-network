@@ -24,8 +24,8 @@ The network is designed to connect agent-powered utility, crypto intelligence, c
 
 ### Latest Development Report
 
+- [Development Report #002 — Core Infrastructure Closure](reports/DEV-REPORT-002.md)
 - [Development Report #001 — The Awakening](reports/DEV-REPORT-001.md)
-- Development Report #002 — Core Infrastructure Closure (Upcoming)
 
 ### Project Documentation
 

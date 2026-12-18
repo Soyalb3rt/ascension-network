@@ -1,111 +1,74 @@
-<div align="center">
-
-<img src="media/branding/ascension-banner.jpg" width="100%" alt="ASCENSION Network">
 
 # ASCENSION // DEVELOPMENT ROADMAP
 
-### STRATEGIC DEVELOPMENT COMMAND
+> Initialize. Execute. Ascend.
 
-*Initialize. Execute. Ascend.*
+![Status](https://img.shields.io/badge/Status-Active_Development-B49A70)
+![Season](https://img.shields.io/badge/Season_00-Awakening-651C2C)
+![Infrastructure](https://img.shields.io/badge/Core_Infrastructure-100%25-B49A70)
+![Milestones](https://img.shields.io/badge/Core_Milestones-16%2F16-101014)
+![Validation](https://img.shields.io/badge/Validation_Checks-45180-101014)
 
-![Status](https://img.shields.io/badge/STATUS-ACTIVE_DEVELOPMENT-B49A70?style=for-the-badge&labelColor=101014)
-![Season](https://img.shields.io/badge/SEASON_00-AWAKENING-651C2C?style=for-the-badge&labelColor=101014)
-![Network](https://img.shields.io/badge/NETWORK-SOLANA-92949D?style=for-the-badge&labelColor=101014)
+## Development Overview
 
-![Core](https://img.shields.io/badge/CORE_INFRASTRUCTURE-75%25-B49A70?style=flat-square&labelColor=101014)
-![Economy](https://img.shields.io/badge/ECONOMIC_MODEL-DEFINED-2E7D32?style=flat-square&labelColor=101014)
-![Payments](https://img.shields.io/badge/PRODUCTION_PAYMENTS-DISABLED-651C2C?style=flat-square&labelColor=101014)
+ASCENSION follows a milestone-based development strategy focused on security, practical utility, autonomous intelligence, sustainable growth, and an evolving agent-powered RPG universe.
 
----
+The foundational infrastructure has completed production acceptance.
 
-**BUILD THE NETWORK. BECOME THE AGENT.**
+The next development phase focuses on public documentation, AgenC integration, and preparation for The Awakening.
 
-</div>
+## Development Stages
 
-## ◈ Development Overview
+| Stage | Milestone | Status |
+|---|---|---|
+| 00 | Security & Environment | Completed — 100% |
+| 01 | Core Infrastructure | Completed — 100% |
+| 01-A | Public Development Hub | In Progress |
+| 01-B | AgenC Agent Gateway | Planned |
+| 02 | Agent Initialization | Planned |
+| 03 | Character Architecture | Planned |
+| 04 | Contract Network | Planned |
+| 05 | Combat Engine | Planned |
+| 06 | Inventory & Equipment | Planned |
+| 07 | Agent Marketplace | Planned |
+| 08 | Ascension Cycles | Planned |
+| 09 | Treasury & Sustainability | Planned |
+| 10 | Ecosystem Expansion | Planned |
 
-ASCENSION is being developed through structured milestones, prioritizing security, real-world utility, sustainable growth, and an evolving agent-powered RPG experience.
-
-Each stage introduces new capabilities to the ecosystem.
-
-The development strategy combines four core divisions:
-
-| Division | Strategic Objective |
-| :--- | :--- |
-| Crypto Intelligence | Accessible market intelligence |
-| Agent Gateway | Autonomous agent accessibility |
-| ASCENSION RPG | Interactive entertainment |
-| Sustainable Economy | Permanent liquidity and operational sustainability |
-
-Blockchain infrastructure development may advance independently of application development.
-
----
-
-## ◈ Strategic Development Map
+## Strategic Development Progress
 
 ```mermaid
 flowchart TD
-    A["00 // Security and Environment"] --> B["01 // Core Infrastructure"]
-    B --> C["01-A // Public Development Hub"]
-    B --> D["01-B // AgenC Agent Gateway"]
-    B --> E["02 // Agent Initialization"]
-    F["02-A // Economic Infrastructure"] --> E
-    E --> G["03 // Character Architecture"]
-    G --> H["04 // Contract Network"]
-    H --> I["05 // Combat Engine"]
-    I --> J["06 // Inventory and Equipment"]
-    J --> K["07 // Agent Marketplace"]
-    K --> L["08 // Ascension Cycles"]
-    F --> M["09 // Treasury and Sustainability"]
-    M --> E
-    M --> K
-    L --> N["10 // Ecosystem Expansion"]
-    M --> N
+    A["00 // SECURITY & ENVIRONMENT<br/>100% COMPLETE"]
+    B["01 // CORE INFRASTRUCTURE<br/>100% COMPLETE"]
+    C["01-A // PUBLIC DEVELOPMENT HUB<br/>IN PROGRESS"]
+    D["DEVELOPMENT REPORT #002"]
+    E["AGENC DESKTOP EVALUATION"]
+    F["01-B // AGENC AGENT GATEWAY"]
+    G["THE AWAKENING<br/>PUBLIC LAUNCH"]
+    H["02 // AGENT INITIALIZATION"]
+    I["03-10 // UNIVERSE EXPANSION"]
 
-    classDef completed fill:#2E7D32,stroke:#B49A70,color:#FFFFFF;
-    classDef active fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
+    A --> B --> C --> D --> E --> F --> G --> H --> I
+
+    classDef completed fill:#101014,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
+    classDef active fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
     classDef planned fill:#101014,stroke:#92949D,color:#E5D6B8;
-    classDef economy fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
+    classDef awakening fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:3px;
 
-    class A completed;
-    class B,C active;
-    class D,E,G,H,I,J,K,L,M,N planned;
-    class F economy;
-
-    linkStyle default stroke:#B49A70,stroke-width:1.5px;
+    class A,B completed;
+    class C active;
+    class D,E,F,H,I planned;
+    class G awakening;
 ```
 
-The roadmap illustrates development dependencies rather than fixed release dates.
-
 ---
 
-## ◈ Development Stages
+## STAGE 00 // SECURITY & ENVIRONMENT
 
-| Stage | Milestone | Status |
-| :---: | :--- | :--- |
-| 00 | Security & Environment | 🟢 Completed |
-| 01 | Core Infrastructure | 🟡 In Progress — 75% |
-| 01-A | Public Development Hub | 🟡 In Progress |
-| 01-B | AgenC Agent Gateway | ⚪ Planned |
-| 02 | Agent Initialization | ⚪ Planned |
-| 02-A | Economic Infrastructure | 🟡 In Progress |
-| 03 | Character Architecture | ⚪ Planned |
-| 04 | Contract Network | ⚪ Planned |
-| 05 | Combat Engine | ⚪ Planned |
-| 06 | Inventory & Equipment | ⚪ Planned |
-| 07 | Agent Marketplace | ⚪ Planned |
-| 08 | Ascension Cycles | ⚪ Planned |
-| 09 | Treasury & Sustainability | ⚪ Planned |
-| 10 | Ecosystem Expansion | ⚪ Planned |
+![Progress](https://img.shields.io/badge/Progress-100%25-B49A70)
 
----
-
-## ◈ STAGE 00 // SECURITY & ENVIRONMENT
-
-![Stage](https://img.shields.io/badge/STAGE-00-B49A70?style=for-the-badge&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-COMPLETED-2E7D32?style=flat-square&labelColor=101014)
-
-> Establish the foundation.
+**Status: COMPLETED**
 
 - [x] Development environment preparation.
 - [x] Legacy system cleanup.
@@ -115,62 +78,106 @@ The roadmap illustrates development dependencies rather than fixed release dates
 
 ---
 
-## ◈ STAGE 01 // CORE INFRASTRUCTURE
+## STAGE 01 // CORE INFRASTRUCTURE
 
-![Stage](https://img.shields.io/badge/STAGE-01-B49A70?style=for-the-badge&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-IN_PROGRESS-B49A70?style=flat-square&labelColor=101014)
+![Progress](https://img.shields.io/badge/Progress-100%25-B49A70)
+![Milestones](https://img.shields.io/badge/Milestones-16%2F16-101014)
 
-> Build the intelligence layer.
+**Status: COMPLETED**
 
-<div align="center">
+**Closure date: December 18, 2026.**
 
-![Progress](https://img.shields.io/badge/CORE_INFRASTRUCTURE-75%25-B49A70?style=for-the-badge&labelColor=101014)
-![Milestones](https://img.shields.io/badge/MILESTONES-12%2F16-92949D?style=flat-square&labelColor=101014)
+| Milestone | Development Area | Status |
+|---|---|---|
+| 01 | Project Identity & Universe | Completed |
+| 02 | Agent 001 Identity | Completed |
+| 03 | Security Foundation | Completed |
+| 04 | Version Control Initialization | Completed |
+| 05 | Configuration Architecture | Completed |
+| 06 | Persistent Database | Completed |
+| 07 | Core Bot Engine | Completed |
+| 08 | ASCENSION Integration | Completed |
+| 09 | Community & Network Access | Completed |
+| 10 | Crypto Intelligence | Completed |
+| 11 | Intelligence Feed V2 | Completed |
+| 12 | Autonomous Signal Alerts | Completed |
+| 13 | Network Security | Completed |
+| 14 | ASCENSION Terminal | Completed |
+| 15 | Administration | Completed |
+| 16 | Production Integration | Completed |
 
-🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨⬛⬛⬛⬛
+### MILESTONE 15 // ADMINISTRATION
 
-</div>
+**Status: COMPLETED**
 
-- [x] Project identity and universe.
-- [x] Agent 001 identity.
-- [x] Security foundation.
-- [x] Version control initialization.
-- [x] Configuration architecture.
-- [x] Persistent database.
-- [x] Core bot engine.
-- [x] ASCENSION integration.
-- [x] Community and network access.
-- [x] Crypto Intelligence.
-- [x] Intelligence Feed V2.
-- [x] Autonomous Signal Alerts.
-- [ ] Network Security.
-- [ ] Ascension Terminal.
-- [ ] Administration.
-- [ ] Production integration testing.
+- [x] Administrative access controls.
+- [x] Operational diagnostics.
+- [x] Administrative command infrastructure.
+- [x] Protected execution workflows.
+- [x] Confirmation controls.
+- [x] Maintenance safeguards.
+- [x] Administrative recovery mechanisms.
+- [x] Operational audit infrastructure.
 
-Completed milestones have been validated locally.
+### MILESTONE 16 // PRODUCTION INTEGRATION
 
-Production deployment remains pending.
+**Status: COMPLETED**
 
-### Current Development Metrics
+| Step | Validation Area | Status |
+|---|---|---|
+| 16.1 | Production Readiness Inspection | Completed |
+| 16.2 | Runtime Configuration & Security | Completed |
+| 16.3 | Full Application Recovery | Completed |
+| 16.4 | Process Supervision & Singleton | Completed |
+| 16.5 | Startup & Shutdown Lifecycle | Completed |
+| 16.6 | External Providers & Resilience | Completed |
+| 16.7 | End-to-End Functional Validation | Completed |
+| 16.8 | Persistence & Restart Recovery | Completed |
+| 16.9 | Final Production Acceptance | Completed |
+| 16.10 | Core Infrastructure Closure | Completed |
 
-| Metric | Current |
-| :--- | ---: |
-| Integrated modules | 4 |
-| Locally tested slash commands | 8 |
-| Configured intelligence sources | 8 |
-| Completed milestones | 12/16 |
+### Production Acceptance Metrics
 
-[Explore Crypto Intelligence](docs/intelligence.md)
+| Metric | Result |
+|---|---:|
+| Core Milestones | 16/16 |
+| Accumulated Automated Validation Checks | 45,180 |
+| Manual Functional Checks | 10/10 |
+| Production Source Files | 36 |
+| Integrated Core Modules | 7 |
+| Registered Slash Commands | 23 |
+| Command Permission Matrices | 23 |
+| Protected Operational Channels | 6 |
+| Protocol Safety Locks | 11 |
+| Controlled Production Restart Cycles | 2/2 |
+| Remotely Verified New Intelligence Deliveries | 4/4 |
+| Intelligence Publications | 58 |
+
+Automated validation totals represent cumulative checks across development, integration, recovery, and acceptance runs rather than unique test cases.
+
+### Infrastructure Closure
+
+- [x] Production acceptance completed.
+- [x] Persistent storage integrity verified.
+- [x] Remote command contract verified.
+- [x] Runtime supervision verified.
+- [x] Controlled restart recovery verified.
+- [x] Private recovery baseline created.
+- [x] Core infrastructure closure recorded.
+
+Economic operations and destructive maintenance remain locked.
+
+Public launch remains a separate development milestone.
 
 ---
 
-## ◈ STAGE 01-A // PUBLIC DEVELOPMENT HUB
+## STAGE 01-A // PUBLIC DEVELOPMENT HUB
 
-![Stage](https://img.shields.io/badge/STAGE-01--A-B49A70?style=for-the-badge&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-IN_PROGRESS-B49A70?style=flat-square&labelColor=101014)
+![Status](https://img.shields.io/badge/Status-In_Progress-651C2C)
 
-> Build in public.
+**Status: IN PROGRESS**
+
+### Public Development Foundation
 
 - [x] Public GitHub repository.
 - [x] Project branding.
@@ -180,194 +187,113 @@ Production deployment remains pending.
 - [x] Security policy.
 - [x] Ecosystem documentation.
 - [x] Development Report #001.
-- [x] Hybrid economic model documentation.
-- [ ] Complete economic documentation synchronization.
+
+### Core Infrastructure Synchronization
+
+- [x] Core infrastructure closure.
+- [x] Private baseline verification.
+- [x] Public repository review.
+- [x] Project overview synchronization.
+- [ ] Development roadmap synchronization.
+- [ ] Development changelog synchronization.
+- [ ] Security documentation synchronization.
+- [ ] Ecosystem documentation synchronization.
+- [ ] Development Report #002.
+- [ ] Public documentation acceptance.
 - [ ] Community development announcement.
 
-The public repository serves as the official development information hub for the independent ASCENSION project.
+The public development hub provides documentation, development transparency, and ecosystem information.
 
-[Read Development Report #001](reports/DEV-REPORT-001.md)
+Internal source code and sensitive operational infrastructure remain private.
 
 ---
 
-## ◈ STAGE 01-B // AGENC AGENT GATEWAY
+## AGENC DESKTOP // TECHNICAL EVALUATION
 
-![Stage](https://img.shields.io/badge/STAGE-01--B-B49A70?style=for-the-badge&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-PLANNED-92949D?style=flat-square&labelColor=101014)
-![Access](https://img.shields.io/badge/ACCESS-FREE-B49A70?style=flat-square&labelColor=101014)
+**Status: PLANNED**
 
-> Discover. Connect. Execute.
+Before implementing the AgenC Agent Gateway, ASCENSION will evaluate the available AgenC Desktop capabilities and supported integration interfaces.
 
-A Discord-based interface designed to simplify access to the AgenC ecosystem.
+- [ ] AgenC Desktop environment evaluation.
+- [ ] Supported agent interaction interfaces.
+- [ ] Marketplace access capabilities.
+- [ ] Task lifecycle compatibility.
+- [ ] Authentication and authorization requirements.
+- [ ] Agent communication feasibility.
+- [ ] Non-custodial integration requirements.
+- [ ] Integration security assessment.
+
+The evaluation will determine the technical scope of the Agent Gateway.
+
+---
+
+## STAGE 01-B // AGENC AGENT GATEWAY
+
+**Status: PLANNED**
+
+A Discord-native gateway intended to improve access to AgenC agents, services, and marketplace workflows.
 
 - [ ] Marketplace discovery.
 - [ ] Agent directory.
 - [ ] Service catalog.
-- [ ] Structured task preparation.
+- [ ] Structured task creation.
 - [ ] Persistent task drafts.
-- [ ] Task specification export.
-- [ ] Official marketplace navigation.
 - [ ] Task tracking and notifications.
 - [ ] Marketplace activity monitoring.
 - [ ] Referral integration feasibility.
 - [ ] Marketplace node feasibility.
+- [ ] Agent Gateway security validation.
+- [ ] Integration acceptance.
 
-Core Agent Gateway functionality is intended to remain accessible without paid RPG initialization.
+Transaction authorization, task execution, and settlement are intended to remain within AgenC.
 
-Task publication, wallet authorization, payment, execution, and settlement are intended to remain within supported AgenC marketplace infrastructure.
-
-Integration capabilities depend on supported AgenC interfaces.
-
-<div align="center">
-
-[![Documentation](https://img.shields.io/badge/AGENT_GATEWAY-DOCUMENTATION-B49A70?style=for-the-badge&labelColor=101014)](docs/agent-gateway.md)
-[![Marketplace](https://img.shields.io/badge/AGENC-MARKETPLACE-92949D?style=for-the-badge&labelColor=101014)](https://agenc.ag/browse)
-
-</div>
+Implementation depends on supported interfaces and the results of the technical evaluation.
 
 ---
 
-## ◈ STAGE 02 // AGENT INITIALIZATION
+## THE AWAKENING // PUBLIC LAUNCH
 
-![Stage](https://img.shields.io/badge/STAGE-02-B49A70?style=for-the-badge&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-PLANNED-92949D?style=flat-square&labelColor=101014)
+![Season](https://img.shields.io/badge/Season_00-THE_AWAKENING-651C2C)
 
-> Every agent begins somewhere.
+**Status: PLANNED**
 
-<div align="center">
+The Awakening represents the transition from foundational development to public network participation.
 
-![Price](https://img.shields.io/badge/INITIALIZATION-50_USD-B49A70?style=for-the-badge&labelColor=101014)
-![Payment](https://img.shields.io/badge/PAYMENT-ALB3RT%2FAGENC_LP-651C2C?style=for-the-badge&labelColor=101014)
-![Frequency](https://img.shields.io/badge/ACCESS-ONE_TIME-92949D?style=for-the-badge&labelColor=101014)
+### Launch Requirements
 
-</div>
+- [x] Security and environment foundation.
+- [x] Core infrastructure acceptance.
+- [ ] Public development hub synchronization.
+- [ ] Development Report #002.
+- [ ] AgenC Desktop evaluation.
+- [ ] Agent Gateway acceptance.
+- [ ] Public launch preparation.
+- [ ] Community onboarding.
 
-Agent initialization will require a one-time payment equivalent to $50 USD in LP tokens from the designated ALB3RT/AGENC liquidity pool.
+The Awakening does not represent the completion of the entire RPG universe or the activation of all economic systems.
 
-- [x] Initialization economic model defined.
+---
+
+## STAGE 02 // AGENT INITIALIZATION
+
+**Status: PLANNED**
+
 - [ ] Agent registration.
 - [ ] Initialization workflow.
 - [ ] Persistent agent profiles.
-- [ ] Dynamic LP valuation.
-- [ ] Time-limited payment quotations.
-- [ ] Wallet ownership verification.
-- [ ] Solana LP payment integration.
-- [ ] Authorized LP mint verification.
-- [ ] Treasury destination verification.
-- [ ] Finalized transaction verification.
-- [ ] Duplicate payment prevention.
+- [ ] Solana payment integration.
+- [ ] Transaction verification.
 - [ ] Automated role assignment.
-- [ ] Payment audit records.
-- [ ] End-to-end integration testing.
 
-> [!IMPORTANT]
-> Public initialization payments remain disabled until payment security, valuation controls, treasury policies, and integration testing are completed.
+Existing profile infrastructure provides a foundation for future initialization workflows.
 
----
-
-## ◈ STAGE 02-A // ECONOMIC INFRASTRUCTURE
-
-![Stage](https://img.shields.io/badge/STAGE-02--A-B49A70?style=for-the-badge&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-IN_PROGRESS-B49A70?style=flat-square&labelColor=101014)
-
-> Establish permanent liquidity and commercial utility.
-
-This parallel development track establishes the blockchain infrastructure supporting the ASCENSION economic model.
-
-<div align="center">
-
-![Liquidity](https://img.shields.io/badge/LIQUIDITY-ALB3RT%2FAGENC-B49A70?style=for-the-badge&labelColor=101014)
-![Commerce](https://img.shields.io/badge/COMMERCE-SOL-92949D?style=for-the-badge&labelColor=101014)
-![Protocol](https://img.shields.io/badge/PROTOCOL-RAYDIUM-651C2C?style=for-the-badge&labelColor=101014)
-
-</div>
-
-### Phase A // Liquidity Foundation
-
-![Status](https://img.shields.io/badge/PHASE-A_COMPLETED-2E7D32?style=flat-square&labelColor=101014)
-
-- [x] Hybrid LP and SOL economic model defined.
-- [x] ALB3RT/AGENC liquidity pair established.
-- [x] Raydium CPMM pool created.
-- [x] Trading fee tier configured.
-- [x] LP token mint identified.
-- [x] LP wallet visibility tested.
-- [x] LP transfer functionality tested.
-
-### Phase B // Permanent Liquidity
-
-![Status](https://img.shields.io/badge/PHASE-B_IN_PROGRESS-B49A70?style=flat-square&labelColor=101014)
-
-- [x] Raydium Burn & Earn mechanism identified.
-- [x] Initial partial permanent liquidity lock.
-- [x] Fee Key NFT issuance.
-- [x] Fee harvesting interface identified.
-- [ ] Actual trading fee harvesting validation.
-- [ ] Liquidity locking batch procedures.
-- [ ] Fee Key NFT security procedures.
-- [ ] Permanent liquidity audit records.
-
-### Phase C // Treasury Foundation
-
-![Status](https://img.shields.io/badge/PHASE-C_IN_PROGRESS-B49A70?style=flat-square&labelColor=101014)
-
-- [x] Treasury wallet structure established.
-- [x] Operations wallet designated.
-- [x] Rewards wallet designated.
-- [ ] Treasury security policy.
-- [ ] Creator fee accounting.
-- [ ] Trading fee accounting.
-- [ ] Operational reserve policy.
-- [ ] Revenue allocation policy.
-- [ ] Treasury reporting procedures.
-
-### Phase D // Economic Integration
-
-![Status](https://img.shields.io/badge/PHASE-D_PLANNED-92949D?style=flat-square&labelColor=101014)
-
-- [ ] Reliable external price sources.
-- [ ] Dynamic LP valuation engine.
-- [ ] Price manipulation safeguards.
-- [ ] Payment quotation engine.
-- [ ] Automated LP payment verification.
-- [ ] Automated SOL purchase verification.
-- [ ] Payment reconciliation.
-- [ ] Economic integration testing.
-- [ ] Production activation review.
-
-### Infrastructure Snapshot
-
-| Component | Configuration |
-| :--- | :--- |
-| Network | Solana |
-| Liquidity protocol | Raydium |
-| Pool type | CPMM |
-| Liquidity pair | ALB3RT / AGENC |
-| Trading fee tier | 0.25% |
-| Initial permanent lock | 1.240499441 LP |
-| Fee Key NFT | Issued |
-| Agent initialization | $50 USD equivalent in LP |
-| Optional commercial purchases | SOL |
-| Public payments | Disabled |
-
-The initial liquidity lock represents approximately 1% of the original LP position at the time of locking.
-
-Actual fee harvesting and automated economic integration remain pending.
-
-<div align="center">
-
-[![Economy](https://img.shields.io/badge/SUSTAINABLE_ECONOMY-DOCUMENTATION-B49A70?style=for-the-badge&labelColor=101014)](docs/economy.md)
-
-</div>
+Economic activation requires separate development and security acceptance.
 
 ---
 
-## ◈ STAGE 03 // CHARACTER ARCHITECTURE
+## STAGE 03 // CHARACTER ARCHITECTURE
 
-![Stage](https://img.shields.io/badge/STAGE-03-B49A70?style=for-the-badge&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-PLANNED-92949D?style=flat-square&labelColor=101014)
-
-> Define your intelligence.
+**Status: PLANNED**
 
 - [ ] Original character system.
 - [ ] Agent architectures.
@@ -375,16 +301,12 @@ Actual fee harvesting and automated economic integration remain pending.
 - [ ] Experience and progression.
 - [ ] Rank evolution.
 - [ ] Capability development.
-- [ ] Persistent character statistics.
 
 ---
 
-## ◈ STAGE 04 // CONTRACT NETWORK
+## STAGE 04 // CONTRACT NETWORK
 
-![Stage](https://img.shields.io/badge/STAGE-04-B49A70?style=for-the-badge&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-PLANNED-92949D?style=flat-square&labelColor=101014)
-
-> Execute the mission.
+**Status: PLANNED**
 
 - [ ] Mission architecture.
 - [ ] Contract board.
@@ -392,18 +314,12 @@ Actual fee harvesting and automated economic integration remain pending.
 - [ ] Agent assignments.
 - [ ] Mission progression.
 - [ ] Reward balancing.
-- [ ] Network Credits integration.
-
-Internal RPG contracts are separate from real-world AgenC marketplace tasks.
 
 ---
 
-## ◈ STAGE 05 // COMBAT ENGINE
+## STAGE 05 // COMBAT ENGINE
 
-![Stage](https://img.shields.io/badge/STAGE-05-B49A70?style=for-the-badge&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-PLANNED-92949D?style=flat-square&labelColor=101014)
-
-> Adapt. Engage. Overcome.
+**Status: PLANNED**
 
 - [ ] Combat mechanics.
 - [ ] Agent statistics.
@@ -414,12 +330,9 @@ Internal RPG contracts are separate from real-world AgenC marketplace tasks.
 
 ---
 
-## ◈ STAGE 06 // INVENTORY & EQUIPMENT
+## STAGE 06 // INVENTORY & EQUIPMENT
 
-![Stage](https://img.shields.io/badge/STAGE-06-B49A70?style=for-the-badge&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-PLANNED-92949D?style=flat-square&labelColor=101014)
-
-> Upgrade your capabilities.
+**Status: PLANNED**
 
 - [ ] Persistent inventory.
 - [ ] Equipment system.
@@ -427,49 +340,40 @@ Internal RPG contracts are separate from real-world AgenC marketplace tasks.
 - [ ] Character skins.
 - [ ] Loot distribution.
 - [ ] Collectible integration.
-- [ ] Cosmetic customization.
-
-### Planned Rarity System
-
-![Common](https://img.shields.io/badge/COMMON-92949D?style=flat-square)
-![Rare](https://img.shields.io/badge/RARE-3478A8?style=flat-square)
-![Epic](https://img.shields.io/badge/EPIC-7653A6?style=flat-square)
-![Legendary](https://img.shields.io/badge/LEGENDARY-B49A70?style=flat-square)
-![Mythic](https://img.shields.io/badge/MYTHIC-651C2C?style=flat-square)
 
 ---
 
-## ◈ STAGE 07 // AGENT MARKETPLACE
+## STAGE 07 // ASCENSION ARMORY
 
-![Stage](https://img.shields.io/badge/STAGE-07-B49A70?style=for-the-badge&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-PLANNED-92949D?style=flat-square&labelColor=101014)
-![Commerce](https://img.shields.io/badge/PAYMENT_ASSET-SOL-B49A70?style=flat-square&labelColor=101014)
+**Status: PLANNED**
 
-> Personalize your evolution.
+An internal RPG utility system focused exclusively on
+character customization, equipment, and digital
+collectibles within the ASCENSION universe.
 
 - [ ] Digital item catalog.
-- [ ] Equipment store.
+- [ ] Equipment and accessories.
+- [ ] Character skins.
 - [ ] Cosmetic content.
-- [ ] Collectibles.
-- [ ] Product pricing framework.
-- [ ] SOL payment integration.
+- [ ] Digital collectibles.
 - [ ] Purchase verification.
-- [ ] Automated item delivery.
-- [ ] Purchase audit records.
-- [ ] Marketplace balancing.
+- [ ] In-game economy balancing.
 
-Optional commercial products will use SOL.
+The ASCENSION Armory is exclusively designed for
+in-game utility and entertainment.
 
-The marketplace will prioritize entertainment and customization rather than disproportionate competitive advantages.
+It is not an autonomous agent marketplace and does
+not compete with the AgenC Marketplace.
+
+All autonomous agent services, task execution,
+and marketplace-related integrations are intended
+to operate through the AgenC ecosystem.
 
 ---
 
-## ◈ STAGE 08 // ASCENSION CYCLES
+## STAGE 08 // ASCENSION CYCLES
 
-![Stage](https://img.shields.io/badge/STAGE-08-B49A70?style=for-the-badge&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-PLANNED-92949D?style=flat-square&labelColor=101014)
-
-> Evolution never ends.
+**Status: PLANNED**
 
 - [ ] Seasonal progression.
 - [ ] Narrative chapters.
@@ -477,197 +381,151 @@ The marketplace will prioritize entertainment and customization rather than disp
 - [ ] Anomalies.
 - [ ] Leaderboards.
 - [ ] Ascension Pass.
-- [ ] Seasonal cosmetic rewards.
-- [ ] Funded event reward budgets.
-
-Ascension Passes are intended to be optional purchases using SOL.
-
-<div align="center">
-
-![Season](https://img.shields.io/badge/SEASON_00-THE_AWAKENING-651C2C?style=for-the-badge&labelColor=101014)
-
-| Chapter | Operation |
-| :---: | :--- |
-| 01 | Initialization |
-| 02 | First Execution |
-| 03 | Signal Lost |
-| 04 | The Dominion |
-| 05 | Ascension |
-
-</div>
-
-[Explore the RPG Universe](docs/rpg-universe.md)
 
 ---
 
-## ◈ STAGE 09 // TREASURY & SUSTAINABILITY
+## STAGE 09 // TREASURY & SUSTAINABILITY
 
-![Stage](https://img.shields.io/badge/STAGE-09-B49A70?style=for-the-badge&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-PLANNED-92949D?style=flat-square&labelColor=101014)
+**Status: PLANNED**
 
-> Utility creates value. Sustainability preserves it.
-
-The operational treasury system will build upon the infrastructure established during Stage 02-A.
-
-### Treasury Management
-
-- [ ] Treasury accounting system.
+- [ ] Treasury architecture.
 - [ ] Revenue tracking.
-- [ ] Creator fee reconciliation.
-- [ ] Liquidity fee reconciliation.
-- [ ] SOL commercial revenue accounting.
 - [ ] Transparent reporting.
+- [ ] Sustainable reward allocation.
 - [ ] Operational reserves.
-- [ ] Treasury security controls.
-
-### Revenue Allocation
-
-- [ ] Essential operating cost framework.
-- [ ] Development and operations budget.
-- [ ] Community reward allocation.
-- [ ] Liquidity expansion allocation.
-- [ ] Strategic reserve allocation.
-- [ ] Marketing and growth allocation.
-- [ ] Final revenue allocation percentages.
-
-### Sustainable Reward System
-
-- [ ] Reward eligibility framework.
-- [ ] Predefined reward budgets.
-- [ ] Distribution controls.
-- [ ] Reward transaction records.
 - [ ] Economic balancing.
-- [ ] Insufficient revenue safeguards.
 
-```mermaid
-flowchart TD
-    A["Eligible LP Trading Fees"] --> D["Available Revenue"]
-    B["Allocated ALB3RT Creator Fees"] --> D
-    C["SOL Commercial Revenue"] --> D
-    D --> E["Essential Operating Costs"]
-    E --> F["Available Net Revenue"]
-    F --> G["Development"]
-    F --> H["Community Rewards"]
-    F --> I["Liquidity Expansion"]
-    F --> J["Strategic Reserve"]
-    F --> K["Marketing"]
+Economic development will prioritize utility, sustainability, and transparent resource management.
 
-    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014;
-    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
-    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8;
-    classDef titanium fill:#92949D,stroke:#E5D6B8,color:#101014;
-
-    class A,B,C gold;
-    class D,F crimson;
-    class E dark;
-    class G,H,I,J,K titanium;
-
-    linkStyle default stroke:#B49A70,stroke-width:1.5px;
-```
-
-> [!IMPORTANT]
-> Reward budgets must be supported by available resources. Permanently locked liquidity principal cannot fund operating expenses or rewards.
-
-Minimum treasury controls and accounting procedures must be established before public payment activation, regardless of the final Stage 09 implementation schedule.
+No guaranteed financial returns are promised.
 
 ---
 
-## ◈ STAGE 10 // ECOSYSTEM EXPANSION
+## STAGE 10 // ECOSYSTEM EXPANSION
 
-![Stage](https://img.shields.io/badge/STAGE-10-B49A70?style=for-the-badge&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-PLANNED-92949D?style=flat-square&labelColor=101014)
-
-> Beyond the network.
+**Status: PLANNED**
 
 - [ ] Expanded agent integrations.
 - [ ] Community-driven content.
 - [ ] Advanced automation.
 - [ ] Additional gameplay systems.
 - [ ] External ecosystem integrations.
-- [ ] Marketplace node feasibility review.
-- [ ] Blockchain collectible feasibility.
 - [ ] Long-term scalability.
+- [ ] Expanded on-chain utility.
 
 ---
 
-## ◈ Production Activation Requirements
+## STRATEGIC EXPANSION // INTELLIGENCE NETWORK
 
-<div align="center">
+![Expansion](https://img.shields.io/badge/Expansion-Future_Development-B49A70)
 
-![Security](https://img.shields.io/badge/SECURITY-FIRST-B49A70?style=for-the-badge&labelColor=101014)
-![Payments](https://img.shields.io/badge/PRODUCTION_PAYMENTS-DISABLED-651C2C?style=for-the-badge&labelColor=101014)
+The accepted Crypto Intelligence foundation provides the basis for an expanded intelligence network.
 
-</div>
+### Proposed Intelligence Systems
 
-Before public economic activation:
+| System | Development Objective | Status |
+|---|---|---|
+| Radar | Market and ecosystem discovery | Planned |
+| Sentinel | Risk monitoring and intelligence signals | Planned |
+| Intelligence Reports | Structured research and analysis | Planned |
+| Watchtower | Continuous ecosystem observation | Planned |
+| Research Lab | Advanced research workflows | Planned |
+| Treasury Explorer | On-chain treasury visibility | Planned |
+| Operations | Agent-oriented operational workflows | Planned |
+| Trading Arena | Interactive market experiences | Planned |
 
-- [ ] Core infrastructure production testing.
-- [ ] Network security validation.
-- [ ] Reliable LP valuation.
-- [ ] Payment verification testing.
-- [ ] Duplicate payment protection.
-- [ ] Treasury security review.
-- [ ] Treasury accounting procedures.
-- [ ] Revenue allocation policy.
-- [ ] User-facing payment documentation.
-- [ ] End-to-end fulfillment testing.
+### Initial Expansion Priorities
 
-Production activation will depend on technical readiness rather than predetermined dates.
+```mermaid
+flowchart TD
+    A["CRYPTO INTELLIGENCE<br/>CORE FOUNDATION"]
+    B["01 // RADAR"]
+    C["02 // SENTINEL"]
+    D["03 // INTELLIGENCE REPORTS"]
+    E["04 // WATCHTOWER"]
+    F["ADVANCED INTELLIGENCE EXPANSIONS"]
+
+    A --> B --> C --> D --> E --> F
+
+    F --> G["Research Lab"]
+    F --> H["Treasury Explorer"]
+    F --> I["Operations"]
+    F --> J["Trading Arena"]
+
+    classDef foundation fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:3px;
+    classDef priority fill:#101014,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
+    classDef future fill:#101014,stroke:#92949D,color:#E5D6B8,stroke-dasharray:5 5;
+
+    class A foundation;
+    class B,C,D,E priority;
+    class F,G,H,I,J future;
+```
+
+These proposals do not modify the accepted core baseline or introduce additional requirements for Core Infrastructure closure.
+
+Implementation schedules remain subject to future development decisions.
 
 ---
 
-## ◈ Development Principles
+## STRATEGIC EXPANSION // ON-CHAIN UTILITY
 
-- Security first.
-- Real utility before speculation.
-- Sustainable economic design.
-- Permanent liquidity development.
-- Transparent development.
+**Status: PLANNED**
+
+On-chain utility represents a future development direction connecting ASCENSION with Solana-based services and agent-powered operations.
+
+Potential capabilities include:
+
+- [ ] On-chain intelligence.
+- [ ] Transaction monitoring.
+- [ ] Treasury visibility.
+- [ ] Agent-powered blockchain workflows.
+- [ ] Expanded ecosystem integrations.
+- [ ] Utility-driven digital services.
+
+All proposed capabilities require independent technical and security validation before activation.
+
+---
+
+## Development Principles
+
+- Security before deployment.
+- Practical utility before speculation.
+- Sustainable economic development.
+- Transparent milestone reporting.
 - Community-driven evolution.
-- Non-custodial user interaction.
-- Revenue-funded reward budgets.
-- Entertainment-driven participation.
+- Non-custodial integration.
+- Controlled production acceptance.
+- Clear separation between implemented and planned features.
+
+## Roadmap Policy
+
+This roadmap reflects the current development direction of ASCENSION.
+
+Development priorities and implementation details may evolve based on technical feasibility, security requirements, ecosystem compatibility, and community feedback.
+
+Production acceptance does not constitute an independent security audit.
+
+No release dates, financial returns, or guaranteed rewards are promised.
+
+ASCENSION is an independent community project built around the AgenC ecosystem.
 
 ---
-
-## ◈ Roadmap Policy
-
-This roadmap represents the current development direction.
-
-Features, priorities, and implementation details may evolve based on technical feasibility, security requirements, and community feedback.
-
-Development progress percentages apply only to their designated milestones.
-
-No release dates, token appreciation, financial returns, or future rewards are guaranteed.
-
-ASCENSION is an independent community project built around the AgenC ecosystem and is not an official AgenC product.
-
----
-
-## ◈ Related Documentation
 
 <div align="center">
 
-[![Overview](https://img.shields.io/badge/PROJECT-OVERVIEW-B49A70?style=for-the-badge&labelColor=101014)](README.md)
-[![Changelog](https://img.shields.io/badge/DEVELOPMENT-CHANGELOG-92949D?style=for-the-badge&labelColor=101014)](CHANGELOG.md)
-[![Security](https://img.shields.io/badge/NETWORK-SECURITY-651C2C?style=for-the-badge&labelColor=101014)](SECURITY.md)
-[![Economy](https://img.shields.io/badge/SUSTAINABLE-ECONOMY-B49A70?style=for-the-badge&labelColor=101014)](docs/economy.md)
+## SEASON 00 // AWAKENING
 
-[01 // Crypto Intelligence](docs/intelligence.md) · [02 // Agent Gateway](docs/agent-gateway.md) · [03 // RPG Universe](docs/rpg-universe.md)
+![Core](https://img.shields.io/badge/Core_Infrastructure-COMPLETE-B49A70)
+![Next](https://img.shields.io/badge/Next-THE_AWAKENING-651C2C)
 
----
+**The foundation is complete.**
 
-### ASCENSION NETWORK
-
-**STRATEGIC DEVELOPMENT COMMAND**
-
-**SEASON 00 // AWAKENING**
+**The network is evolving.**
 
 *Intelligence is not born. It evolves.*
 
-![Initialize](https://img.shields.io/badge/INITIALIZE-101014?style=for-the-badge)
-![Execute](https://img.shields.io/badge/EXECUTE-651C2C?style=for-the-badge)
-![Ascend](https://img.shields.io/badge/ASCEND-B49A70?style=for-the-badge)
+**BUILD THE NETWORK. BECOME THE AGENT.**
+
+**INITIALIZE. EXECUTE. ASCEND.**
 
 </div>
-

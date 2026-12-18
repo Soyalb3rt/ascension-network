@@ -1,15 +1,17 @@
+
 <div align="center">
 
 <img src="media/branding/ascension-banner.jpg" width="100%" alt="ASCENSION Network">
 
 # ASCENSION // SECURITY POLICY
-
 ### NETWORK SECURITY & INFRASTRUCTURE PROTECTION
 
 *Security is the foundation of autonomous intelligence.*
 
 ![Security](https://img.shields.io/badge/SECURITY-FIRST-B49A70?style=for-the-badge&labelColor=101014)
 ![Architecture](https://img.shields.io/badge/ARCHITECTURE-NON_CUSTODIAL-92949D?style=for-the-badge&labelColor=101014)
+![Core](https://img.shields.io/badge/CORE_INFRASTRUCTURE-100%25-B49A70?style=for-the-badge&labelColor=101014)
+![Acceptance](https://img.shields.io/badge/PRODUCTION_ACCEPTANCE-VERIFIED-2E7D32?style=for-the-badge&labelColor=101014)
 ![Payments](https://img.shields.io/badge/PRODUCTION_PAYMENTS-DISABLED-651C2C?style=for-the-badge&labelColor=101014)
 
 ---
@@ -20,24 +22,26 @@
 
 ## ◈ 00 // Security Philosophy
 
-ASCENSION prioritizes user safety, infrastructure integrity, privacy, and responsible integration with decentralized technologies.
+ASCENSION prioritizes infrastructure resilience, user privacy, asset protection, and responsible interaction with decentralized technologies.
 
-Security is a fundamental requirement throughout every stage of development.
+Security requirements apply throughout the development lifecycle, from initial architecture to production acceptance and future economic activation.
 
-The network is designed around the separation of user assets, application infrastructure, commercial payments, and treasury operations.
+User-controlled assets, application services, commercial transactions, and project treasury operations must remain appropriately separated.
 
 ### Core Security Principles
 
 - Non-custodial user interaction.
-- Least-privilege access.
+- Least-privilege authorization.
 - Infrastructure isolation.
-- Responsible permission management.
-- Protection of sensitive information.
+- Controlled permission management.
+- Sensitive information protection.
 - Independent transaction verification.
 - Economic integrity.
 - Treasury segregation.
-- Continuous testing and validation.
+- Continuous validation.
+- Controlled production deployment.
 - Responsible vulnerability disclosure.
+- Fail-closed behavior for protected operations.
 
 ---
 
@@ -49,11 +53,46 @@ The network is designed around the separation of user assets, application infras
 
 </div>
 
-The intended security architecture separates critical responsibilities across independent operational layers.
+The ASCENSION security model separates operational infrastructure from future blockchain payment and treasury systems.
+
+### Core Infrastructure Architecture
 
 ```mermaid
 flowchart TD
-    A["User Wallet"] --> B["User Transaction Authorization"]
+    A["DISCORD NETWORK"]
+    B["AUTHORIZATION LAYER"]
+    C["ALB3RT // AGENT 001"]
+    D["PROTECTED APPLICATION SERVICES"]
+    E["PERSISTENT STORAGE"]
+    F["RUNTIME SUPERVISION"]
+    G["EXTERNAL DATA PROVIDERS"]
+    H["PROTOCOL SAFETY LOCKS"]
+
+    A --> B --> C
+    C --> D
+    D --> E
+    F --> C
+    D --> G
+    H --> D
+
+    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
+    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
+    classDef titanium fill:#92949D,stroke:#E5D6B8,color:#101014;
+
+    class A,C gold;
+    class B,D,E,F dark;
+    class H crimson;
+    class G titanium;
+
+    linkStyle default stroke:#B49A70,stroke-width:1.5px;
+```
+
+### Planned Economic Security Architecture
+
+```mermaid
+flowchart TD
+    A["User Wallet"] --> B["User Authorization"]
     B --> C["Solana Blockchain"]
     C --> D["Read-Only Transaction Verification"]
     D --> E["ASCENSION Application"]
@@ -64,7 +103,7 @@ flowchart TD
     G --> I["Operations"]
     G --> J["Rewards"]
 
-    K["AgenC Agent Gateway"] --> L["Official AgenC Marketplace"]
+    K["AgenC Agent Gateway"] --> L["AgenC Marketplace"]
     L --> C
 
     classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
@@ -80,17 +119,19 @@ flowchart TD
     linkStyle default stroke:#B49A70,stroke-width:1.5px;
 ```
 
-This diagram represents the intended architecture, not a fully deployed production system.
+The economic architecture remains a development objective and is not an activated production payment system.
 
-| Security Layer | Responsibility |
-| :--- | :--- |
-| User Wallet | User-controlled transaction authorization |
-| Blockchain | Public transaction settlement |
-| Verification Engine | Payment authenticity and integrity |
-| Application | Access management and digital fulfillment |
-| Treasury | Project-owned asset management |
-| Discord | Community and role-based permissions |
-| Agent Gateway | Non-custodial marketplace interaction |
+| Security Layer | Responsibility | Status |
+| :--- | :--- | :--- |
+| Discord | Community access and permissions | Implemented |
+| Application | Authorized operational workflows | Implemented |
+| Persistent Storage | Application state and audit records | Implemented |
+| Runtime Supervision | Controlled application lifecycle | Verified |
+| User Wallet | User-controlled transaction authorization | Planned integration |
+| Blockchain | Public transaction settlement | Planned integration |
+| Verification Engine | Payment authenticity and integrity | Planned |
+| Treasury | Project-owned asset management | Foundation established |
+| Agent Gateway | Non-custodial AgenC interaction | Planned |
 
 ---
 
@@ -102,34 +143,35 @@ This diagram represents the intended architecture, not a fully deployed producti
 
 </div>
 
-ASCENSION will never request:
+ASCENSION does not require users to surrender control of their wallets.
 
-- Private wallet keys.
-- Seed phrases.
-- Wallet recovery phrases.
-- Discord account credentials.
-- Unauthorized access to personal accounts.
+Users must never provide:
+
+- Wallet private keys.
+- Seed or recovery phrases.
+- Discord account passwords.
+- Unauthorized personal account access.
 - Remote access to personal devices.
-- Wallet signatures unrelated to the requested operation.
+- Signatures unrelated to an explicitly requested transaction.
 
-Users retain control of their wallets until they explicitly authorize a transaction.
+Wallet authorization remains under the control of the user.
 
-Completed payments transfer ownership of the corresponding payment assets to the designated project wallet.
+Once a valid payment has been authorized and completed, the corresponding payment assets are transferred to the designated recipient.
 
-ASCENSION does not operate a custodial user balance or withdrawal system.
+ASCENSION does not provide custodial user balances or a withdrawal platform.
 
 ### Application Restrictions
 
-The ASCENSION bot is not intended to:
+The application must not:
 
-- Store user private keys.
-- Sign transactions on behalf of users.
-- Automatically withdraw assets from user wallets.
-- Request unlimited token spending permissions.
-- Manage treasury signing keys.
+- Retain user wallet signing credentials.
+- Authorize blockchain transactions on behalf of users.
+- Initiate unauthorized wallet withdrawals.
+- Require unlimited token spending approvals.
+- Hold treasury signing credentials within the Discord runtime.
 
 > [!WARNING]
-> Never share your recovery phrase or private keys with anyone claiming to represent ASCENSION.
+> Never disclose wallet recovery information or private keys to anyone claiming to represent ASCENSION.
 
 ---
 
@@ -138,25 +180,39 @@ The ASCENSION bot is not intended to:
 <div align="center">
 
 ![Gateway](https://img.shields.io/badge/AGENT_GATEWAY-NON_CUSTODIAL-B49A70?style=for-the-badge&labelColor=101014)
+![Status](https://img.shields.io/badge/INTEGRATION-PLANNED-92949D?style=for-the-badge&labelColor=101014)
 
 </div>
 
-The planned Agent Gateway is designed to simplify interaction with the AgenC ecosystem without taking custody of user funds.
+The planned ASCENSION Agent Gateway will provide an additional interface for discovering and interacting with the AgenC ecosystem.
 
-ASCENSION may provide:
+### Intended Capabilities
 
-- Marketplace discovery.
-- Agent and service directories.
+- Agent and service discovery.
+- AgenC Marketplace navigation.
 - Structured task preparation.
 - Task specification export.
 - Public task tracking.
-- Marketplace navigation.
+- Supported marketplace interactions.
 
-Transaction authorization, task execution, payment, and settlement are intended to remain within supported AgenC marketplace interfaces.
+Authorization, task execution, payment, and settlement are intended to remain within supported AgenC interfaces.
 
-ASCENSION will not request private wallet keys to facilitate marketplace operations.
+### AgenC Desktop Evaluation
 
-The Agent Gateway is separate from ASCENSION RPG payment systems.
+Before implementation, ASCENSION will evaluate:
+
+- Supported communication interfaces.
+- Agent interaction capabilities.
+- Authentication requirements.
+- Authorization boundaries.
+- Marketplace compatibility.
+- Task lifecycle compatibility.
+- Data protection requirements.
+- Integration security risks.
+
+The Gateway will require separate technical and security acceptance before deployment.
+
+Agent Gateway functionality remains separate from ASCENSION RPG progression and commercial systems.
 
 <div align="center">
 
@@ -172,44 +228,48 @@ The Agent Gateway is separate from ASCENSION RPG payment systems.
 <div align="center">
 
 ![Status](https://img.shields.io/badge/PRODUCTION_PAYMENTS-DISABLED-651C2C?style=for-the-badge&labelColor=101014)
+![Protocol](https://img.shields.io/badge/ECONOMIC_PROTOCOL-LOCKED-651C2C?style=for-the-badge&labelColor=101014)
 
 </div>
 
-Production payment functionality remains disabled during the current development phase.
+Production payment functionality remains disabled.
 
-The planned economic architecture supports two distinct payment categories.
+The accepted core infrastructure does not authorize public economic operations.
+
+### Planned Payment Architecture
 
 | Payment Category | Authorized Asset |
 | :--- | :--- |
 | Agent Initialization | Designated ALB3RT/AGENC LP tokens |
 | Optional Commercial Purchases | Native SOL |
 
-Agent initialization is intended to require a one-time payment equivalent to $50 USD in the designated LP asset.
+Agent initialization is planned as a one-time contribution equivalent to $50 USD in the designated LP asset.
 
-Optional Ascension Passes, skins, cosmetics, and other commercial products will use SOL.
+Optional Ascension Passes, ASCENSION Armory content, skins, cosmetics, and other commercial products are intended to use SOL.
 
 ### Transaction Verification Requirements
 
-Before payment activation, the verification engine must validate:
+Before economic activation, payment verification must establish:
 
-- Correct Solana network.
+- Correct blockchain network.
 - Authentic transaction signature.
 - Finalized transaction status.
 - Successful transaction execution.
 - Authorized payment asset.
-- Exact LP token mint where applicable.
-- Correct destination wallet or token account.
-- Actual amount received.
-- Verified payer identity.
-- Valid payment quotation or order reference.
-- Transaction and order association.
-- Duplicate payment prevention.
-- Payment expiration rules.
-- Atomic and idempotent fulfillment.
+- Exact designated LP mint when applicable.
+- Correct receiving wallet or token account.
+- Actual received quantity.
+- Verified payer association.
+- Valid quotation or order reference.
+- Transaction-to-order association.
+- Duplicate transaction protection.
+- Quotation expiration enforcement.
+- Atomic local fulfillment.
+- Idempotent fulfillment behavior.
 
-Payment screenshots, wallet display names, token symbols, and unverified transaction links must not be accepted as independent proof of payment.
+Screenshots, wallet labels, token symbols, and unverified links cannot independently establish payment authenticity.
 
-### Payment Fulfillment
+### Planned Payment Fulfillment
 
 ```mermaid
 flowchart TD
@@ -217,7 +277,7 @@ flowchart TD
     B --> C["User Authorization"]
     C --> D["Blockchain Transaction"]
     D --> E["Transaction Verification"]
-    E --> F{"All Security Checks Passed?"}
+    E --> F{"Security Checks Passed?"}
     F -->|Yes| G["Record Payment"]
     G --> H["Fulfill Order Once"]
     F -->|No| I["Reject or Manual Review"]
@@ -235,9 +295,9 @@ flowchart TD
     linkStyle default stroke:#B49A70,stroke-width:1.5px;
 ```
 
-Invalid, expired, incomplete, or ambiguous payments must not trigger automatic fulfillment.
+Invalid, expired, incomplete, or ambiguous payments must not automatically grant access or commercial fulfillment.
 
-Recovery and refund procedures for exceptional payment failures must be defined before production activation.
+Exceptional payment recovery, reconciliation, and refund procedures must be defined before activation.
 
 ---
 
@@ -250,35 +310,35 @@ Recovery and refund procedures for exceptional payment failures must be defined 
 
 </div>
 
-The USD-equivalent initialization requirement introduces a need for reliable LP token valuation.
+The USD-equivalent initialization model requires dependable valuation of the designated ALB3RT/AGENC LP asset.
 
-The valuation engine must be designed to account for:
+### Valuation Requirements
 
-- Validated ALB3RT and AGENC market prices.
-- Verified liquidity pool reserves.
+- Reliable ALB3RT and AGENC market prices.
+- Verified pool reserves.
 - Effective LP token supply.
-- Token decimal precision.
-- Price source reliability.
-- Market liquidity conditions.
-- Price freshness.
-- Abnormal price deviations.
-- Potential market manipulation.
-- Temporary data provider failures.
+- Correct token decimal handling.
+- Market liquidity assessment.
+- Independent price source evaluation.
+- Price freshness checks.
+- Abnormal deviation detection.
+- Market manipulation safeguards.
+- External provider failure handling.
 
 ### Payment Quotation Controls
 
-- Time-limited payment quotations.
-- Fixed required LP amount during a valid quotation.
-- Independent price validation where reliable sources are available.
-- Configurable market deviation limits.
-- Minimum market liquidity requirements.
-- Rejection of stale or inconsistent data.
-- Automatic payment quotation suspension when valuation is unreliable.
+- Limited quotation validity periods.
+- Fixed LP quantity during each valid quotation.
+- Independent valuation checks where feasible.
+- Configurable price deviation thresholds.
+- Minimum liquidity requirements.
+- Rejection of stale or inconsistent market data.
+- Suspension of unreliable quotations.
 
-A single wallet display price or an unverified pool interface valuation must not be treated as sufficient evidence of fair market value.
+A single displayed wallet valuation is insufficient to establish reliable LP pricing.
 
 > [!IMPORTANT]
-> If reliable LP valuation cannot be established, initialization payment quotations must remain unavailable.
+> Initialization quotations must remain unavailable whenever reliable valuation cannot be established.
 
 ---
 
@@ -291,44 +351,45 @@ A single wallet display price or an unverified pool interface valuation must not
 
 </div>
 
-ASCENSION has designated three separate wallet functions to support operational accountability.
+The economic foundation defines three distinct project wallet responsibilities.
 
 | Wallet | Primary Responsibility |
 | :--- | :--- |
-| ASCENSION // Treasury | Project liquidity, Fee Key NFTs, and revenue management |
+| ASCENSION // Treasury | Liquidity, Fee Key NFTs, and revenue management |
 | ASCENSION // Operations | Authorized infrastructure and development expenses |
-| ASCENSION // Rewards | Funded community and gameplay reward distributions |
+| ASCENSION // Rewards | Funded community and gameplay distributions |
 
-Wallet designation does not constitute an independent security audit.
+Wallet designation establishes organizational separation but does not constitute independent security certification.
 
 ### Required Treasury Controls
 
 - Separation of wallet responsibilities.
-- Secure offline recovery backups.
-- Restricted access to signing credentials.
-- Verification of destination addresses.
-- Transaction authorization procedures.
-- Treasury transaction records.
+- Secure offline recovery procedures.
+- Restricted signing credential access.
+- Destination address verification.
+- Explicit transaction authorization.
+- Persistent treasury transaction records.
 - Periodic balance reconciliation.
-- Documented expense authorization.
+- Documented expense approvals.
 - Operational reserve management.
-- Defined incident response procedures.
+- Treasury incident response procedures.
 
 ### Planned Treasury Enhancements
 
-- Multisignature treasury feasibility.
+- Multisignature feasibility evaluation.
 - Hardware wallet integration.
 - Transaction approval policies.
 - Spending limits.
 - Independent transaction review.
-- Automated read-only treasury monitoring.
+- Read-only treasury monitoring.
 - Public treasury reporting.
+- Treasury Explorer integration.
 
-Treasury signing credentials must remain isolated from the Discord bot and public application infrastructure.
+Treasury Explorer remains a proposed intelligence expansion.
 
-Public wallet addresses may be documented for transparency.
+Treasury signing credentials must remain isolated from application infrastructure.
 
-Private keys, recovery phrases, and sensitive signing configurations must never be published.
+Public wallet addresses may be disclosed for transparency. Signing credentials and recovery information must remain private.
 
 ---
 
@@ -342,30 +403,30 @@ Private keys, recovery phrases, and sensitive signing configurations must never 
 
 </div>
 
-ASCENSION uses Raydium liquidity infrastructure as the foundation of its intended permanent liquidity strategy.
+Raydium liquidity infrastructure provides the foundation of the intended permanent liquidity strategy.
 
-An initial partial LP position has been permanently locked through Raydium Burn & Earn.
+An initial partial ALB3RT/AGENC LP position has been permanently locked using Raydium Burn & Earn.
 
 ### Permanent Liquidity Principles
 
-- Permanently locked liquidity principal is not available for withdrawal.
-- Locked principal must not be treated as spendable treasury revenue.
-- Eligible trading fees may be harvested through the corresponding Fee Key NFT.
-- Future initialization LP contributions are intended to be permanently locked in documented batches.
-- Unlocked and permanently locked LP positions must be accounted for separately.
+- Locked liquidity principal cannot be withdrawn.
+- Locked principal is not available operating revenue.
+- Eligible trading fees may be collected through the associated Fee Key NFT.
+- Future initialization LP contributions are intended to be locked in documented batches.
+- Locked and unlocked positions require separate accounting.
 
 ### Lock Authorization Requirements
 
-Before authorizing a permanent liquidity lock:
+Every permanent locking operation requires:
 
-- Verify the designated liquidity pool.
-- Verify the LP token mint.
-- Verify the official locking interface.
-- Confirm the exact LP quantity.
-- Confirm the irreversible nature of the operation.
-- Verify the resulting transaction.
-- Record the issued Fee Key NFT.
-- Confirm Fee Key NFT ownership.
+- Designated pool verification.
+- LP mint verification.
+- Authentic locking interface verification.
+- Exact LP quantity confirmation.
+- Acknowledgment of irreversibility.
+- Resulting transaction verification.
+- Fee Key NFT issuance records.
+- Fee Key NFT ownership verification.
 
 ### Fee Key NFT Protection
 
@@ -375,26 +436,24 @@ Before authorizing a permanent liquidity lock:
 
 </div>
 
-Fee Key NFTs represent important treasury-controlled rights associated with eligible liquidity fee collection.
+Fee Key NFTs represent treasury-controlled rights associated with eligible trading fee collection.
 
-They must be treated as sensitive operational assets.
-
-Required safeguards include:
+Their protection requires:
 
 - Restricted transfer authorization.
-- Protection against unauthorized listing or sale.
+- Prevention of unauthorized listing or sale.
 - Protection against accidental burning.
 - Verified ownership records.
-- Secure wallet recovery procedures.
-- Periodic ownership verification.
-- Documented fee harvesting procedures.
+- Secure recovery procedures.
+- Periodic ownership checks.
+- Documented fee collection procedures.
 
 > [!CAUTION]
-> Permanent liquidity locking is irreversible. Loss or unauthorized transfer of a Fee Key NFT may compromise access to the associated fee collection rights.
+> Permanent liquidity locking is irreversible. Loss or unauthorized transfer of a Fee Key NFT may compromise the associated fee collection rights.
 
-Actual fee harvesting remains pending operational validation.
+Actual trading fee harvesting remains pending operational validation.
 
-Permanent liquidity locking does not eliminate market, token, smart contract, or third-party protocol risks.
+Permanent liquidity does not remove market, token, smart contract, or third-party protocol risks.
 
 ---
 
@@ -406,31 +465,39 @@ Permanent liquidity locking does not eliminate market, token, smart contract, or
 
 </div>
 
-ASCENSION intends to maintain a clear separation between permanently locked liquidity and available operating revenue.
+The ASCENSION economic framework separates permanently locked liquidity from resources available for project operations.
 
-Potential revenue sources include:
+### Potential Revenue Sources
 
 - Realized SOL commercial revenue.
 - Allocated ALB3RT creator fees.
-- Successfully harvested eligible liquidity trading fees.
+- Successfully collected eligible liquidity trading fees.
 
 ### Reward Distribution Controls
 
-- Rewards must be supported by available resources.
-- Reward budgets must be established before distribution.
-- Permanently locked liquidity principal must not fund rewards.
-- Unrealized revenue must not be treated as available funds.
-- Operating expenses and reserves must be accounted for.
-- Duplicate reward claims must be prevented.
+- Distributions must be supported by available resources.
+- Reward budgets require prior allocation.
+- Permanently locked principal cannot fund rewards.
+- Unrealized income cannot be treated as available revenue.
+- Operating costs and reserves require prior consideration.
+- Duplicate claims must be prevented.
 - Distribution records must be maintained.
-- Reward eligibility must be independently verifiable.
-- Distribution must be suspended when funding is insufficient.
+- Eligibility must be verifiable.
+- Distributions must stop when funding is insufficient.
 
-ASCENSION does not guarantee investment returns, token appreciation, passive income, or future reward distributions.
+### Internal Gameplay Resources
 
-Agent initialization is an access purchase, not an investment deposit.
+Network Credits and XP are intended to support internal gameplay and progression.
 
-Internal Network Credits are non-redeemable gameplay resources and do not represent claims against the treasury.
+Network Credits are non-redeemable gameplay resources and do not establish claims against project treasury assets.
+
+ASCENSION Armory will provide optional RPG equipment, cosmetics, and collectibles.
+
+Its economic functionality remains planned.
+
+Agent initialization is an access purchase rather than an investment deposit.
+
+ASCENSION does not promise investment returns, token appreciation, passive income, or guaranteed rewards.
 
 ---
 
@@ -439,38 +506,63 @@ Internal Network Credits are non-redeemable gameplay resources and do not repres
 <div align="center">
 
 ![Access](https://img.shields.io/badge/ACCESS-ROLE_BASED-B49A70?style=for-the-badge&labelColor=101014)
+![Status](https://img.shields.io/badge/CORE_SECURITY-VERIFIED-2E7D32?style=for-the-badge&labelColor=101014)
 
 </div>
 
-ASCENSION follows a role-based access model designed to separate community features, gameplay systems, administrative operations, and restricted infrastructure.
+The accepted core infrastructure includes role-based authorization, moderation services, protected operational channels, and administrative safeguards.
 
-### Permission Principles
+### Implemented Permission Controls
 
-- Least-privilege role assignments.
-- Restricted administrative commands.
-- Server-side authorization checks.
+- Role-based access restrictions.
+- Server-side command authorization.
 - Role hierarchy validation.
-- Protected administrative channels.
-- Restricted access to security logs.
-- Auditable moderation actions.
-- Controlled role assignment.
+- Protected administrative workflows.
+- Restricted operational channels.
+- Controlled role management.
+- Persistent moderation records.
+- Security event notifications.
+- Auditable administrative operations.
+- Administrative confirmation mechanisms.
 
-Administrative privileges are limited to authorized personnel.
+### Accepted Permission Architecture
+
+| Component | Result |
+| :--- | :--- |
+| Registered slash commands | 23 |
+| Command permission matrices | 23 |
+| Protected operational channels | 6 |
+| Protocol safety locks | 11 |
+
+### Moderation Infrastructure
+
+The core moderation system includes:
+
+- Warning management.
+- Timeout management.
+- Authorized member removal.
+- Ban and unban workflows.
+- Persistent moderation cases.
+- Moderation delivery tracking.
+- Security notifications.
+- Permission enforcement.
+
+Administrative and moderation privileges remain restricted to authorized roles.
 
 ### Community Protection
 
-Users should remain cautious of:
+Community members should remain alert to:
 
-- Fake administrator accounts.
-- Unsolicited payment requests.
+- Administrator impersonation.
+- Unauthorized payment requests.
 - Fraudulent support messages.
-- Fake marketplace links.
-- Malicious wallet connection requests.
-- Impersonation attempts.
-- Unauthorized reward announcements.
+- Malicious marketplace links.
+- Unexpected wallet connection requests.
+- Fake reward announcements.
+- Unauthorized role assignment offers.
 
 > [!WARNING]
-> An unsolicited Discord message requesting payment or wallet access must not be treated as an authorized ASCENSION operation.
+> An unsolicited Discord message requesting payment, credentials, or wallet access must not be treated as an authorized ASCENSION operation.
 
 ---
 
@@ -479,58 +571,166 @@ Users should remain cautious of:
 <div align="center">
 
 ![Infrastructure](https://img.shields.io/badge/INFRASTRUCTURE-ISOLATED-92949D?style=for-the-badge&labelColor=101014)
+![Core](https://img.shields.io/badge/CORE_BASELINE-VERIFIED-2E7D32?style=for-the-badge&labelColor=101014)
 
 </div>
 
-The application security architecture is designed to protect internal services and sensitive operational resources.
+Core infrastructure has completed production acceptance as of December 18, 2026.
 
 ### Infrastructure Controls
 
 - Environment-based credential management.
 - Restricted filesystem permissions.
-- Private application source repository.
+- Private application source management.
 - Separation of public documentation and private infrastructure.
 - Dependency validation.
-- Database integrity checks.
-- Secure backup procedures.
+- Persistent database integrity checks.
+- Controlled backup procedures.
 - Application logging.
 - Controlled deployment procedures.
+- Verified private recovery baseline.
+
+### Runtime Security
+
+The accepted runtime includes:
+
+- Strict startup requirements.
+- Partial startup failure handling.
+- Controlled resource cleanup.
+- Singleton process enforcement.
+- Process supervision.
+- Idempotent shutdown behavior.
+- Controlled shutdown deadline.
+- Persistent application recovery.
+- Controlled restart validation.
 
 ### External Service Controls
 
 - Input validation.
-- Request timeouts.
-- Rate limiting.
-- Controlled retry mechanisms.
-- External service failure handling.
-- Validation of untrusted external data.
+- Request timeout handling.
+- Controlled retry behavior.
+- Rate-limit handling.
+- Provider failure isolation.
+- Validation of external data.
 - Restricted execution privileges.
 
-Sensitive application credentials and private operational configurations must not be committed to the public repository.
+### Intelligence Delivery Security
+
+Persistent intelligence delivery records support publication traceability and restart recovery.
+
+Implemented safeguards include:
+
+- Persistent delivery reservations.
+- Duplicate publication protection.
+- Transactional local delivery records.
+- Delivery status tracking.
+- Bounded message reconciliation.
+- Publication budget enforcement.
+- Historical record preservation.
+
+Ambiguous deliveries are not automatically resent.
+
+### Delivery Integrity Model
+
+```mermaid
+flowchart TD
+    A["Intelligence Candidate"]
+    B["Duplicate and Budget Checks"]
+    C["Persistent Reservation"]
+    D["Discord Publication"]
+    E{"Delivery Confirmed?"}
+    F["Transactional Local Record"]
+    G["Uncertain Delivery"]
+    H["Bounded Reconciliation"]
+    I["Confirmed Record"]
+    J["Retain Uncertain State"]
+
+    A --> B --> C --> D --> E
+    E -->|Yes| F --> I
+    E -->|Uncertain| G --> H
+    H -->|Verified| F
+    H -->|Not Verified| J
+
+    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014;
+    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8;
+    classDef success fill:#2E7D32,stroke:#B49A70,color:#FFFFFF;
+
+    class A,E gold;
+    class B,C,D,F,H dark;
+    class G,J crimson;
+    class I success;
+
+    linkStyle default stroke:#B49A70,stroke-width:1.5px;
+```
+
+Discord and SQLite do not share a single atomic transaction.
+
+Recovery mechanisms mitigate delivery uncertainty without guaranteeing exactly-once delivery across external systems.
+
+### Protocol Safety Locks
+
+<div align="center">
+
+![Locks](https://img.shields.io/badge/PROTOCOL_LOCKS-11%2F11-651C2C?style=for-the-badge&labelColor=101014)
+
+</div>
+
+| Protected Capability | Status |
+| :--- | :--- |
+| Economic Protocol | Locked |
+| Production Payments | Disabled |
+| Destructive Maintenance | Locked |
+| Automatic Runtime Startup | Disabled |
+
+Activation of protected capabilities requires separate authorization and acceptance.
+
+### Private Infrastructure Protection
+
+The public development repository must not contain:
+
+- Application credentials.
+- Discord bot tokens.
+- Private API credentials.
+- Wallet signing information.
+- Production databases.
+- Private runtime configurations.
+- Internal recovery archives.
+- Sensitive operational logs.
 
 ---
 
 ## ◈ 11 // Data Privacy
 
-ASCENSION aims to collect only the information necessary to operate its services.
+ASCENSION aims to minimize operational data collection and restrict access according to application requirements.
 
-Depending on the enabled functionality, operational data may include:
+### Current Operational Data
+
+Depending on the enabled core functionality, stored information may include:
 
 - Discord user identifiers.
 - Agent profiles.
+- User alert configurations.
+- Moderation records.
+- Administrative audit records.
+- Intelligence publication records.
+
+### Future Operational Data
+
+Planned features may require:
+
 - Gameplay progression.
 - User-authorized public wallet addresses.
-- Public blockchain transaction references.
-- Payment and fulfillment records.
-- Security and moderation records.
+- Blockchain transaction references.
+- Payment verification records.
+- Commercial fulfillment records.
+- Reward eligibility information.
 
-Public blockchain transactions are inherently visible through blockchain explorers.
+Public blockchain transactions remain visible through blockchain infrastructure.
 
-Sensitive infrastructure, application credentials, internal configurations, and private operational data are not published in this repository.
+Private application records and sensitive configurations must remain excluded from public development materials.
 
-Public development reports must be reviewed to avoid exposing sensitive information.
-
-Data retention and deletion procedures will evolve alongside application development and applicable requirements.
+Data retention and deletion procedures will continue to evolve alongside application development and applicable requirements.
 
 ---
 
@@ -542,18 +742,21 @@ Data retention and deletion procedures will evolve alongside application develop
 
 </div>
 
-The intended incident response procedure prioritizes containment, investigation, and controlled recovery.
+Incident response prioritizes containment, evidence preservation, investigation, remediation, and controlled recovery.
 
 ```mermaid
 flowchart TD
-    A["Security Incident Detected"] --> B["Assess and Contain"]
-    B --> C["Suspend Affected Functionality"]
-    C --> D["Preserve Relevant Evidence"]
-    D --> E["Investigate Root Cause"]
-    E --> F["Implement Remediation"]
-    F --> G["Validate Security Controls"]
-    G --> H["Controlled Service Recovery"]
-    H --> I["Publish Appropriate Incident Summary"]
+    A["Security Incident Detected"]
+    B["Assess and Contain"]
+    C["Suspend Affected Functionality"]
+    D["Preserve Relevant Evidence"]
+    E["Investigate Root Cause"]
+    F["Implement Remediation"]
+    G["Validate Security Controls"]
+    H["Controlled Service Recovery"]
+    I["Appropriate Incident Summary"]
+
+    A --> B --> C --> D --> E --> F --> G --> H --> I
 
     classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014;
     classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
@@ -566,19 +769,32 @@ flowchart TD
     linkStyle default stroke:#B49A70,stroke-width:1.5px;
 ```
 
+### Core Infrastructure Remediation
+
+| Development Area | Resolution |
+| :--- | :--- |
+| Partial Startup | Resolved |
+| Partial Resource Cleanup | Resolved |
+| Shutdown Idempotency | Resolved |
+| Shutdown Deadline | Implemented and fixture-validated |
+| News Delivery Traceability | Verified |
+| News Delivery Atomicity | Mitigated through persistent recovery |
+| SQLite Migration & Persistence | Verified |
+| Solana RSS Availability | Non-blocking maintenance |
+
 ### Payment Suspension Conditions
 
-Payment functionality must be suspended when:
+Future payment functionality must be suspended when:
 
-- LP valuation becomes unreliable.
+- Reliable LP valuation cannot be established.
 - Transaction verification fails unexpectedly.
 - Treasury compromise is suspected.
-- Duplicate fulfillment vulnerabilities are detected.
-- Critical blockchain infrastructure becomes unavailable.
-- A relevant third-party protocol security incident occurs.
-- A critical application vulnerability is identified.
+- Duplicate fulfillment vulnerabilities are identified.
+- Required blockchain infrastructure becomes unavailable.
+- Relevant external protocols experience security incidents.
+- Critical application vulnerabilities are discovered.
 
-Service recovery must follow appropriate validation.
+Service recovery requires appropriate validation before affected capabilities are reactivated.
 
 ---
 
@@ -586,20 +802,37 @@ Service recovery must follow appropriate validation.
 
 <div align="center">
 
-![Status](https://img.shields.io/badge/PRODUCTION_PAYMENTS-DISABLED-651C2C?style=for-the-badge&labelColor=101014)
+![Core](https://img.shields.io/badge/CORE_ACCEPTANCE-COMPLETED-2E7D32?style=for-the-badge&labelColor=101014)
+![Payments](https://img.shields.io/badge/ECONOMIC_ACTIVATION-PENDING-651C2C?style=for-the-badge&labelColor=101014)
 
 </div>
 
-The following controls must be validated before public economic activation.
+Core infrastructure acceptance and public economic activation are separate development milestones.
 
-### Application Security
+### Core Application Security
 
-- [ ] Production integration testing.
-- [ ] Discord permission validation.
-- [ ] Administrative authorization testing.
-- [ ] Database integrity validation.
-- [ ] Credential isolation review.
-- [ ] Backup and recovery validation.
+- [x] Production integration testing.
+- [x] Discord permission validation.
+- [x] Administrative authorization testing.
+- [x] Database integrity validation.
+- [x] Core credential isolation review.
+- [x] Backup and recovery validation.
+- [x] Runtime supervision validation.
+- [x] Singleton enforcement validation.
+- [x] Controlled startup and shutdown validation.
+- [x] Persistence and restart recovery validation.
+- [x] Remote command contract verification.
+- [x] Final production acceptance.
+- [x] Core infrastructure closure.
+
+### AgenC Agent Gateway Security
+
+- [ ] AgenC Desktop technical evaluation.
+- [ ] Supported interface verification.
+- [ ] Authentication and authorization validation.
+- [ ] Task lifecycle validation.
+- [ ] Non-custodial interaction validation.
+- [ ] Integration security acceptance.
 
 ### Payment Security
 
@@ -610,24 +843,33 @@ The following controls must be validated before public economic activation.
 - [ ] LP transaction verification.
 - [ ] SOL transaction verification.
 - [ ] Duplicate transaction prevention.
-- [ ] Atomic fulfillment validation.
+- [ ] Atomic local fulfillment validation.
 - [ ] Payment exception handling.
+- [ ] Payment recovery and reconciliation procedures.
 
 ### Treasury Security
 
 - [ ] Treasury authorization procedures.
-- [ ] Signing credential isolation.
+- [ ] Signing credential isolation validation.
 - [ ] Fee Key NFT protection procedures.
 - [ ] Actual fee harvesting validation.
 - [ ] Permanent liquidity batch procedures.
 - [ ] Treasury accounting validation.
 - [ ] Revenue allocation policy.
-- [ ] Incident response readiness.
+- [ ] Economic incident response readiness.
+
+### RPG & ASCENSION Armory Security
+
+- [ ] Persistent inventory integrity.
+- [ ] Item ownership verification.
+- [ ] Commercial fulfillment validation.
+- [ ] Duplicate item prevention.
+- [ ] Reward eligibility validation.
+- [ ] Gameplay economy integrity.
+- [ ] Unauthorized progression prevention.
 
 > [!IMPORTANT]
-> Establishing blockchain infrastructure does not automatically establish production readiness.
-
-Public payment activation requires successful validation of the relevant security controls.
+> Core infrastructure acceptance does not authorize economic activation. Payment, treasury, RPG, and Gateway systems require their own validation before deployment.
 
 ---
 
@@ -639,33 +881,35 @@ Public payment activation requires successful validation of the relevant securit
 
 </div>
 
-If you discover a potential security vulnerability:
+Potential vulnerabilities should be reported privately and responsibly.
 
-1. Do not exploit the vulnerability.
-2. Do not access or modify other users' information.
-3. Do not publish sensitive technical details publicly.
-4. Contact the project maintainer privately through the official ASCENSION Discord community.
-5. Provide a clear description and relevant reproduction steps.
-6. Include sanitized evidence where appropriate.
+### Reporting Procedure
+
+1. Avoid exploiting the suspected vulnerability.
+2. Do not access or alter other users' information.
+3. Avoid public disclosure of sensitive technical details.
+4. Contact the project maintainer privately through the ASCENSION Discord community.
+5. Describe the affected component and potential impact.
+6. Provide safe reproduction instructions and sanitized evidence.
 
 ### Recommended Report Contents
 
 | Field | Description |
 | :--- | :--- |
-| Summary | Description of the vulnerability |
-| Component | Affected application or infrastructure |
+| Summary | Description of the suspected vulnerability |
+| Component | Affected system or service |
 | Impact | Potential security consequences |
-| Reproduction | Safe reproduction steps |
-| Evidence | Sanitized logs or screenshots |
-| Mitigation | Suggested remediation, if available |
+| Reproduction | Safe reproduction instructions |
+| Evidence | Sanitized supporting material |
+| Mitigation | Proposed remediation, if available |
 
-Never include private keys, passwords, seed phrases, or other sensitive credentials in a vulnerability report.
+Never include private keys, passwords, recovery phrases, or application credentials in a report.
 
 ### Responsible Disclosure
 
-ASCENSION encourages responsible disclosure and constructive security research.
+ASCENSION welcomes constructive security research.
 
-Please allow reasonable time for investigation and remediation before publicly disclosing vulnerability details.
+Allow reasonable time for investigation and remediation before publishing vulnerability details.
 
 ASCENSION does not currently operate a formal bug bounty program.
 
@@ -673,20 +917,32 @@ ASCENSION does not currently operate a formal bug bounty program.
 
 ## ◈ 15 // Third-Party Infrastructure
 
-ASCENSION integrates or intends to integrate with external infrastructure, including:
+ASCENSION uses external services and plans additional integrations as development progresses.
+
+### Current External Integrations
+
+- Discord.
+- CoinGecko.
+- DexScreener.
+- Jupiter.
+- Helius.
+- RSS intelligence providers.
+
+### Economic & Future Integration Infrastructure
 
 - Solana.
 - Raydium.
 - AgenC.
-- Discord.
-- External market data providers.
-- Blockchain RPC providers.
+- Supported blockchain RPC providers.
+- Future AgenC Agent Gateway interfaces.
 
-These services operate independently of ASCENSION.
+External services operate independently of ASCENSION.
 
-Their availability, security, functionality, and operational policies are outside the direct control of the ASCENSION project.
+Their availability, functionality, security, and operational policies remain outside the direct control of the project.
 
 Users should independently verify official interfaces before authorizing blockchain transactions.
+
+Future integrations require technical evaluation and separate security acceptance.
 
 ---
 
@@ -695,29 +951,126 @@ Users should independently verify official interfaces before authorizing blockch
 <div align="center">
 
 ![Development](https://img.shields.io/badge/DEVELOPMENT-ACTIVE-B49A70?style=for-the-badge&labelColor=101014)
+![Core](https://img.shields.io/badge/CORE_INFRASTRUCTURE-100%25-B49A70?style=for-the-badge&labelColor=101014)
 ![Audit](https://img.shields.io/badge/INDEPENDENT_AUDIT-NOT_COMPLETED-92949D?style=for-the-badge&labelColor=101014)
 
 </div>
 
+### Accepted Core Baseline
+
+<div align="center">
+
+![Checks](https://img.shields.io/badge/VALIDATION_CHECKS-45180-B49A70?style=for-the-badge&labelColor=101014)
+![Milestones](https://img.shields.io/badge/MILESTONES-16%2F16-B49A70?style=for-the-badge&labelColor=101014)
+![Locks](https://img.shields.io/badge/PROTOCOL_LOCKS-11%2F11-651C2C?style=for-the-badge&labelColor=101014)
+
+🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨
+
+**CORE INFRASTRUCTURE // 100% COMPLETE**
+
+</div>
+
+| Validation Metric | Result |
+| :--- | ---: |
+| Core infrastructure milestones | 16/16 |
+| Accumulated automated validation checks | 45,180 |
+| Manual functional checks | 10/10 |
+| Production source files | 36 |
+| Integrated core modules | 7 |
+| Registered slash commands | 23 |
+| Command permission matrices | 23 |
+| Protected operational channels | 6 |
+| Protocol safety locks | 11 |
+| Controlled production restart cycles | 2/2 |
+| Remotely verified new intelligence deliveries | 4/4 |
+
+Automated validation totals represent accumulated checks across development, integration, recovery, and acceptance runs rather than unique test cases.
+
+### Current Security Matrix
+
 | Security Component | Status |
 | :--- | :--- |
-| Development environment preparation | 🟢 Completed |
+| Development environment | 🟢 Completed |
 | Application infrastructure isolation | 🟢 Established |
-| Local database validation | 🟢 Completed |
-| Core application validation | 🟢 Locally tested |
-| Discord moderation infrastructure | 🟡 In development |
+| Database integrity | 🟢 Verified |
+| Core application validation | 🟢 Accepted |
+| Discord moderation infrastructure | 🟢 Implemented |
+| Command permission enforcement | 🟢 Verified |
+| Administrative safeguards | 🟢 Implemented |
+| Runtime supervision | 🟢 Verified |
+| Singleton enforcement | 🟢 Verified |
+| Controlled restart recovery | 🟢 Verified |
+| Remote command contract | 🟢 Verified |
+| Intelligence delivery traceability | 🟢 Verified |
+| Private recovery baseline | 🟢 Verified |
+| Core production acceptance | 🟢 Completed |
 | Treasury wallet designation | 🟢 Established |
 | Initial permanent liquidity lock | 🟢 Completed |
 | Fee Key NFT security procedures | 🟡 Pending validation |
+| Actual fee harvesting | 🟡 Pending validation |
+| Solana RSS availability | 🟡 Non-blocking maintenance |
+| AgenC Desktop evaluation | ⚪ Planned |
+| AgenC Agent Gateway security | ⚪ Planned |
 | LP valuation engine | ⚪ Planned |
 | Automated payment verification | ⚪ Planned |
-| Production security validation | ⚪ Pending |
+| RPG economy security | ⚪ Planned |
+| ASCENSION Armory security | ⚪ Planned |
 | Independent security audit | ⚪ Not completed |
+| Economic protocol | 🔴 Locked |
+| Destructive maintenance | 🔴 Locked |
 | Production payments | 🔴 Disabled |
 
-Local validation does not constitute an independent security audit or guarantee that the application is free of vulnerabilities.
+### Validation Boundaries
 
-Security policies and operational procedures will evolve alongside the project.
+- The accepted baseline covers the implemented core infrastructure.
+- Ten functional commands were manually exercised.
+- Registration of all 23 remote commands was verified.
+- Normal production shutdown and controlled restart behavior were verified.
+- Forced shutdown behavior was evaluated through controlled fixtures.
+- Interrupted intelligence delivery recovery was evaluated through controlled fixtures.
+- Message reconciliation is bounded by available history.
+- Ambiguous deliveries are not automatically resent.
+- Cross-system delivery atomicity is not guaranteed.
+- External provider availability remains variable.
+
+Production acceptance does not constitute an independent security audit or guarantee the absence of vulnerabilities.
+
+### Security Development Progress
+
+```mermaid
+flowchart TD
+    A["SECURITY & ENVIRONMENT"]
+    B["CORE INFRASTRUCTURE"]
+    C["PRODUCTION ACCEPTANCE"]
+    D["VERIFIED CORE BASELINE"]
+    E["AGENC GATEWAY SECURITY"]
+    F["ECONOMIC SECURITY"]
+    G["RPG SECURITY"]
+    H["FUTURE SECURITY ACCEPTANCE"]
+
+    A --> B --> C --> D
+
+    D -.-> E
+    D -.-> F
+    D -.-> G
+
+    E --> H
+    F --> H
+    G --> H
+
+    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
+    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
+    classDef future fill:#101014,stroke:#92949D,color:#E5D6B8,stroke-dasharray:5 5;
+
+    class A,B,C gold;
+    class D crimson;
+    class E,F,G,H future;
+
+    linkStyle default stroke:#B49A70,stroke-width:1.5px;
+```
+
+Security requirements will continue to evolve as new capabilities are introduced.
 
 ---
 
@@ -725,9 +1078,11 @@ Security policies and operational procedures will evolve alongside the project.
 
 ASCENSION is an independent community project built around the AgenC ecosystem.
 
-This security policy applies to ASCENSION and does not represent the official security policy of AgenC, Solana, Raydium, or Discord.
+This security policy applies to ASCENSION and does not represent the official policies of AgenC, Solana, Raydium, Discord, or other external services.
 
-Participation in ASCENSION does not constitute an investment agreement or guarantee financial returns.
+Future capabilities remain subject to development, technical feasibility, security validation, and production acceptance.
+
+Participation does not establish an investment agreement or guarantee financial returns.
 
 ---
 

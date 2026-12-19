@@ -31,6 +31,7 @@ The AgenC ecosystem provides the inspiration. ASCENSION expands it into an origi
 
 ### Latest Development Reports
 
+- [Development Report #003 — AgenC Gateway Closure](reports/DEV-REPORT-003.md)
 - [Development Report #002 — Core Infrastructure Closure](reports/DEV-REPORT-002.md)
 - [Development Report #001 — The Awakening](reports/DEV-REPORT-001.md)
 
@@ -43,8 +44,8 @@ The AgenC ecosystem provides the inspiration. ASCENSION expands it into an origi
 ### Core Divisions
 
 - [01 // Crypto Intelligence](docs/intelligence.md)
-- [02 // Agent Gateway](docs/agent-gateway.md)
-- 03 // On-Chain Utility — Next Development Stage
+- [02 // AgenC Gateway](docs/agent-gateway.md)
+- [03 // On-Chain Utility](docs/on-chain-utility.md)
 - [04 // ASCENSION RPG Universe](docs/rpg-universe.md)
 
 ### Economic Architecture

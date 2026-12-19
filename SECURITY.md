@@ -2143,6 +2143,8 @@ Gameplay and economic activation remain independently locked until their respect
 [![RPG](https://img.shields.io/badge/ASCENSION-RPG-651C2C?style=for-the-badge&labelColor=101014)](docs/rpg-universe.md)
 [![Economy](https://img.shields.io/badge/SUSTAINABLE_ECONOMY-DOCUMENTATION-B49A70?style=for-the-badge&labelColor=101014)](docs/economy.md)
 [![Changelog](https://img.shields.io/badge/DEVELOPMENT-CHANGELOG-651C2C?style=for-the-badge&labelColor=101014)](CHANGELOG.md)
+[![Utility](https://img.shields.io/badge/EXPLORE-ON--CHAIN_UTILITY-B49A70?style=for-the-badge&labelColor=101014)](docs/on-chain-utility.md)
+[![Report](https://img.shields.io/badge/DEVELOPMENT_REPORT-003-92949D?style=for-the-badge&labelColor=101014)](reports/DEV-REPORT-003.md)
 
 ---
 

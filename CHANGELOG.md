@@ -1381,6 +1381,8 @@ ASCENSION is an independent community project and is not an official AgenC produ
 [![Gateway](https://img.shields.io/badge/AGENC-GATEWAY-B49A70?style=for-the-badge&labelColor=101014)](docs/agent-gateway.md)
 [![RPG](https://img.shields.io/badge/ASCENSION-RPG-651C2C?style=for-the-badge&labelColor=101014)](docs/rpg-universe.md)
 [![Economy](https://img.shields.io/badge/SUSTAINABLE-ECONOMY-B49A70?style=for-the-badge&labelColor=101014)](docs/economy.md)
+[![Utility](https://img.shields.io/badge/EXPLORE-ON--CHAIN_UTILITY-B49A70?style=for-the-badge&labelColor=101014)](docs/on-chain-utility.md)
+[![Report](https://img.shields.io/badge/DEVELOPMENT_REPORT-003-92949D?style=for-the-badge&labelColor=101014)](reports/DEV-REPORT-003.md)
 
 ---
 

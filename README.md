@@ -78,6 +78,7 @@ Production availability remains subject to infrastructure maintenance, external 
 
 ### Latest Development Reports
 
+- [Development Report #004 — The Awakening Production Release](reports/DEV-REPORT-004.md)
 - [Development Report #003 — AgenC Gateway Closure](reports/DEV-REPORT-003.md)
 - [Development Report #002 — Core Infrastructure Closure](reports/DEV-REPORT-002.md)
 - [Development Report #001 — The Awakening](reports/DEV-REPORT-001.md)

@@ -12,11 +12,17 @@
 ![Universe](https://img.shields.io/badge/UNIVERSE-CYBER_RPG-92949D?style=for-the-badge&labelColor=101014)
 ![Lore](https://img.shields.io/badge/LORE-AGENC_INSPIRED-B49A70?style=for-the-badge&labelColor=101014)
 ![Status](https://img.shields.io/badge/STATUS-PLANNED-651C2C?style=for-the-badge&labelColor=101014)
-![Season](https://img.shields.io/badge/SEASON_00-AWAKENING-B49A70?style=for-the-badge&labelColor=101014)
+![Foundation](https://img.shields.io/badge/CORE_FOUNDATION-100%25-2E7D32?style=for-the-badge&labelColor=101014)
+![Cloud](https://img.shields.io/badge/INFRASTRUCTURE-CLOUD-2E7D32?style=for-the-badge&labelColor=101014)
+![Season](https://img.shields.io/badge/SEASON_00-THE_AWAKENING-B49A70?style=for-the-badge&labelColor=101014)
 
 ---
 
 **BUILD THE NETWORK. BECOME THE AGENT.**
+
+*Intelligence is not born. It evolves.*
+
+**STAGE 04 // AGENT EVOLUTION**
 
 </div>
 
@@ -57,31 +63,27 @@ The RPG translates concepts associated with autonomous agents, capabilities, spe
 
 ASCENSION will develop its own characters, narrative chapters, locations, encounters, equipment, and progression systems.
 
-The project is not an official extension of AgenC canon and does not claim official narrative affiliation.
-
 ### Alb3rT // Agent 001
 
 Agent 001 serves two complementary identities within ASCENSION:
 
 | Identity | Responsibility |
 | :--- | :--- |
-| Operational Agent | The real Discord application delivering accepted intelligence and Gateway functionality |
+| Operational Agent | The real Discord application delivering Crypto Intelligence, AgenC Gateway, and accepted network functionality |
 | Narrative Agent | The foundational agent identity within the fictional ASCENSION universe |
 
-The operational application and the fictional narrative remain distinct.
-
-Real AgenC Marketplace tasks and blockchain operations do not represent fictional RPG missions.
+The operational application and fictional narrative maintain distinct responsibilities.
 
 ### The Four Pillars
 
 | Pillar | Responsibility | Status |
 | :--- | :--- | :--- |
-| I // Crypto Intelligence | Cryptocurrency information, analytics, news, and alerts | Accepted |
-| II // AgenC Gateway | AgenC ecosystem discovery and agent utility | Accepted |
-| III // On-Chain Utility | Pump.fun, Solana, and advanced blockchain intelligence | Planned |
-| IV // ASCENSION RPG | Original AgenC lore-inspired entertainment and progression | Planned |
+| I // Crypto Intelligence | Cryptocurrency information, analytics, news, and alerts | 🟢 Operational |
+| II // AgenC Gateway | AgenC ecosystem discovery, intelligence, and agent utility | 🟢 Operational |
+| III // On-Chain Utility | Advanced blockchain intelligence and research | ⚪ Planned |
+| IV // ASCENSION RPG | Original AgenC-inspired entertainment and progression | ⚪ Planned |
 
-Sustainable Economy provides a supporting framework across the ecosystem.
+Sustainable Economy provides a supporting framework across the four pillars.
 
 ---
 
@@ -90,17 +92,20 @@ Sustainable Economy provides a supporting framework across the ecosystem.
 <div align="center">
 
 ![Core](https://img.shields.io/badge/CORE_INFRASTRUCTURE-100%25-B49A70?style=for-the-badge&labelColor=101014)
-![Gateway](https://img.shields.io/badge/AGENC_GATEWAY-100%25-B49A70?style=for-the-badge&labelColor=101014)
+![Gateway](https://img.shields.io/badge/AGENC_GATEWAY-OPERATIONAL-2E7D32?style=for-the-badge&labelColor=101014)
 ![Acceptance](https://img.shields.io/badge/PRODUCTION_ACCEPTANCE-VERIFIED-2E7D32?style=for-the-badge&labelColor=101014)
+![Cloud](https://img.shields.io/badge/CLOUD_MIGRATION-COMPLETE-2E7D32?style=for-the-badge&labelColor=101014)
 ![RPG](https://img.shields.io/badge/RPG_ENGINE-PLANNED-92949D?style=for-the-badge&labelColor=101014)
 
 </div>
 
 On December 18, 2026, ASCENSION completed production acceptance of its foundational application infrastructure.
 
-On December 19, 2026, Stage 01-B AgenC Gateway completed its final production acceptance.
+On December 19, 2026, Stage 01-B AgenC Gateway completed its foundational production acceptance.
 
-These milestones establish the accepted operational foundation for future On-Chain Utility and RPG development.
+On December 21, 2026, ASCENSION completed The Awakening v0.1.0 production acceptance, including the five foundational AgenC intelligence services and production cloud migration.
+
+These milestones establish the operational foundation for future On-Chain Utility and RPG development.
 
 ### Established Infrastructure
 
@@ -118,59 +123,65 @@ These milestones establish the accepted operational foundation for future On-Cha
 - Protocol safety locks.
 - Crypto Intelligence services.
 - AgenC Gateway services.
+- Five foundational AgenC intelligence services.
 - Private interaction architecture.
 - Controlled production deployment.
+- Independent cloud hosting.
+- Verified recovery infrastructure.
 
-### Global Development Baseline
+### Production Baseline
 
-| Metric | Core Baseline | Integrated Baseline |
-| :--- | ---: | ---: |
-| Core infrastructure milestones | 16/16 | 16/16 |
-| Core infrastructure progress | 100% | 100% |
-| Integrated application modules | 7 | 8 |
-| Original Core commands | 23 | 23 |
-| Registered global commands | 23 | 24 |
-| AgenC Gateway subcommands | — | 8 |
-| Executable slash functionalities | 23 | 31 |
-| Original Core permission matrices | 23 | Preserved |
-| Original protected operational channels | 6 | Preserved |
-| Remaining protocol safety locks | 11 | 10 |
-| Gateway accepted checks | — | 4,485 |
-| Accumulated accepted validation checks | 45,180 | 49,665 |
-| Manual Core functional checks | 10/10 | Preserved |
-| Manual Gateway acceptance | — | 8/8 |
-| Reconciled production databases | — | 3/3 |
+| Metric | Accepted Result |
+| :--- | ---: |
+| Core infrastructure milestones | 16/16 |
+| Core infrastructure progress | 100% |
+| Integrated production modules | 8/8 |
+| Foundational AgenC intelligence services | 5/5 |
+| Registered global command roots | 23 |
+| Executable slash functionalities | 26 |
+| Integrated functional acceptance | 19/19 |
+| Verified production databases | 4/4 |
+| Preserved records at recovery checkpoint | 395 |
+| Protocol safety locks | 10/10 |
+| Cloud migration | Complete |
+| Isolated application restoration | PASS |
+| Controlled production restart | PASS |
+| Automatic service startup | Enabled |
 
-Automated validation totals represent cumulative accepted checks across development and acceptance runs rather than unique test cases.
+*Production acceptance checkpoint — December 21, 2026.*
 
-These metrics describe the accepted application foundation and do not represent implemented RPG gameplay.
+These metrics describe the accepted application foundation rather than implemented RPG gameplay.
 
 ### ASCENSION Terminal
 
-The accepted application foundation includes the following network interaction commands.
+The accepted application foundation includes network interaction interfaces that will support future agent initialization and RPG development.
 
-| Command | Function |
+| Command | Responsibility |
 | :--- | :--- |
 | `/ascension` | Access the ASCENSION interface |
 | `/network` | Explore network information |
 | `/profile` | View the current network profile |
 
-These interfaces establish the foundation for future agent initialization and RPG progression.
+These interfaces establish the foundation for future persistent agent identities and RPG progression.
 
-### Development Dependency
+### Development Dependencies
 
-The RPG development stage will follow:
+| Foundation | Status |
+| :--- | :--- |
+| Core Infrastructure | Completed |
+| Crypto Intelligence | Operational |
+| AgenC Gateway | Operational |
+| Foundational AgenC intelligence services | Operational |
+| The Awakening production release | Operational |
+| Cloud production migration | Completed |
+| On-Chain Utility expansion | Planned |
+| Pump Intelligence | Development stage |
+| Dedicated RPG development | Planned |
 
-1. Accepted Core Infrastructure.
-2. Accepted Crypto Intelligence.
-3. Accepted AgenC Gateway.
-4. Initial On-Chain Utility development.
-5. Pump.fun and Solana integration acceptance.
-6. Cloud production migration.
-7. Dedicated ASCENSION RPG development.
+The completed cloud migration enables existing production services to remain independently available while future RPG functionality is developed and validated.
 
 > [!IMPORTANT]
-> Core and Gateway production acceptance do not mean that the RPG engine, combat system, character progression, commercial systems, or economic protocol are active.
+> The Awakening establishes the operational foundation of ASCENSION. RPG gameplay, combat, character progression, and commercial payment functionality require their own development and production acceptance.
 
 ---
 
@@ -180,6 +191,7 @@ The RPG development stage will follow:
 
 ![Protocol](https://img.shields.io/badge/PROTOCOL-INITIALIZATION-B49A70?style=for-the-badge&labelColor=101014)
 ![Access](https://img.shields.io/badge/ACCESS-ONE_TIME-92949D?style=for-the-badge&labelColor=101014)
+![Asset](https://img.shields.io/badge/PAYMENT_ASSET-SOL-9945FF?style=for-the-badge&labelColor=101014)
 ![Status](https://img.shields.io/badge/STATUS-PLANNED-651C2C?style=for-the-badge&labelColor=101014)
 
 *Every intelligence requires a foundation.*
@@ -204,6 +216,7 @@ From that point, the agent will be able to develop capabilities, undertake ficti
 | Basic On-Chain Utility | Planned | Planned |
 | Persistent RPG identity | — | ✓ |
 | Character architecture | — | ✓ |
+| Initial character skin pack | — | ✓ |
 | RPG contracts | — | ✓ |
 | Combat operations | — | ✓ |
 | Agent progression | — | ✓ |
@@ -212,82 +225,99 @@ From that point, the agent will be able to develop capabilities, undertake ficti
 | ASCENSION Armory access | — | ✓ |
 | Optional cosmetic purchases | — | ✓ |
 
-An initialized RPG agent will not automatically receive advanced On-Chain Utility membership.
-
 The table represents intended future access levels, subject to implementation and release availability.
 
-### Proposed Initialization Requirements
+### Initialization Model
 
 <div align="center">
 
-![Initialization](https://img.shields.io/badge/PROPOSED_INITIALIZATION-50_USD-B49A70?style=for-the-badge&labelColor=101014)
-![Asset](https://img.shields.io/badge/PROPOSED_ASSET-ALB3RT%2FAGENC_LP-651C2C?style=for-the-badge&labelColor=101014)
-![Subscription](https://img.shields.io/badge/RPG_SUBSCRIPTION-NOT_REQUIRED-2E7D32?style=for-the-badge&labelColor=101014)
+![Initialization](https://img.shields.io/badge/INITIALIZATION_TARGET-1_SOL-B49A70?style=for-the-badge&labelColor=101014)
+![Payment](https://img.shields.io/badge/PAYMENT-SOL-9945FF?style=for-the-badge&labelColor=101014)
+![Access](https://img.shields.io/badge/RPG_ACCESS-PERSISTENT-B49A70?style=for-the-badge&labelColor=101014)
+![Skins](https://img.shields.io/badge/STARTER_SKIN_PACK-INCLUDED-2E7D32?style=for-the-badge&labelColor=101014)
 
 </div>
 
-The historical ASCENSION economic foundation established a proposed one-time RPG initialization model using designated ALB3RT/AGENC LP tokens.
+ASCENSION will develop a one-time SOL-based initialization model designed to provide persistent RPG access, an initial character identity, and a sustainable economic foundation.
 
-| Parameter | Proposed Configuration |
+| Parameter | Planned Configuration |
 | :--- | :--- |
-| Initialization value | $50 USD equivalent |
-| Payment asset | Designated ALB3RT/AGENC LP tokens |
+| Initialization target | 1 SOL |
+| Payment asset | SOL |
 | Blockchain | Solana |
 | Payment frequency | One-time |
-| Mandatory RPG subscription | None |
-| Liquidity destination | ASCENSION Treasury |
-| Intended liquidity treatment | Permanent locking |
+| RPG access | Persistent |
+| Initial character skin pack | Included |
+| Standard gameplay progression | Included |
+| Seasonal participation | Included |
+| Optional additional content | Available through future commercial systems |
+| Economic contribution | RPG development and ALB3RT/AGENC liquidity support |
 | Production payment status | Disabled |
 
-The final initialization model remains subject to RPG economic design, reliable valuation, security validation, and production acceptance.
+The initialization price represents the current development target.
 
-Under the proposed LP-based architecture, the required LP quantity would be calculated using validated market prices and liquidity pool information.
+Final pricing, access conditions, payment verification, fulfillment, and exceptional payment recovery procedures will be established before commercial activation.
 
-Users could use eligible LP tokens they already hold or obtain the designated LP asset through supported interfaces.
+### Starter Skin Pack
 
-Received initialization liquidity is intended to support the existing ALB3RT/AGENC liquidity foundation.
+Every initialized agent is intended to receive an initial character skin pack as part of the RPG access experience.
 
-Initialization is designed as access to an entertainment experience rather than an investment deposit.
+The starter pack will establish the agent's initial visual identity within the ASCENSION universe.
 
-Final purchase, refund, and exceptional payment recovery conditions will be established before activation.
+Potential content includes:
 
-### Separation From On-Chain Utility Membership
+- Initial agent character designs.
+- Foundational visual identities.
+- Character profile customization.
+- Initial cosmetic equipment.
+- Original ASCENSION artwork.
 
-| Feature | RPG Initialization | Advanced On-Chain Utility |
+Additional skin packs and seasonal cosmetic collections will expand customization opportunities through ASCENSION Armory.
+
+Final pack composition remains subject to creative development and gameplay integration.
+
+### RPG Initialization & Advanced Utility
+
+ASCENSION provides distinct service models designed around their respective experiences.
+
+| Feature | RPG Initialization | ASCENSION Utility |
 | :--- | :--- | :--- |
-| Purpose | Persistent RPG gameplay access | Advanced intelligence services |
-| Proposed value | $50 USD equivalent | $50 USD equivalent |
-| Proposed asset | ALB3RT/AGENC LP | SOL |
+| Purpose | Persistent RPG entertainment | Advanced intelligence services |
+| Development price target | 1 SOL | 1 SOL |
+| Payment asset | SOL | SOL |
 | Frequency | One-time | Annual |
-| Duration | Defined persistent RPG access | 365 days |
-| Primary economic purpose | Liquidity support and RPG access | Operations and sustainable utility development |
-| Current status | Disabled | Disabled |
+| Access duration | Persistent RPG access | 12 months |
+| Primary economic purpose | RPG development and liquidity support | Sustainable intelligence service development |
+| Current status | Planned | Planned |
 
-The two systems are separate service models.
+Crypto Intelligence and AgenC Gateway foundational services remain freely accessible through the authorized community interfaces.
 
-Existing Crypto Intelligence and AgenC Gateway access remain free without either payment.
-
-### Proposed Initialization Sequence
+### Initialization Sequence
 
 ```mermaid
 flowchart TD
     A["UNINITIALIZED AGENT"]
     B["INITIALIZATION REQUEST"]
-    C["VALIDATED LP QUOTATION"]
-    D["USER-CONTROLLED LP AUTHORIZATION"]
-    E["TRANSFER TO DESIGNATED TREASURY"]
+    C["VALIDATED SOL PAYMENT REQUEST"]
+    D["USER-CONTROLLED AUTHORIZATION"]
+    E["DESIGNATED TREASURY"]
     F["SOLANA TRANSACTION VERIFICATION"]
 
     G["AGENT IDENTITY ACTIVATED"]
-    H["ARCHITECTURE SELECTION"]
-    I["FIRST EXECUTION"]
+    H["STARTER SKIN PACK"]
+    I["ARCHITECTURE SELECTION"]
+    J["FIRST EXECUTION"]
 
-    J["VERIFIED TREASURY LP RECORD"]
-    K["CONTROLLED PERMANENT LIQUIDITY LOCK"]
+    K["VERIFIED TREASURY RECORD"]
+    L["AUTHORIZED ECONOMIC ALLOCATION"]
+    M["ALB3RT / AGENC LIQUIDITY SUPPORT"]
+    N["RPG DEVELOPMENT & OPERATIONS"]
 
     A --> B --> C --> D --> E --> F
-    F --> G --> H --> I
-    F --> J --> K
+    F --> G --> H --> I --> J
+    F --> K --> L
+    L --> M
+    L --> N
 
     classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
     classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
@@ -295,17 +325,17 @@ flowchart TD
     classDef titanium fill:#92949D,stroke:#E5D6B8,color:#101014;
 
     class A,B,C,D,F dark;
-    class E,J crimson;
-    class G,H,I gold;
-    class K titanium;
+    class E,K,L crimson;
+    class G,H,I,J gold;
+    class M,N titanium;
 
     linkStyle default stroke:#B49A70,stroke-width:1.5px;
 ```
 
-The diagram represents the historical proposed LP-based initialization architecture.
+The diagram represents the planned SOL-based initialization architecture.
 
 > [!IMPORTANT]
-> Agent Initialization remains planned. Production payments are disabled until valuation, transaction verification, treasury procedures, and economic acceptance requirements are completed. Users must not send funds based solely on development documentation.
+> Agent Initialization remains planned. Commercial payments are disabled until transaction verification, fulfillment, treasury procedures, and economic acceptance requirements are completed. Users must not send funds based solely on development documentation.
 
 ---
 
@@ -363,11 +393,9 @@ Character development will reflect participation, specialization, experience, eq
 | Apex | An agent demonstrating advanced progression |
 | Ascended | A distinguished evolution milestone |
 
-The rank design follows the existing ASCENSION community identity.
+The rank design follows the established ASCENSION community identity.
 
 Final promotion thresholds, progression requirements, and associated gameplay privileges remain subject to RPG engine development.
-
-The existence of Discord role names does not establish an active progression system.
 
 ### Proposed Progression Cycle
 
@@ -379,7 +407,6 @@ flowchart TD
     D["EARN XP & NETWORK CREDITS"]
     E["DEVELOP CAPABILITIES"]
     F["ACQUIRE EQUIPMENT"]
-
     G["UNLOCK NEW CHALLENGES"]
     H["ADVANCE AGENT RANK"]
     I["ASCEND"]
@@ -442,6 +469,8 @@ Final character classes, progression formulas, combat statistics, and balancing 
 ![Contracts](https://img.shields.io/badge/SYSTEM-CONTRACT_NETWORK-651C2C?style=for-the-badge&labelColor=101014)
 ![Status](https://img.shields.io/badge/STATUS-PLANNED-92949D?style=for-the-badge&labelColor=101014)
 
+**EVERY OBJECTIVE IS AN OPPORTUNITY TO EVOLVE.**
+
 </div>
 
 RPG operations will provide the primary interactive gameplay experience.
@@ -480,7 +509,6 @@ flowchart TD
     A --> B --> C --> D --> E --> F
     F -->|Yes| G --> H
     F -->|No| I
-
     H --> A
 
     classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
@@ -498,8 +526,6 @@ flowchart TD
 
 The proposed workflow will operate within the fictional RPG engine.
 
-It does not publish, claim, or complete real AgenC Marketplace tasks.
-
 ### Combat Operations
 
 A planned RPG encounter system focused on agent capabilities, equipment, and progression.
@@ -515,7 +541,7 @@ Potential mechanics include:
 - Tactical decision-making.
 - Cooperative challenges.
 
-Combat mechanics, encounter probabilities, statistics, cooldowns, and balancing rules remain undefined.
+Combat mechanics, encounter probabilities, statistics, cooldowns, and balancing rules remain subject to gameplay development.
 
 ### Daily & Seasonal Objectives
 
@@ -540,19 +566,17 @@ Community-oriented narrative events may introduce:
 - Special collectible content.
 - Cooperative progression opportunities.
 
-All operation types remain subject to gameplay design, technical implementation, and balancing.
+### Operational Identity
 
-### Operational Separation
-
-| Real AgenC Ecosystem | ASCENSION RPG |
+| AgenC Ecosystem | ASCENSION RPG |
 | :--- | :--- |
 | Autonomous agent services | Fictional agent operations |
 | Published marketplace tasks | RPG contracts |
 | Agent-generated deliverables | Gameplay objective completion |
 | Blockchain settlement | Internal gameplay progression |
-| Real SOL or USDC compensation | XP, Network Credits, and eligible game rewards |
+| Service compensation | XP, Network Credits, and eligible game rewards |
 
-RPG contracts do not represent paid autonomous agent tasks published through AgenC.
+RPG contracts represent fictional gameplay objectives, while real AgenC tasks retain their respective external execution and settlement requirements.
 
 ---
 
@@ -560,14 +584,17 @@ RPG contracts do not represent paid autonomous agent tasks published through Age
 
 <div align="center">
 
-![Economy](https://img.shields.io/badge/ECONOMY-HYBRID-B49A70?style=for-the-badge&labelColor=101014)
+![Economy](https://img.shields.io/badge/ECONOMY-SUSTAINABLE-B49A70?style=for-the-badge&labelColor=101014)
+![Commerce](https://img.shields.io/badge/COMMERCIAL_ASSET-SOL-9945FF?style=for-the-badge&labelColor=101014)
 ![Payments](https://img.shields.io/badge/PRODUCTION_PAYMENTS-DISABLED-651C2C?style=for-the-badge&labelColor=101014)
 
 *Progress through execution. Personalize through choice.*
 
 </div>
 
-The RPG economy separates internal progression resources from blockchain payment assets.
+The RPG economy combines internal progression resources with an independent SOL-based commercial framework.
+
+Its purpose is to support meaningful gameplay, character development, customization, and sustainable entertainment services.
 
 ### Economic Layers
 
@@ -576,8 +603,8 @@ The RPG economy separates internal progression resources from blockchain payment
 | Experience Points (XP) | Agent progression | RPG |
 | Network Credits (NC) | Internal gameplay economy | RPG |
 | Capabilities | Agent specialization | RPG |
-| ALB3RT/AGENC LP | Proposed agent initialization | Solana |
-| SOL | Optional commercial purchases | Solana |
+| SOL | Initialization and optional commercial purchases | Solana |
+| ALB3RT/AGENC LP | Ecosystem liquidity infrastructure | Solana |
 
 ### Network Credits
 
@@ -605,13 +632,13 @@ Network Credits are non-redeemable gameplay resources.
 
 They are not blockchain tokens, financial deposits, or claims against treasury assets.
 
-### Resource Separation
+### Resource Architecture
 
 ```mermaid
 flowchart TD
     A["ASCENSION RPG"]
     B["GAMEPLAY RESOURCES"]
-    C["BLOCKCHAIN PAYMENT ASSETS"]
+    C["SOL COMMERCIAL FRAMEWORK"]
 
     A --> B
     A --> C
@@ -620,15 +647,23 @@ flowchart TD
     B --> E["NETWORK CREDITS"]
     B --> F["CAPABILITIES"]
 
-    C --> G["PROPOSED ALB3RT / AGENC LP"]
-    C --> H["SOL"]
+    D --> G["AGENT PROGRESSION"]
+    F --> G
+    E --> H["INTERNAL RPG UTILITY"]
 
-    D --> I["AGENT PROGRESSION"]
-    E --> J["INTERNAL RPG UTILITY"]
-    F --> I
+    C --> I["AGENT INITIALIZATION"]
+    C --> J["OPTIONAL SKIN PACKS"]
+    C --> K["ASCENSION PASS"]
+    C --> L["DIGITAL COLLECTIBLES"]
 
-    G --> K["INITIALIZATION"]
-    H --> L["OPTIONAL PURCHASES"]
+    I --> M["AUTHORIZED TREASURY ALLOCATION"]
+    J --> N["RPG COMMERCIAL REVENUE"]
+    K --> N
+    L --> N
+
+    M --> O["ALB3RT / AGENC LIQUIDITY SUPPORT"]
+    M --> P["RPG DEVELOPMENT"]
+    N --> P
 
     classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
     classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
@@ -636,14 +671,12 @@ flowchart TD
     classDef titanium fill:#92949D,stroke:#E5D6B8,color:#101014;
 
     class A gold;
-    class B,D,E,F,I,J dark;
-    class C,G,H crimson;
-    class K,L titanium;
+    class B,D,E,F,G,H dark;
+    class C,M,N crimson;
+    class I,J,K,L,O,P titanium;
 
     linkStyle default stroke:#B49A70,stroke-width:1.5px;
 ```
-
-Internal gameplay resources do not establish a right to convert progression into SOL, ALB3RT, AGENC, or LP tokens.
 
 ### Economic Design Principles
 
@@ -651,10 +684,14 @@ Internal gameplay resources do not establish a right to convert progression into
 - Sustainable internal resource generation.
 - Controlled resource consumption.
 - Balanced equipment acquisition.
+- Meaningful character customization.
 - Transparent optional purchases.
+- SOL-based commercial interaction.
+- Responsible treasury management.
+- Long-term entertainment development.
 - Separation of gameplay resources and financial assets.
-- No guaranteed financial rewards.
-- No mandatory speculative participation.
+
+Internal gameplay resources do not establish a right to convert progression into SOL, ALB3RT, AGENC, or LP tokens.
 
 ---
 
@@ -664,7 +701,7 @@ Internal gameplay resources do not establish a right to convert progression into
 
 ![Armory](https://img.shields.io/badge/ARMORY-ASCENSION-B49A70?style=for-the-badge&labelColor=101014)
 ![Utility](https://img.shields.io/badge/UTILITY-RPG-92949D?style=for-the-badge&labelColor=101014)
-![Payment](https://img.shields.io/badge/COMMERCIAL_ASSET-SOL-651C2C?style=for-the-badge&labelColor=101014)
+![Payment](https://img.shields.io/badge/COMMERCIAL_ASSET-SOL-9945FF?style=for-the-badge&labelColor=101014)
 ![Status](https://img.shields.io/badge/STATUS-PLANNED-92949D?style=for-the-badge&labelColor=101014)
 
 *Your intelligence. Your identity.*
@@ -685,6 +722,7 @@ Its visual direction will complement the futuristic, autonomous agent-inspired i
 | Digital Collectibles | Collectible universe content |
 | Profile Customization | Agent identity enhancements |
 | Seasonal Collections | Themed cosmetic content |
+| Skin Packs | Curated character customization collections |
 
 ### Internal Equipment
 
@@ -701,22 +739,40 @@ Potential acquisition methods include:
 
 Equipment statistics and acquisition rules remain subject to RPG balancing.
 
+### Character Skin System
+
+Character skins will allow players to personalize their agent identities through original ASCENSION artwork and themed visual designs.
+
+The planned skin system includes:
+
+- Initial character skin packs.
+- Individual character skins.
+- Specialized agent designs.
+- Seasonal skin collections.
+- Narrative-inspired appearances.
+- Cosmetic equipment variations.
+- Achievement-related visual content.
+- Premium customization collections.
+
+The initial skin pack will be included with Agent Initialization.
+
+Additional collections will support continued creative development and the long-term RPG experience.
+
 ### Optional Commercial Catalog
 
 | Product | Description | Proposed Payment |
 | :--- | :--- | :---: |
 | Ascension Pass | Optional seasonal content | SOL |
 | Character Skins | Alternative visual appearances | SOL |
+| Skin Packs | Curated character collections | SOL |
 | Cosmetic Equipment | Visual customization | SOL |
 | Digital Collectibles | Collectible universe content | SOL |
 | Profile Customization | Agent identity enhancements | SOL |
 | Seasonal Bundles | Themed cosmetic collections | SOL |
 
-The Ascension Pass remains a separate seasonal progression system within the commercial catalog.
+The commercial catalog will follow an optional microtransaction model focused on entertainment, personalization, and recurring content development.
 
 Final prices, availability, and fulfillment mechanisms remain under development.
-
-Optional purchases are not intended to be required for standard RPG progression.
 
 ### Cosmetic Rarity
 
@@ -738,9 +794,7 @@ Optional purchases are not intended to be required for standard RPG progression.
 | Legendary | Exceptional network identities |
 | Mythic | Unique narrative-inspired designs |
 
-Cosmetic rarity represents intended visual distinction and collectibility.
-
-It does not establish guaranteed financial value.
+Cosmetic rarity represents intended visual distinction and collectibility rather than guaranteed financial value.
 
 ### Digital Collectibles
 
@@ -751,42 +805,30 @@ Future development may explore:
 - Seasonal identity collections.
 - Achievement-related collectibles.
 - Equipment-inspired artwork.
+- Digital image-based skins.
 - Optional Solana NFT integration.
 
 Blockchain collectible integration requires separate technical and security evaluation.
-
-NFT ownership and transfer mechanisms are not part of the accepted Core infrastructure.
 
 ### Armory Principles
 
 - Optional commercial participation.
 - Cosmetic-focused paid content.
-- No disproportionate paid competitive advantages.
+- Balanced competitive progression.
 - Transparent purchase requirements.
-- No mandatory recurring RPG subscription.
 - Secure transaction verification.
 - Persistent item ownership records.
-- Entertainment before speculation.
-
-### ASCENSION Armory & AgenC Marketplace
-
-| ASCENSION Armory | AgenC Marketplace |
-| :--- | :--- |
-| Internal ASCENSION RPG system | External AgenC ecosystem |
-| Fictional equipment | Autonomous agent services |
-| Character customization | Real service discovery |
-| Skins and collectibles | Agent-powered deliverables |
-| Gameplay-oriented purchases | External service-related payments |
-| Planned functionality | External platform accessed through Gateway discovery |
-
-The ASCENSION Armory must remain distinct from the external AgenC Marketplace.
+- Original creative content.
+- Accessible customization.
+- Entertainment-focused utility.
 
 ### Armory Development Requirements
 
 - [ ] Internal digital item catalog.
 - [ ] Persistent inventory architecture.
 - [ ] Equipment and accessories.
-- [ ] Character skins.
+- [ ] Initial character skin pack.
+- [ ] Additional character skin collections.
 - [ ] Cosmetic content.
 - [ ] Digital collectibles.
 - [ ] Network Credit integration.
@@ -803,7 +845,7 @@ The ASCENSION Armory must remain distinct from the external AgenC Marketplace.
 <div align="center">
 
 ![Pass](https://img.shields.io/badge/ASCENSION_PASS-SEASONAL-B49A70?style=for-the-badge&labelColor=101014)
-![Season](https://img.shields.io/badge/SEASON_00-AWAKENING-651C2C?style=for-the-badge&labelColor=101014)
+![Season](https://img.shields.io/badge/SEASON_00-THE_AWAKENING-651C2C?style=for-the-badge&labelColor=101014)
 ![Status](https://img.shields.io/badge/STATUS-PLANNED-92949D?style=for-the-badge&labelColor=101014)
 
 *Every cycle reveals a new evolution.*
@@ -833,17 +875,28 @@ The Ascension Pass will provide an optional seasonal entertainment experience wi
 | :--- | :--- |
 | Payment asset | SOL |
 | Participation | Optional |
-| Mandatory subscription | None |
-| Primary purpose | Seasonal entertainment |
-| Standard RPG access requirement | No |
+| Product type | Seasonal entertainment |
+| Primary content | Cosmetics and seasonal customization |
 | Final pricing | Pending |
 | Production payment status | Disabled |
 
-The Ascension Pass is not the advanced On-Chain Utility membership.
+### Live-Service Development
 
-These products serve different purposes and require independent commercial and fulfillment validation.
+The Ascension Pass will form part of the planned live-service entertainment model.
 
-Pass ownership does not guarantee financial rewards or investment returns.
+Future seasonal revenue may support:
+
+- Original character artwork.
+- New narrative chapters.
+- Additional gameplay operations.
+- Seasonal events.
+- Cosmetic collections.
+- Continued RPG development.
+- Infrastructure and maintenance.
+
+The Ascension Pass and ASCENSION Utility membership represent distinct entertainment and intelligence products.
+
+Each requires independent commercial and fulfillment validation.
 
 ---
 
@@ -852,6 +905,9 @@ Pass ownership does not guarantee financial rewards or investment returns.
 <div align="center">
 
 ![Season](https://img.shields.io/badge/SEASON_00-THE_AWAKENING-651C2C?style=for-the-badge&labelColor=101014)
+![Release](https://img.shields.io/badge/PRODUCTION-v0.1.0-B49A70?style=for-the-badge&labelColor=101014)
+
+**THE NETWORK HAS AWAKENED.**
 
 </div>
 
@@ -869,13 +925,15 @@ The objectives of Season 00 include:
 - Introduction to Alb3rT // Agent 001.
 - Community onboarding.
 - Establishment of network identity.
-- Introduction to accepted Crypto Intelligence.
-- Introduction to the accepted AgenC Gateway.
+- Operational Crypto Intelligence services.
+- Operational AgenC Gateway services.
+- Introduction of five foundational AgenC intelligence services.
+- Establishment of independent cloud infrastructure.
 - Presentation of future On-Chain Utility.
 - Introduction to the evolving RPG universe.
 - Preparation for future Agent Initialization.
 
-The Awakening introduces the ecosystem progressively rather than activating all four pillars simultaneously.
+The Awakening introduces the project progressively through accepted production functionality and future development milestones.
 
 ### Future Ascension Cycles
 
@@ -891,16 +949,18 @@ Subsequent cycles may introduce:
 - Community achievements.
 - Cooperative operations.
 - New digital collectibles.
+- Additional character skin packs.
+- Seasonal Ascension Pass content.
 
-Season duration, content schedules, narrative progression, and reset policies remain undefined.
+Season duration, content schedules, narrative progression, and reset policies remain subject to RPG development.
 
-### Staged Ecosystem Evolution
+### Staged Evolution
 
-| Release Phase | Scope |
-| :--- | :--- |
-| I // The Awakening | Accepted Crypto Intelligence and AgenC Gateway introduction |
-| II // On-Chain Utility | Initial Pump.fun and Solana capabilities followed by cloud deployment |
-| III // Complete ASCENSION | RPG integration and complete four-pillar experience |
+| Release Phase | Scope | Status |
+| :--- | :--- | :--- |
+| I // The Awakening | Crypto Intelligence, AgenC Gateway, and cloud production foundation | Operational |
+| II // On-Chain Utility | Advanced blockchain discovery, monitoring, and research | Planned |
+| III // Complete ASCENSION | RPG integration and complete four-pillar experience | Planned |
 
 Release phases represent strategic development objectives rather than committed calendar dates.
 
@@ -911,24 +971,26 @@ Release phases represent strategic development objectives rather than committed 
 <div align="center">
 
 ![Liquidity](https://img.shields.io/badge/LIQUIDITY-ALB3RT%2FAGENC-B49A70?style=for-the-badge&labelColor=101014)
-![Commerce](https://img.shields.io/badge/COMMERCE-SOL-92949D?style=for-the-badge&labelColor=101014)
+![Commerce](https://img.shields.io/badge/COMMERCE-SOL-9945FF?style=for-the-badge&labelColor=101014)
 ![Economy](https://img.shields.io/badge/ECONOMY-REVENUE_FUNDED-B49A70?style=for-the-badge&labelColor=101014)
-![Burn](https://img.shields.io/badge/ALB3RT-BUYBACK_AND_BURN_PLANNED-651C2C?style=for-the-badge&labelColor=101014)
+![Support](https://img.shields.io/badge/ECOSYSTEM_SUPPORT-ALB3RT_%26_AGENC-651C2C?style=for-the-badge&labelColor=101014)
+
+**BUILD UTILITY. CREATE EXPERIENCES. SUPPORT THE ECOSYSTEM.**
 
 </div>
 
-The intended sustainability model separates permanent liquidity contributions from commercial revenue and operational resources.
+ASCENSION aims to create practical utility and interactive entertainment while supporting sustainable development and its established ALB3RT/AGENC liquidity foundation.
 
-ASCENSION aims to create practical utility and interactive entertainment while supporting sustainable development and its existing ALB3RT/AGENC liquidity foundation.
+The economic architecture separates service revenue, RPG commercial revenue, internal gameplay resources, operational reserves, and designated ecosystem support.
 
 ### Ecosystem Economic Responsibilities
 
-| Component | Proposed Responsibility |
+| Component | Responsibility |
 | :--- | :--- |
-| ALB3RT | Ecosystem identity and planned buyback and burn operations |
-| AGENC | Thematic ecosystem connection and ALB3RT/AGENC liquidity pairing |
-| ALB3RT/AGENC LP | Liquidity infrastructure and proposed RPG initialization model |
-| SOL | Planned membership payments and optional commercial purchases |
+| AGENC | Core ecosystem connection and designated liquidity pairing |
+| ALB3RT | ASCENSION ecosystem identity and designated liquidity pairing |
+| ALB3RT/AGENC LP | Long-term liquidity infrastructure |
+| SOL | Planned commercial payment asset |
 | XP | Internal RPG progression |
 | Network Credits | Internal gameplay utility |
 
@@ -936,109 +998,156 @@ ALB3RT, AGENC, LP tokens, and SOL remain distinct blockchain assets.
 
 XP and Network Credits remain internal gameplay resources.
 
-### On-Chain Utility Revenue Model
+### RPG Revenue Architecture
 
-The planned advanced On-Chain Utility membership introduces an optional annual service payment equivalent to $50 USD in SOL.
+The planned RPG economic model introduces multiple complementary revenue sources.
 
-Its proposed revenue allocation is:
+| Revenue Source | Proposed Purpose |
+| :--- | :--- |
+| Agent Initialization | Persistent RPG access and liquidity support |
+| Additional Skin Packs | Character customization |
+| Individual Character Skins | Optional visual personalization |
+| Ascension Pass | Seasonal entertainment |
+| Cosmetic Equipment | Visual equipment customization |
+| Digital Collectibles | Original collectible content |
+| Seasonal Bundles | Themed content collections |
 
-| Allocation | Proposed Share |
-| :--- | ---: |
-| Operations & Development | 70% |
-| ALB3RT/AGENC Liquidity Support | 20% |
-| ALB3RT Buyback & Burn | 10% |
+All planned RPG commercial payments will use SOL.
 
-This proposed allocation applies specifically to future On-Chain Utility membership revenue.
+### Initialization Revenue & Liquidity Support
 
-It is intended to support infrastructure, cloud services, provider expenses, development tools, liquidity support, and separately authorized ALB3RT token burns.
+A designated portion of future Agent Initialization revenue is intended to support the ALB3RT/AGENC liquidity foundation.
 
-The percentages remain subject to verified operating expenses, reserve requirements, available revenue, treasury controls, and final economic acceptance.
+ASCENSION will manage the authorized treasury allocation, acquisition of the required assets, liquidity contribution, and associated verification procedures.
 
-### RPG Economic Contribution
+The intended architecture prioritizes:
 
-The historical RPG economic proposal aims to support ALB3RT/AGENC liquidity through one-time initialization contributions.
+- Sustainable RPG access.
+- Controlled treasury accounting.
+- ALB3RT/AGENC liquidity contributions.
+- Long-term liquidity commitments.
+- Permanent locking of the designated majority of newly contributed LP.
+- Operational and development sustainability.
+- Transparent reporting of completed economic activities.
 
-Optional RPG products are intended to use SOL.
+Final allocation percentages, execution schedules, liquidity procedures, and treasury controls will be established during RPG economic acceptance.
 
-Potential future revenue sources include:
+### Live-Service Revenue
 
-- Ascension Pass purchases.
-- Cosmetic content.
-- Character skins.
-- Digital collectibles.
-- Other approved optional RPG products.
+Optional RPG purchases are intended to support recurring creative and technical development.
 
-The final allocation of RPG commercial revenue will be established separately during RPG economic development.
+Potential applications of realized revenue include:
 
-The On-Chain Utility membership allocation does not automatically apply to RPG commercial revenue.
+- New character designs.
+- Additional skin collections.
+- Narrative development.
+- Gameplay expansions.
+- Seasonal content.
+- Community events.
+- Infrastructure expenses.
+- Maintenance and security.
+- Sustainable operational reserves.
+
+### Advanced Intelligence Revenue
+
+ASCENSION Utility is a planned annual intelligence membership with a current development target of 1 SOL for 12 months of access.
+
+Additional future intelligence revenue may include ASCENSION PRO, Execution Credits, and realized revenue from accepted agent-oriented services.
+
+The economic framework prioritizes:
+
+1. Service delivery obligations.
+2. Operational expenses.
+3. A six-month operating reserve.
+4. Continued development.
+5. Eligible surplus-based ecosystem support.
+
+Future authorized buyback and burn allocations will be divided equally between ALB3RT and AGENC.
+
+The 50/50 allocation applies specifically to the approved buyback budget.
 
 ### The Evolution Cycle
 
 ```mermaid
 flowchart TD
-    A["PROPOSED ON-CHAIN UTILITY MEMBERSHIP"]
+    A["AGENT INITIALIZATION"]
     B["VERIFIED SOL REVENUE"]
+    C["AUTHORIZED RPG ALLOCATION"]
 
-    A --> B
+    A --> B --> C
 
-    B --> C["70%<br/>OPERATIONS & DEVELOPMENT"]
-    B --> D["20%<br/>LIQUIDITY SUPPORT"]
-    B --> E["10%<br/>ALB3RT BUYBACK & BURN"]
+    C --> D["ALB3RT / AGENC LIQUIDITY SUPPORT"]
+    C --> E["RPG DEVELOPMENT & OPERATIONS"]
 
-    C --> F["CLOUD & API INFRASTRUCTURE"]
-    C --> G["CONTINUED DEVELOPMENT"]
-    D --> H["ALB3RT / AGENC LIQUIDITY"]
-    E --> I["VERIFIABLE TOKEN BURNS"]
+    D --> F["LIQUIDITY CONTRIBUTION"]
+    F --> G["DESIGNATED LONG-TERM LP LOCKING"]
 
-    J["PROPOSED RPG INITIALIZATION"]
-    J --> K["DESIGNATED ALB3RT / AGENC LP"]
-    K --> L["PERMANENT LIQUIDITY"]
-    L --> M["ELIGIBLE COLLECTED TRADING FEES"]
+    H["SKIN PACKS"]
+    I["ASCENSION PASS"]
+    J["DIGITAL COLLECTIBLES"]
 
-    N["OPTIONAL RPG PURCHASES"]
-    N --> O["SOL COMMERCIAL REVENUE"]
+    H --> K["RPG COMMERCIAL REVENUE"]
+    I --> K
+    J --> K
 
-    M --> P["VERIFIED AVAILABLE REVENUE"]
-    O --> P
+    K --> L["CONTENT & SERVICE OBLIGATIONS"]
+    L --> M["OPERATING RESERVES"]
+    M --> N["CONTINUED RPG DEVELOPMENT"]
 
-    Q["ALLOCATED ALB3RT CREATOR FEES"]
-    Q --> P
+    O["ADVANCED INTELLIGENCE SERVICES"]
+    O --> P["VERIFIED SERVICE REVENUE"]
+    P --> Q["SERVICE & OPERATING OBLIGATIONS"]
+    Q --> R["SIX-MONTH OPERATING RESERVE"]
+    R --> S["DEVELOPMENT ALLOCATION"]
+    S --> T["ELIGIBLE SURPLUS"]
 
-    P --> R["COSTS & RESERVE REVIEW"]
-    R --> S["SEPARATE RPG ECONOMIC ALLOCATION"]
+    T -.-> U["AUTHORIZED BUYBACK BUDGET"]
+    U --> V["50% ALB3RT"]
+    U --> W["50% AGENC"]
 
-    H -.-> L
-    F --> T["SUSTAINABLE ASCENSION NETWORK"]
-    G --> T
-    S --> T
+    E --> X["SUSTAINABLE ASCENSION NETWORK"]
+    N --> X
+    S --> X
 
     classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
     classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
     classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
     classDef titanium fill:#92949D,stroke:#E5D6B8,color:#101014;
 
-    class A,J,N,T gold;
-    class B,P,R crimson;
-    class C,D,E,F,G,H,K,L,M,O,Q,S dark;
-    class I titanium;
+    class A,H,I,J,O,X gold;
+    class B,C,K,P,T,U crimson;
+    class D,E,F,L,M,N,Q,R,S dark;
+    class G,V,W titanium;
 
     linkStyle default stroke:#B49A70,stroke-width:1.5px;
 ```
 
-The diagram represents planned economic relationships rather than currently active revenue flows.
+The diagram represents planned economic relationships rather than currently active commercial revenue flows.
+
+### Existing Liquidity Foundation
+
+ASCENSION has previously established an ALB3RT/AGENC liquidity pool and completed an initial permanent liquidity lock.
+
+The associated Fee Key NFT provides the foundation for eligible fee collection, subject to actual market activity and supported collection procedures.
+
+| Component | Status |
+| :--- | :--- |
+| ALB3RT/AGENC liquidity pool | Established |
+| Initial permanent liquidity lock | Completed |
+| Fee Key NFT issuance | Completed |
+| Trading fee collection validation | Pending |
+| Future RPG-funded liquidity contributions | Planned |
+| Automated liquidity operations | Disabled |
 
 ### Economic Boundaries
 
-- Permanently locked liquidity principal cannot fund ordinary operating expenses.
+- Permanently locked liquidity principal remains dedicated to liquidity infrastructure.
 - Trading fee revenue depends on actual market activity and successful fee collection.
 - Community reward budgets depend on available realized revenue.
-- Membership revenue and RPG commercial revenue require separate accounting.
-- RPG revenue allocation remains pending.
+- Membership and RPG commercial revenue require separate accounting.
+- RPG allocation percentages require final economic acceptance.
 - Buybacks and burns require independent treasury authorization.
-- Automated financial execution remains disabled.
-- Financial rewards are not guaranteed.
-- No recruitment-based reward structure.
-- Agent initialization is not an investment product.
+- Financial execution requires controlled activation.
 - Optional purchases provide entertainment and digital content.
 
 ### Reward Philosophy
@@ -1055,7 +1164,18 @@ ASCENSION is intended to reward participation primarily through:
 
 Any externally funded reward program requires available resources, defined eligibility, distribution controls, and separate validation.
 
-The project does not guarantee that liquidity support or token burns will produce token appreciation.
+### Treasury Transparency
+
+Future economic activities will be supported by structured treasury reporting.
+
+The existing ASCENSION transparency division provides:
+
+| Channel | Responsibility |
+| :--- | :--- |
+| `#network-treasury` | Relevant treasury activities and operational funding reports |
+| `#network-reports` | Development progress and project reports |
+
+The planned ASCENSION Treasury Explorer will expand the transparency architecture through supported information verification and structured public interfaces.
 
 <div align="center">
 
@@ -1072,54 +1192,55 @@ The project does not guarantee that liquidity support or token burns will produc
 ![Network](https://img.shields.io/badge/NETWORK-FOUR_PILLARS-B49A70?style=for-the-badge&labelColor=101014)
 ![Universe](https://img.shields.io/badge/UNIVERSE-AGENC_INSPIRED-651C2C?style=for-the-badge&labelColor=101014)
 
+**ONE FOUNDATION. FOUR COMPLEMENTARY EXPERIENCES.**
+
 </div>
 
 ASCENSION RPG is the fourth pillar of ASCENSION Network.
 
-The project combines practical ecosystem utility, community interaction, and an original fictional entertainment universe.
+The project combines practical ecosystem utility, community interaction, and an original fictional entertainment universe built around AgenC.
 
 ```mermaid
 flowchart TD
-    A["ASCENSION NETWORK"]
-    B["ALB3RT // AGENT 001"]
+    A["AGENC ECOSYSTEM"]
+    B["ASCENSION NETWORK"]
+    C["ALB3RT // AGENT 001"]
 
-    A --> B
+    A --> B --> C
 
-    B --> C["I // CRYPTO INTELLIGENCE"]
-    B --> D["II // AGENC GATEWAY"]
-    B -.-> E["III // ON-CHAIN UTILITY"]
-    B -.-> F["IV // ASCENSION RPG"]
+    C --> D["I // CRYPTO INTELLIGENCE"]
+    C --> E["II // AGENC GATEWAY"]
+    C -.-> F["III // ON-CHAIN UTILITY"]
+    C -.-> G["IV // ASCENSION RPG"]
 
-    D --> G["AGENC ECOSYSTEM"]
-    E -.-> H["PUMP.FUN & SOLANA"]
+    F -.-> H["ADVANCED BLOCKCHAIN INTELLIGENCE"]
 
-    F --> I["AGENT INITIALIZATION"]
-    F --> J["CHARACTER PROGRESSION"]
-    F --> K["CONTRACT NETWORK"]
-    F --> L["COMBAT OPERATIONS"]
-    F --> M["ASCENSION ARMORY"]
-    F --> N["ASCENSION CYCLES"]
+    G --> I["AGENT INITIALIZATION"]
+    G --> J["CHARACTER PROGRESSION"]
+    G --> K["CONTRACT NETWORK"]
+    G --> L["COMBAT OPERATIONS"]
+    G --> M["ASCENSION ARMORY"]
+    G --> N["ASCENSION CYCLES"]
 
-    G -.->|Narrative inspiration| F
+    A -.->|Narrative inspiration| G
 
     O["SUSTAINABLE ECONOMY"]
 
-    O -.-> E
     O -.-> F
+    O -.-> G
 
     P["CLOUD INFRASTRUCTURE"]
-
-    P -.-> B
+    P --> C
 
     classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
     classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
     classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8;
     classDef future fill:#101014,stroke:#92949D,color:#E5D6B8,stroke-dasharray:5 5;
 
-    class A,B gold;
-    class C,D,G dark;
-    class F crimson;
-    class E,H,I,J,K,L,M,N,O,P future;
+    class A,B,C gold;
+    class D,E,P dark;
+    class G crimson;
+    class F,H,I,J,K,L,M,N,O future;
 
     linkStyle default stroke:#B49A70,stroke-width:1.5px;
 ```
@@ -1153,9 +1274,20 @@ Potential connections between the RPG universe and future intelligence systems m
 - Blockchain education objectives.
 - Fictional research operations.
 
-These concepts remain exploratory.
+These concepts remain exploratory and require independent implementation and acceptance.
 
-Real AgenC tasks, blockchain operations, market activity, and financial decisions must not be confused with fictional RPG progression.
+### Discord Integration
+
+The planned RPG experience will progressively utilize the ASCENSION community architecture.
+
+| Division | Intended Responsibility |
+| :--- | :--- |
+| ASCENSION Protocol | Agent identity and initialization |
+| Contract Network | Fictional operations and combat |
+| ASCENSION Armory | Equipment, customization, and collectibles |
+| Ascension Cycles | Seasonal content and progression |
+
+Reserved RPG functionality will become available through controlled development and release milestones.
 
 ---
 
@@ -1191,15 +1323,18 @@ Future RPG functionality must preserve the security and integrity of the accepte
 
 ### Commercial Security Requirements
 
-- Verified payment assets.
+- Verified SOL payment requests.
 - Validated transaction references.
-- Reliable payment quotations.
+- Correct payment amounts.
 - Duplicate payment prevention.
 - Persistent purchase records.
 - Controlled item fulfillment.
 - Idempotent fulfillment.
 - Payment reconciliation procedures.
 - Secure treasury interaction.
+- Starter skin pack fulfillment.
+- Verified commercial entitlement activation.
+- Controlled liquidity allocation.
 
 ### Wallet Security
 
@@ -1222,6 +1357,20 @@ The RPG engine must prevent:
 - Abuse of concurrent operations.
 - Unauthorized administrative modifications.
 
+### Treasury Execution Integrity
+
+Future financial operations require:
+
+- Explicit treasury authorization.
+- Verified realized revenue.
+- Defined economic allocation policies.
+- Transaction reconciliation.
+- Persistent accounting records.
+- Controlled liquidity contribution.
+- Verified LP locking procedures.
+- Operational reserve protection.
+- Emergency suspension controls.
+
 ### Activation Requirements
 
 - [ ] Agent initialization security acceptance.
@@ -1235,10 +1384,18 @@ The RPG engine must prevent:
 - [ ] RPG operation balancing.
 - [ ] ASCENSION Armory security acceptance.
 - [ ] Commercial payment verification.
+- [ ] Starter pack fulfillment validation.
 - [ ] Reward eligibility validation.
-- [ ] Cloud production integration.
-- [ ] Database recovery validation.
+- [ ] Treasury allocation acceptance.
+- [ ] RPG cloud production integration.
+- [ ] RPG database recovery validation.
 - [ ] Controlled production deployment.
+
+### Production Safety Locks
+
+The Awakening production release preserves ten protocol safety locks.
+
+Protected RPG and commercial functionality will require explicit authorization and independent acceptance before activation.
 
 <div align="center">
 
@@ -1254,6 +1411,7 @@ The RPG engine must prevent:
 
 ![Roadmap](https://img.shields.io/badge/ROADMAP-RPG_EVOLUTION-B49A70?style=for-the-badge&labelColor=101014)
 ![Stage](https://img.shields.io/badge/RPG_DEVELOPMENT-STAGE_04-651C2C?style=for-the-badge&labelColor=101014)
+![Cloud](https://img.shields.io/badge/CLOUD_FOUNDATION-COMPLETE-2E7D32?style=for-the-badge&labelColor=101014)
 
 </div>
 
@@ -1263,28 +1421,33 @@ The RPG engine must prevent:
 flowchart TD
     A["STAGE 00<br/>Security & Environment<br/>100% COMPLETE"]
     B["STAGE 01<br/>Core Infrastructure<br/>100% COMPLETE"]
-    C["STAGE 01-A<br/>Crypto Intelligence<br/>ACCEPTED"]
-    D["STAGE 01-B<br/>AgenC Gateway<br/>CLOSED"]
+    C["STAGE 01-A<br/>Crypto Intelligence<br/>OPERATIONAL"]
+    D["STAGE 01-B<br/>AgenC Gateway<br/>OPERATIONAL"]
 
-    E["THE AWAKENING<br/>Public Release Preparation"]
+    E["STAGE 03<br/>Cloud Infrastructure<br/>100% COMPLETE"]
+    F["THE AWAKENING<br/>v0.1.0 OPERATIONAL"]
 
-    F["STAGE 02<br/>On-Chain Utility<br/>Pump.fun & Solana"]
-    G["STAGE 03<br/>Cloud Deployment"]
-    H["STAGE 04<br/>ASCENSION RPG"]
+    G["STAGE 02<br/>On-Chain Utility<br/>FUTURE EXPANSION"]
+    H["STAGE 04<br/>ASCENSION RPG<br/>PLANNED"]
     I["STAGE 05<br/>Complete Four-Pillar Release"]
 
-    A --> B --> C --> D --> E --> F --> G --> H --> I
+    A --> B --> C --> D --> E --> F
+    F -.-> G
+    G -.-> H
+    H -.-> I
 
     classDef completed fill:#101014,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
-    classDef planned fill:#101014,stroke:#92949D,color:#E5D6B8;
+    classDef planned fill:#101014,stroke:#92949D,color:#E5D6B8,stroke-dasharray:5 5;
     classDef awakening fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:3px;
 
-    class A,B,C,D completed;
-    class E awakening;
-    class F,G,H,I planned;
+    class A,B,C,D,E completed;
+    class F awakening;
+    class G,H,I planned;
 
     linkStyle default stroke:#B49A70,stroke-width:1.5px;
 ```
+
+Stage identifiers organize development scope and do not establish a mandatory chronological deployment order.
 
 ### Stage 04 // RPG Development Milestones
 
@@ -1350,26 +1513,106 @@ The diagram represents conceptual gameplay development dependencies.
 
 Implementation order may be refined where necessary without bypassing security or acceptance requirements.
 
-### Stage 04.6 // ASCENSION Armory
+### Stage 04.1 // Agent Initialization
 
-The Armory development milestone focuses on:
+- Persistent agent identity.
+- Initialization workflow.
+- SOL payment architecture.
+- Access entitlement management.
+- Starter skin pack integration.
+- Controlled activation.
+- Persistent initialization records.
+
+### Stage 04.2 // Character Architecture
+
+- Character identity.
+- Agent levels.
+- Experience Points.
+- Rank progression.
+- Capability specialization.
+- Character statistics.
+- Achievement records.
+
+### Stage 04.3 // Contract Network
+
+- Fictional mission architecture.
+- Contract eligibility.
+- Mission acceptance.
+- Objective validation.
+- Completion records.
+- Gameplay progression rewards.
+
+### Stage 04.4 // Combat Engine
+
+- Encounter architecture.
+- Agent combat statistics.
+- Enemy intelligence systems.
+- Capability-based combat.
+- Equipment integration.
+- Combat balancing.
+- Persistent encounter records.
+
+### Stage 04.5 // Inventory & Equipment
+
+- Persistent inventories.
+- Equipment ownership.
+- Item attributes.
+- Equipment management.
+- Network Credit integration.
+- Item integrity controls.
+
+### Stage 04.6 // ASCENSION Armory
 
 - Internal RPG equipment.
 - Character customization.
+- Initial character skin packs.
+- Additional skin collections.
 - Cosmetic content.
 - Digital collectibles.
 - Optional SOL-based purchases.
 - Persistent inventory integration.
 
-Its implementation remains dependent on character architecture, inventory integrity, economic validation, and security acceptance.
+### Stage 04.7 // Ascension Cycles
 
-### Cloud Deployment Dependency
+- Original narrative chapters.
+- Seasonal operations.
+- Community events.
+- Seasonal progression.
+- Ascension Pass.
+- Themed cosmetic collections.
+- Achievement integration.
 
-Dedicated RPG development will begin after the initial On-Chain Utility release is accepted and the production application has been migrated to cloud infrastructure.
+### Stage 04.8 // RPG Economic Integration
 
-The cloud environment is intended to keep the accepted services independently available while RPG development continues in a separate development environment.
+- SOL-based commercial architecture.
+- Initialization revenue accounting.
+- Optional purchase verification.
+- Treasury allocation policies.
+- ALB3RT/AGENC liquidity contribution procedures.
+- Designated LP locking procedures.
+- Commercial fulfillment controls.
+- Sustainable RPG resource management.
+- Economic transparency.
 
-Future RPG releases must preserve the availability and integrity of the existing accepted services.
+### Stage 04.9 // RPG Production Acceptance
+
+- Integrated functional validation.
+- Gameplay security acceptance.
+- Economic security acceptance.
+- Commercial fulfillment validation.
+- Database integrity.
+- Resource consumption evaluation.
+- Recovery verification.
+- Controlled cloud deployment.
+- Production observation.
+
+### Cloud Production Foundation
+
+ASCENSION completed its production cloud migration on December 21, 2026.
+
+The accepted infrastructure enables existing services to operate independently while future functionality is developed in a separate development environment.
+
+Future RPG releases must preserve the availability, integrity, and security of the accepted production services.
 
 <div align="center">
 
@@ -1384,7 +1627,8 @@ Future RPG releases must preserve the availability and integrity of the existing
 <div align="center">
 
 ![Foundation](https://img.shields.io/badge/CORE_FOUNDATION-COMPLETE-2E7D32?style=for-the-badge&labelColor=101014)
-![Gateway](https://img.shields.io/badge/AGENC_GATEWAY-COMPLETE-2E7D32?style=for-the-badge&labelColor=101014)
+![Gateway](https://img.shields.io/badge/AGENC_GATEWAY-OPERATIONAL-2E7D32?style=for-the-badge&labelColor=101014)
+![Cloud](https://img.shields.io/badge/CLOUD_INFRASTRUCTURE-COMPLETE-2E7D32?style=for-the-badge&labelColor=101014)
 ![RPG](https://img.shields.io/badge/RPG_ENGINE-PLANNED-92949D?style=for-the-badge&labelColor=101014)
 ![Economy](https://img.shields.io/badge/ECONOMIC_PROTOCOL-LOCKED-651C2C?style=for-the-badge&labelColor=101014)
 
@@ -1400,21 +1644,26 @@ Future RPG releases must preserve the availability and integrity of the existing
 | ASCENSION Terminal | 🟢 Implemented |
 | Network authorization | 🟢 Verified |
 | Core production acceptance | 🟢 Completed |
-| Crypto Intelligence | 🟢 Accepted |
-| AgenC Gateway | 🟢 Completed |
-| Integrated production acceptance | 🟢 Verified |
+| Crypto Intelligence | 🟢 Operational |
+| AgenC Gateway | 🟢 Operational |
+| Foundational AgenC intelligence services | 🟢 5/5 |
+| Integrated production acceptance | 🟢 19/19 |
+| Production databases | 🟢 4/4 |
+| Cloud deployment | 🟢 Completed |
+| Production recovery | 🟢 Verified |
+| Automatic service startup | 🟢 Enabled |
+| The Awakening v0.1.0 | 🟢 Operational |
 | Public Development Hub | 🟡 Synchronization in progress |
-| The Awakening | 🟡 Public release preparation |
-| ALB3RT/AGENC liquidity pool | 🟢 Previously established |
-| Initial permanent liquidity lock | 🟢 Previously completed |
-| Fee Key NFT issuance | 🟢 Previously completed |
+| ALB3RT/AGENC liquidity pool | 🟢 Established |
+| Initial permanent liquidity lock | 🟢 Completed |
+| Fee Key NFT issuance | 🟢 Completed |
 | Actual trading fee harvesting | 🟡 Pending validation |
-| Pump.fun integration | ⚪ Next development objective |
+| Pump Intelligence | 🟡 Development stage |
 | On-Chain Utility | ⚪ Planned |
-| Advanced SOL membership | ⚪ Planned |
-| ALB3RT buyback & burn | ⚪ Planned |
-| Cloud deployment | ⚪ Planned |
-| RPG initialization model | ⚪ Proposed |
+| ASCENSION Utility membership | ⚪ Planned |
+| ALB3RT and AGENC buyback & burn | ⚪ Planned |
+| SOL-based RPG initialization | ⚪ Planned |
+| Initial character skin pack | ⚪ Planned |
 | Character architecture | ⚪ Planned |
 | Experience Points system | ⚪ Planned |
 | Network Credits system | ⚪ Planned |
@@ -1424,42 +1673,52 @@ Future RPG releases must preserve the availability and integrity of the existing
 | Combat Engine | ⚪ Planned |
 | Persistent RPG inventory | ⚪ Planned |
 | ASCENSION Armory | ⚪ Planned |
+| Additional skin packs | ⚪ Planned |
 | Ascension Pass | ⚪ Planned |
 | Seasonal operations | ⚪ Planned |
 | Blockchain collectibles | ⚪ Future evaluation |
+| RPG-funded liquidity contributions | ⚪ Planned |
 | RPG production acceptance | ⚪ Planned |
 | Complete ASCENSION release | ⚪ Planned |
-| Production payments | 🔴 Disabled |
-| RPG gameplay protocol | 🔴 Locked |
-| Treasury automation | 🔴 Disabled |
-| Automated reward distribution | 🔴 Disabled |
+| Production payments | 🔒 Disabled |
+| RPG gameplay protocol | 🔒 Locked |
+| Treasury automation | 🔒 Disabled |
+| Automated reward distribution | 🔒 Disabled |
 
 ### Established Requirements
 
 - [x] Establish the ASCENSION project identity.
 - [x] Establish Alb3rT // Agent 001 identity.
 - [x] Define the AgenC-inspired narrative direction.
-- [x] Complete the foundational application infrastructure.
+- [x] Complete foundational application infrastructure.
 - [x] Complete Crypto Intelligence acceptance.
 - [x] Complete AgenC Gateway acceptance.
+- [x] Introduce five foundational AgenC intelligence services.
 - [x] Preserve persistent application profiles.
 - [x] Establish the ASCENSION Terminal.
 - [x] Preserve protected protocol boundaries.
+- [x] Complete cloud infrastructure deployment.
+- [x] Verify production database integrity.
+- [x] Verify isolated application restoration.
+- [x] Complete The Awakening production acceptance.
 
 ### Future Requirements
 
-- [ ] Complete initial On-Chain Utility integration.
-- [ ] Complete initial Pump.fun and Solana acceptance.
-- [ ] Complete cloud infrastructure deployment.
+- [ ] Expand On-Chain Utility capabilities.
+- [ ] Complete Pump Intelligence acceptance.
 - [ ] Finalize original RPG narrative and character architecture.
-- [ ] Define final RPG initialization requirements.
+- [ ] Finalize SOL-based initialization requirements.
+- [ ] Develop the initial character skin pack.
 - [ ] Implement character progression.
 - [ ] Implement the Contract Network.
 - [ ] Implement the Combat Engine.
 - [ ] Implement persistent inventory.
 - [ ] Implement ASCENSION Armory.
+- [ ] Develop additional cosmetic collections.
 - [ ] Implement Ascension Cycles.
-- [ ] Validate the final RPG economic model.
+- [ ] Implement Ascension Pass.
+- [ ] Validate RPG economic allocation.
+- [ ] Validate liquidity contribution procedures.
 - [ ] Complete RPG security acceptance.
 - [ ] Complete RPG production acceptance.
 - [ ] Release the complete four-pillar ASCENSION experience.
@@ -1468,13 +1727,21 @@ Future RPG releases must preserve the availability and integrity of the existing
 
 The accepted infrastructure establishes the technical foundation of the RPG universe.
 
-It does not represent a completed gameplay engine or an active commercial economy.
-
 Future functionality remains subject to technical feasibility, development priorities, gameplay balancing, security validation, and production acceptance.
 
 ---
 
 ## ◈ 14 // Entertainment Philosophy
+
+<div align="center">
+
+**BUILD YOUR IDENTITY.**
+
+**EXECUTE YOUR OBJECTIVES.**
+
+**ASCEND THROUGH EXPERIENCE.**
+
+</div>
 
 ASCENSION is designed around interactive entertainment, community participation, digital identity, autonomous intelligence, and progressive evolution.
 
@@ -1482,15 +1749,16 @@ The RPG aims to provide an experience in which players develop their own agent i
 
 ### Core Principles
 
-- Narrative before speculation.
-- Gameplay before financial expectations.
+- Meaningful narrative development.
+- Engaging gameplay.
 - Progression through participation.
 - Meaningful agent specialization.
 - Optional commercial customization.
-- Accessible Core intelligence.
+- Accessible foundational intelligence.
 - Sustainable economic development.
 - Responsible blockchain interaction.
 - Original creative identity.
+- Community-driven evolution.
 - Transparent development reporting.
 - Security before activation.
 
@@ -1500,22 +1768,36 @@ The long-term objective is to connect four complementary experiences:
 
 - Learn about cryptocurrency and emerging technologies.
 - Discover autonomous agent utility through AgenC.
-- Explore the wider Solana ecosystem.
+- Explore advanced blockchain intelligence.
 - Participate in an original agent-inspired RPG universe.
 
-Each pillar provides a distinct purpose within the ecosystem.
+Each pillar provides a distinct purpose within ASCENSION while contributing to a broader experience built around AgenC.
 
-The RPG is intended to complement the existing practical services rather than replace them.
+### Sustainable Entertainment
+
+The RPG will pursue a long-term entertainment model supported by:
+
+- Persistent gameplay access.
+- Original character development.
+- Meaningful progression.
+- Seasonal narrative expansions.
+- Optional cosmetic purchases.
+- Additional skin collections.
+- Community participation.
+- Responsible resource allocation.
+- Continued technological development.
+
+The commercial framework is designed to support the creation and maintenance of an evolving entertainment experience.
 
 ### Project Independence
 
-ASCENSION is an independent community project built around the AgenC and Solana ecosystems.
+ASCENSION is an independently developed community project built around the AgenC ecosystem.
 
-Its fictional universe is inspired by AgenC lore but remains an original creative interpretation.
+Its fictional universe is inspired by AgenC lore and represents an original creative interpretation.
 
-ASCENSION does not claim to represent official AgenC canon, official partnership, endorsement, or authorization.
+ASCENSION does not claim official AgenC canon, partnership, endorsement, or authorization.
 
-ASCENSION does not promise financial returns, token appreciation, passive income, or guaranteed externally funded rewards.
+RPG initialization and optional purchases provide access to entertainment and digital content. They do not represent investment products or promises of financial returns, token appreciation, passive income, or guaranteed externally funded rewards.
 
 ---
 
@@ -1526,10 +1808,17 @@ ASCENSION does not promise financial returns, token appreciation, passive income
 [![Overview](https://img.shields.io/badge/PROJECT-OVERVIEW-B49A70?style=for-the-badge&labelColor=101014)](../README.md)
 [![Roadmap](https://img.shields.io/badge/DEVELOPMENT-ROADMAP-92949D?style=for-the-badge&labelColor=101014)](../ROADMAP.md)
 [![Intelligence](https://img.shields.io/badge/CRYPTO-INTELLIGENCE-B49A70?style=for-the-badge&labelColor=101014)](intelligence.md)
-[![Gateway](https://img.shields.io/badge/AGENC-AGENT_GATEWAY-92949D?style=for-the-badge&labelColor=101014)](agent-gateway.md)
+[![Gateway](https://img.shields.io/badge/AGENC-GATEWAY-B49A70?style=for-the-badge&labelColor=101014)](agent-gateway.md)
+[![Utility](https://img.shields.io/badge/ON_CHAIN-UTILITY-B49A70?style=for-the-badge&labelColor=101014)](on-chain-utility.md)
 [![Economy](https://img.shields.io/badge/SUSTAINABLE-ECONOMY-B49A70?style=for-the-badge&labelColor=101014)](economy.md)
 [![Security](https://img.shields.io/badge/NETWORK-SECURITY-651C2C?style=for-the-badge&labelColor=101014)](../SECURITY.md)
 [![Changelog](https://img.shields.io/badge/DEVELOPMENT-CHANGELOG-92949D?style=for-the-badge&labelColor=101014)](../CHANGELOG.md)
+
+---
+
+[![AgenC](https://img.shields.io/badge/EXPLORE-AGENC_MARKETPLACE-B49A70?style=for-the-badge&labelColor=101014)](https://agenc.ag/browse)
+
+[![Discord](https://img.shields.io/badge/JOIN-ASCENSION_DISCORD-5865F2?style=for-the-badge&labelColor=101014)](https://discord.gg/sN2322V2hM)
 
 ---
 
@@ -1537,9 +1826,11 @@ ASCENSION does not promise financial returns, token appreciation, passive income
 
 **DIVISION 04 // ASCENSION RPG**
 
+**STAGE 04 // AGENT EVOLUTION**
+
 **AN ORIGINAL UNIVERSE INSPIRED BY AGENC LORE**
 
-**SEASON 00 // AWAKENING**
+**SEASON 00 // THE AWAKENING**
 
 *Intelligence is not born. It evolves.*
 
@@ -1548,5 +1839,9 @@ ASCENSION does not promise financial returns, token appreciation, passive income
 ![Initialize](https://img.shields.io/badge/INITIALIZE-101014?style=for-the-badge)
 ![Execute](https://img.shields.io/badge/EXECUTE-651C2C?style=for-the-badge)
 ![Ascend](https://img.shields.io/badge/ASCEND-B49A70?style=for-the-badge)
+
+---
+
+**Initialize. Execute. Ascend.**
 
 </div>

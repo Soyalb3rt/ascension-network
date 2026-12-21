@@ -4,806 +4,823 @@
 <img src="../media/branding/ascension-banner.jpg" width="100%" alt="ASCENSION Network">
 
 # ASCENSION // ON-CHAIN UTILITY
-### PILLAR III — SOLANA INTELLIGENCE & BLOCKCHAIN INFRASTRUCTURE
+### DIVISION 03 — ADVANCED BLOCKCHAIN INTELLIGENCE
 
-*Observe the network. Understand the signal. Execute with intelligence.*
+*Discover. Analyze. Anticipate.*
 
-![Pillar](https://img.shields.io/badge/PILLAR-III-B49A70?style=for-the-badge&labelColor=101014)
-![Stage](https://img.shields.io/badge/STAGE-02-651C2C?style=for-the-badge&labelColor=101014)
-![Network](https://img.shields.io/badge/NETWORK-SOLANA-92949D?style=for-the-badge&labelColor=101014)
-
-![Pump](https://img.shields.io/badge/ECOSYSTEM-PUMP.FUN-B49A70?style=flat-square&labelColor=101014)
-![PumpSwap](https://img.shields.io/badge/ECOSYSTEM-PUMPSWAP-B49A70?style=flat-square&labelColor=101014)
-![AgenC](https://img.shields.io/badge/ECOSYSTEM-AGENC-92949D?style=flat-square&labelColor=101014)
-![Intelligence](https://img.shields.io/badge/INTELLIGENCE-ON--CHAIN-B49A70?style=flat-square&labelColor=101014)
-
-![Foundation](https://img.shields.io/badge/CORE_INFRASTRUCTURE-COMPLETE-2E7D32?style=for-the-badge&labelColor=101014)
-![Gateway](https://img.shields.io/badge/AGENC_GATEWAY-COMPLETE-2E7D32?style=for-the-badge&labelColor=101014)
-![Status](https://img.shields.io/badge/ON--CHAIN_UTILITY-PLANNED-92949D?style=for-the-badge&labelColor=101014)
+![Division](https://img.shields.io/badge/DIVISION-03-B49A70?style=for-the-badge&labelColor=101014)
+![Ecosystem](https://img.shields.io/badge/ECOSYSTEM-AGENC-B49A70?style=for-the-badge&labelColor=101014)
+![Network](https://img.shields.io/badge/NETWORK-SOLANA-9945FF?style=for-the-badge&labelColor=101014)
+![Status](https://img.shields.io/badge/STATUS-PLANNED-92949D?style=for-the-badge&labelColor=101014)
+![Foundation](https://img.shields.io/badge/CORE_FOUNDATION-100%25-2E7D32?style=for-the-badge&labelColor=101014)
+![Cloud](https://img.shields.io/badge/INFRASTRUCTURE-CLOUD-2E7D32?style=for-the-badge&labelColor=101014)
+![Season](https://img.shields.io/badge/SEASON_00-THE_AWAKENING-651C2C?style=for-the-badge&labelColor=101014)
 
 ---
 
-**DISCOVER. ANALYZE. MONITOR. ASCEND.**
+**TRANSFORM INFORMATION INTO INTELLIGENCE.**
+
+*AgenC builds the infrastructure. ASCENSION builds intelligence around it.*
+
+**STAGE 02 // ADVANCED ON-CHAIN UTILITY**
 
 </div>
 
-## ◈ 00 // Strategic Overview
+## ◈ 00 // Overview
 
-ASCENSION On-Chain Utility represents the third
-pillar of ASCENSION Network.
+On-Chain Utility represents the third pillar of ASCENSION Network.
 
-The objective is to introduce an accessible
-blockchain intelligence environment focused
-on Solana, Pump.fun, PumpSwap, and supported
-ecosystem integrations.
+Its purpose is to expand the existing Crypto Intelligence and AgenC Gateway foundations into advanced blockchain discovery, monitoring, research, and practical analytical services.
 
-ASCENSION is designed to transform public
-blockchain information into structured,
-accessible, and practical intelligence.
+The division will focus on transforming publicly available blockchain and market information into structured intelligence accessible through Alb3rT // Agent 001.
 
-Rather than requiring users to navigate
-multiple technical interfaces, ASCENSION
-aims to consolidate relevant information
-within its Discord-based operational network.
+On-Chain Utility will progressively introduce specialized systems designed to improve ecosystem awareness, information accessibility, research capabilities, and sustainable service development.
 
-The platform is intended to support both
-new participants and experienced blockchain
-researchers through a unified interface.
+### Core Objectives
 
-### Strategic Objectives
+- Advanced blockchain intelligence.
+- Token and ecosystem discovery.
+- On-chain activity monitoring.
+- Market structure observations.
+- Wallet activity intelligence.
+- Liquidity analysis.
+- Risk indicator identification.
+- Structured research.
+- Personalized monitoring.
+- Transparent treasury exploration.
+- Sustainable analytical services.
+- AgenC ecosystem utility.
 
-- Expand ASCENSION beyond traditional crypto price monitoring.
-- Improve accessibility to public blockchain information.
-- Introduce structured token discovery and analysis.
-- Provide transparent market observations.
-- Identify observable risk indicators.
-- Support independent blockchain research.
-- Reduce unnecessary technical complexity.
-- Establish sustainable operational infrastructure.
-- Strengthen the ALB3RT ecosystem through utility.
-- Expand the AgenC-inspired ASCENSION network.
+### Position Within ASCENSION
 
-### The Four Pillars
+| Pillar | Responsibility | Status |
+| :--- | :--- | :--- |
+| I // Crypto Intelligence | Cryptocurrency information, news, analytics, and alerts | 🟢 Operational |
+| II // AgenC Gateway | AgenC discovery, intelligence, education, and agent utility | 🟢 Operational |
+| III // On-Chain Utility | Advanced blockchain intelligence and research | ⚪ Planned |
+| IV // ASCENSION RPG | Original role-playing universe inspired by AgenC lore | ⚪ Planned |
 
-<div align="center">
-
-| PILLAR | CAPABILITY | STATUS |
-| :---: | :--- | :---: |
-| I | Crypto Intelligence | 🟢 Accepted |
-| II | AgenC Gateway | 🟢 Accepted |
-| III | On-Chain Utility | ⚪ Planned |
-| IV | ASCENSION RPG | ⚪ Planned |
-
-</div>
-
-Sustainable Economy provides the economic
-framework supporting all four pillars.
-
-On-Chain Utility remains independent of RPG
-participation and does not require a user
-to initialize an RPG character.
-
-> [!IMPORTANT]
-> This document defines the planned development
-> scope of Stage 02.
->
-> The features described are not currently
-> activated production services unless explicitly
-> identified as accepted existing infrastructure.
+The Awakening production release establishes the operational infrastructure required for the progressive development of On-Chain Utility.
 
 ---
 
-## ◈ 01 // Accepted Development Foundation
+## ◈ 01 // Vision
 
 <div align="center">
 
-![Core](https://img.shields.io/badge/STAGE_01-COMPLETE-2E7D32?style=for-the-badge&labelColor=101014)
-![Gateway](https://img.shields.io/badge/STAGE_01--B-CLOSED-2E7D32?style=for-the-badge&labelColor=101014)
+**OBSERVE THE NETWORK.**
+
+**UNDERSTAND THE SIGNALS.**
+
+**BUILD PRACTICAL UTILITY.**
 
 </div>
 
-ASCENSION completed its foundational production
-acceptance on December 18, 2026.
+Blockchain ecosystems generate significant amounts of publicly observable information.
 
-Stage 01-B, including the AgenC Gateway, completed
-its final production acceptance on December 19, 2026.
+However, transforming that information into accessible, structured, and meaningful intelligence remains a technical challenge.
 
-The resulting application provides an accepted
-foundation for future On-Chain Utility development.
+ASCENSION aims to reduce this complexity through specialized analytical systems, controlled information processing, and intuitive community-facing interfaces.
 
-### Accepted Infrastructure
+On-Chain Utility will complement the AgenC ecosystem by developing practical services around blockchain information, research, monitoring, and autonomous intelligence.
 
-| Metric | Result |
+### Strategic Principles
+
+- AgenC-centered innovation.
+- Evidence-based intelligence.
+- Accessible blockchain information.
+- Transparent analytical methodologies.
+- Responsible resource consumption.
+- User-controlled authorization.
+- Sustainable infrastructure.
+- Progressive technical acceptance.
+- Long-term ecosystem utility.
+
+Information availability, analytical confidence, and source limitations will remain distinguishable throughout the intelligence architecture.
+
+---
+
+## ◈ 02 // Operational Development Foundation
+
+<div align="center">
+
+![Core](https://img.shields.io/badge/CORE_INFRASTRUCTURE-COMPLETE-2E7D32?style=for-the-badge&labelColor=101014)
+![Crypto](https://img.shields.io/badge/CRYPTO_INTELLIGENCE-OPERATIONAL-2E7D32?style=for-the-badge&labelColor=101014)
+![Gateway](https://img.shields.io/badge/AGENC_GATEWAY-OPERATIONAL-2E7D32?style=for-the-badge&labelColor=101014)
+![Production](https://img.shields.io/badge/PRODUCTION-v0.1.0-B49A70?style=for-the-badge&labelColor=101014)
+
+</div>
+
+On December 21, 2026, ASCENSION completed The Awakening production acceptance and cloud infrastructure migration.
+
+The accepted production architecture provides a reusable technical foundation for future On-Chain Utility development.
+
+### Available Infrastructure
+
+- Modular application architecture.
+- Discord-native interaction.
+- Cryptocurrency information providers.
+- Public blockchain information retrieval.
+- Wallet information services.
+- Persistent database infrastructure.
+- Role-based authorization.
+- External provider resilience.
+- Controlled request management.
+- Information caching.
+- Automated news delivery.
+- Cryptocurrency price alerts.
+- Visual intelligence dashboards.
+- AgenC intelligence services.
+- Persistent ecosystem monitoring.
+- Operational diagnostics.
+- Administrative safeguards.
+- Managed cloud runtime.
+- Verified recovery infrastructure.
+
+### Production Baseline
+
+| Metric | Accepted Result |
 | :--- | ---: |
 | Core infrastructure milestones | 16/16 |
 | Core infrastructure progress | 100% |
 | Integrated production modules | 8/8 |
-| Original Core commands | 23 |
-| AgenC Gateway subcommands | 8 |
-| Registered global commands | 24 |
-| Executable slash functionalities | 31 |
-| Accepted Gateway validation checks | 4,485 |
-| Accumulated validation checks | 49,665 |
-| Reconciled production databases | 3/3 |
-| Remaining protocol safety locks | 10 |
-| Gateway manual functional acceptance | PASS |
-| Production resource stability | PASS |
-| Controlled startup and shutdown | PASS |
-| Recovery archive verification | PASS |
+| Foundational AgenC intelligence services | 5/5 |
+| Registered global command roots | 23 |
+| Executable slash functionalities | 26 |
+| Integrated functional acceptance | 19/19 |
+| Verified production databases | 4/4 |
+| Preserved records at recovery checkpoint | 395 |
+| Protocol safety locks | 10/10 |
+| Cloud migration | Complete |
+| Isolated application restoration | PASS |
+| Controlled production restart | PASS |
+| Automatic service startup | Enabled |
 
-*Accepted development baseline — December 19, 2026.*
+*Production acceptance checkpoint — December 21, 2026.*
 
-Validation totals represent accumulated checks
-across development, security, integration,
-recovery, and acceptance runs.
+These results describe the accepted ASCENSION production foundation.
 
-They do not represent completed On-Chain Utility
-implementation or unique test cases.
+They do not represent completed On-Chain Utility functionality.
 
-### Existing Capabilities
+### Available Cryptocurrency Interfaces
 
-ASCENSION currently provides accepted infrastructure
-for:
-
-- Cryptocurrency price information.
-- Token research.
-- Public wallet information.
-- Trending market observations.
-- Market price alerts.
-- Crypto news intelligence.
-- AgenC documentation discovery.
-- AgenC marketplace discovery.
-- Public agent discovery.
-- Private task preparation.
-- Public task and settlement information.
-- Administrative diagnostics.
-- Controlled runtime operations.
-
-On-Chain Utility will extend this foundation
-without unnecessarily duplicating existing
-Crypto Intelligence or AgenC Gateway functionality.
-
----
-
-## ◈ 02 // Ecosystem Integration
-
-<div align="center">
-
-![Solana](https://img.shields.io/badge/NETWORK-SOLANA-92949D?style=for-the-badge&labelColor=101014)
-![Pump](https://img.shields.io/badge/INTEGRATION-PUMP.FUN-B49A70?style=for-the-badge&labelColor=101014)
-![Mode](https://img.shields.io/badge/INITIAL_MODE-READ_ONLY-2E7D32?style=for-the-badge&labelColor=101014)
-
-</div>
-
-### Pump.fun
-
-Pump.fun is a primary target for the initial
-On-Chain Utility integration.
-
-Planned investigation areas include:
-
-- Newly discovered token launches.
-- Public token metadata.
-- Token creation activity.
-- Bonding curve observations.
-- Market activity.
-- Trading volume observations.
-- Token lifecycle information.
-- Migration and graduation observations.
-- Public creator addresses where available.
-- Ecosystem statistics.
-
-Data availability and supported interfaces
-must be verified before implementation.
-
-<div align="center">
-
-[![Pump.fun](https://img.shields.io/badge/EXPLORE-PUMP.FUN-B49A70?style=for-the-badge&labelColor=101014)](https://pump.fun/)
-
-</div>
-
-### PumpSwap
-
-PumpSwap represents an additional market
-intelligence integration target.
-
-Planned investigation areas include:
-
-- Trading pool discovery.
-- Public liquidity information.
-- Trading activity.
-- Token market observations.
-- Pool reserve information.
-- Market lifecycle transitions.
-- Supported historical observations.
-
-PumpSwap functionality will remain subject
-to verified data availability and protocol
-compatibility.
-
-### Solana
-
-Solana represents the broader blockchain
-foundation supporting On-Chain Utility.
-
-Potential capabilities include:
-
-- Public blockchain transaction information.
-- SPL token information.
-- Token supply observations.
-- Wallet activity.
-- Holder distribution analysis.
-- Liquidity pool observations.
-- Public program interactions.
-- Supported blockchain event monitoring.
-- Ecosystem market research.
-
-### AgenC
-
-AgenC Gateway remains an independently accepted
-ASCENSION capability.
-
-Future On-Chain Utility integrations may complement
-AgenC ecosystem intelligence through:
-
-- Public AGENC market observations.
-- Public ALB3RT market observations.
-- ALB3RT/AGENC liquidity monitoring.
-- Blockchain research relevant to autonomous agents.
-- Discovery of supported ecosystem information.
-
-On-Chain Utility will not duplicate the existing
-AgenC Marketplace, agent directory, task discovery,
-or private draft management interfaces.
-
-### Candidate Data Providers
-
-| Provider | Intended Scope |
+| Command | Current Responsibility |
 | :--- | :--- |
-| Solana RPC | Public blockchain information |
-| Helius | Enhanced Solana data and supported monitoring |
-| Pump.fun | Supported token and ecosystem information |
-| PumpSwap | Supported trading pool information |
-| DexScreener | Market and liquidity observations |
-| Jupiter | Supported token and market information |
-| Raydium | Public liquidity pool information |
-| CoinGecko | Broader market context |
+| `/price` | Supported cryptocurrency price information |
+| `/token` | Supported token information |
+| `/wallet` | Public wallet information |
+| `/trending` | Available trending token observations |
+| `/alert` | Cryptocurrency price alert creation |
+| `/alerts` | Personal alert management |
+| `/alert_cancel` | Personal alert cancellation |
 
-Final provider selection will depend on:
+### Available AgenC Intelligence Foundation
 
-- Supported interfaces.
-- Official documentation.
-- Data reliability.
-- Usage restrictions.
-- API rate limits.
-- Pricing and operational costs.
-- Security requirements.
-- Technical feasibility.
+| Service | Current Responsibility |
+| :--- | :--- |
+| AgenC Opportunity Radar | Public task and opportunity discovery |
+| AgenC Network Intelligence | Observable AgenC network activity |
+| AgenC Agent Passport | Public agent and reputation information |
+| AgenC Sentinel | Automated ecosystem update monitoring |
+| AgenC Provider Intelligence | Public marketplace and provider research |
 
-The inclusion of a provider in this document
-does not confirm an implemented integration,
-commercial agreement, or official affiliation.
-
----
-
-## ◈ 03 // On-Chain Intelligence Architecture
+These operational services will provide complementary information and reusable infrastructure for subsequent analytical development.
 
 <div align="center">
 
-### ASCENSION // INTELLIGENCE ENGINE
+[![Crypto](https://img.shields.io/badge/EXPLORE-CRYPTO_INTELLIGENCE-B49A70?style=for-the-badge&labelColor=101014)](intelligence.md)
 
-![Architecture](https://img.shields.io/badge/ARCHITECTURE-MODULAR-B49A70?style=for-the-badge&labelColor=101014)
-![Execution](https://img.shields.io/badge/EXECUTION-CONTROLLED-651C2C?style=for-the-badge&labelColor=101014)
+[![Gateway](https://img.shields.io/badge/EXPLORE-AGENC_GATEWAY-B49A70?style=for-the-badge&labelColor=101014)](agent-gateway.md)
 
 </div>
+
+---
+
+## ◈ 03 // On-Chain Utility Architecture
+
+<div align="center">
+
+![Architecture](https://img.shields.io/badge/ARCHITECTURE-MODULAR_INTELLIGENCE-B49A70?style=for-the-badge&labelColor=101014)
+
+</div>
+
+The proposed architecture separates information acquisition, validation, analytical processing, persistent storage, and community-facing intelligence delivery.
 
 ```mermaid
 flowchart TD
-    A["PUBLIC BLOCKCHAIN & MARKET SOURCES"]
+    A["SOLANA & PUBLIC MARKET INFORMATION"]
+    B["AGENC ECOSYSTEM"]
+    C["SUPPORTED INFORMATION PROVIDERS"]
 
-    A --> B["PUMP.FUN"]
-    A --> C["PUMPSWAP"]
-    A --> D["SOLANA"]
-    A --> E["SUPPORTED DATA PROVIDERS"]
+    A --> C
+    B --> C
 
-    B --> F["ASCENSION DATA ENGINE"]
-    C --> F
-    D --> F
-    E --> F
+    C --> D["PROVIDER TRANSPORT LAYER"]
+    D --> E["VALIDATION & NORMALIZATION"]
+    E --> F["ASCENSION INTELLIGENCE ENGINE"]
 
-    F --> G["VALIDATION & NORMALIZATION"]
-    G --> H["CACHE & RESOURCE CONTROL"]
-    H --> I["ON-CHAIN INTELLIGENCE"]
+    F --> G["CRYPTO INTELLIGENCE"]
+    F --> H["AGENC GATEWAY"]
 
-    I --> J["RADAR"]
-    I --> K["SENTINEL"]
-    I --> L["INTELLIGENCE REPORTS"]
+    F -.-> I["ON-CHAIN UTILITY"]
 
-    J --> M["DISCORD INTERFACE"]
-    K --> M
-    L --> M
+    I -.-> J["PUMP INTELLIGENCE"]
+    I -.-> K["RADAR"]
+    I -.-> L["SENTINEL"]
+    I -.-> M["INTELLIGENCE REPORTS"]
+    I -.-> N["ADVANCED RESEARCH SYSTEMS"]
 
-    M --> N["BASIC ACCESS"]
-    M --> O["ADVANCED ACCESS"]
+    G --> O["ALB3RT // AGENT 001"]
+    H --> O
+
+    J -.-> O
+    K -.-> O
+    L -.-> O
+    M -.-> O
+    N -.-> O
+
+    O --> P["DISCORD COMMUNITY"]
 
     classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
     classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
     classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
-    classDef titanium fill:#92949D,stroke:#E5D6B8,color:#101014;
+    classDef future fill:#101014,stroke:#92949D,color:#E5D6B8,stroke-dasharray:5 5;
 
-    class A,F,I,M gold;
-    class B,C,D,E,G,H dark;
-    class J,K,L crimson;
-    class N,O titanium;
+    class A,B,O,P gold;
+    class C,D,E,G,H dark;
+    class F crimson;
+    class I,J,K,L,M,N future;
 
     linkStyle default stroke:#B49A70,stroke-width:1.5px;
 ```
 
-### Architecture Principles
+Dotted connections represent planned architectural expansions.
 
-- Modular service development.
-- Read-only initial blockchain integration.
-- Explicit upstream source verification.
-- Shared request budgeting.
-- Controlled asynchronous execution.
-- Persistent observation records where required.
-- Cache-based resource optimization.
-- Independent provider failure isolation.
-- Transparent data provenance.
-- Controlled Discord publication.
-- Strict access validation.
-- Secure runtime lifecycle management.
+### Layer 01 // Information Acquisition
 
-The On-Chain Utility architecture will reuse
-accepted ASCENSION infrastructure wherever
-appropriate while maintaining separate
-provider and capability boundaries.
+- Supported public APIs.
+- Public blockchain information.
+- Available market observations.
+- Public ecosystem information.
+- Supported wallet information.
+- Available liquidity observations.
+
+### Layer 02 // Provider Transport
+
+- Bounded request execution.
+- Provider-specific resource budgets.
+- Request timeout handling.
+- Rate limit management.
+- Controlled retries.
+- Cache coordination.
+- Provider failure isolation.
+- Response size protection.
+
+### Layer 03 // Intelligence Processing
+
+- Information normalization.
+- Source attribution.
+- Observation validation.
+- Historical comparisons.
+- Analytical classification.
+- Confidence indicators.
+- Risk observations.
+- Structured intelligence generation.
+
+### Layer 04 // Persistent Intelligence
+
+- Historical observations.
+- Monitoring state.
+- User preferences.
+- Intelligence records.
+- Notification history.
+- Research configurations.
+- Operational audit records.
+
+### Layer 05 // Community Interface
+
+- Discord commands.
+- Interactive intelligence dashboards.
+- Structured reports.
+- Personalized monitoring interfaces.
+- Automated notifications.
+- Research workflows.
+
+Each layer will be introduced or expanded through independent implementation and acceptance.
 
 ---
 
-## ◈ 04 // ASCENSION Radar
+## ◈ 04 // Pump Intelligence
 
 <div align="center">
 
-### RADAR // MARKET DISCOVERY
+![System](https://img.shields.io/badge/SYSTEM-PUMP_INTELLIGENCE-651C2C?style=for-the-badge&labelColor=101014)
+![Development](https://img.shields.io/badge/DEVELOPMENT-INITIATED-B49A70?style=for-the-badge&labelColor=101014)
+![Availability](https://img.shields.io/badge/PRODUCTION-NOT_YET_AVAILABLE-92949D?style=for-the-badge&labelColor=101014)
 
-![Division](https://img.shields.io/badge/SYSTEM-RADAR-B49A70?style=for-the-badge&labelColor=101014)
-![Priority](https://img.shields.io/badge/PRIORITY-01-651C2C?style=for-the-badge&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-PLANNED-92949D?style=for-the-badge&labelColor=101014)
-
-*Discover the signal before interpreting the market.*
+**DISCOVER EARLY. ANALYZE RESPONSIBLY.**
 
 </div>
 
-ASCENSION Radar represents the initial
-token and market discovery system.
+Pump Intelligence is a planned specialized intelligence system focused on token discovery, observable launch activity, market structure, liquidity conditions, and risk indicators within the Solana token ecosystem.
 
-Its objective is to organize public market
-activity into accessible discovery interfaces.
+Its development includes preliminary technical research and provider integration validation.
+
+The system will prioritize structured observations and transparent analytical information.
 
 ### Planned Capabilities
 
-- New token discovery.
-- Recent Pump.fun launches.
-- Token name and symbol searches.
-- Public token metadata.
-- Trading activity observations.
-- Trading volume information.
-- Market capitalization information where available.
+- Newly observed token discovery.
+- Token launch information.
+- Available token metadata.
+- Bonding curve observations where supported.
+- Market activity monitoring.
 - Liquidity observations.
-- Bonding curve progress where verifiable.
-- Token migration observations.
-- PumpSwap market discovery.
-- Selected Solana ecosystem observations.
-- Direct references to supported external explorers.
+- Trading activity comparisons.
+- Token holder information.
+- Holder concentration indicators.
+- Creator wallet observations.
+- Available authority information.
+- Historical token activity.
+- Market migration observations.
+- Risk indicator identification.
+- Structured token intelligence dashboards.
 
-### Discovery Categories
+### Discovery Intelligence
 
-| Category | Intended Function |
+The discovery layer will evaluate supported sources for identifying observable token activity.
+
+Potential information categories include:
+
+- Token creation observations.
+- Recently indexed tokens.
+- Available launch platform information.
+- Observable market activity.
+- Available liquidity information.
+- Supported migration events.
+- Token age observations.
+
+Discovery coverage will depend on source availability, indexing behavior, and accepted provider budgets.
+
+### Token Intelligence
+
+Token analysis will organize supported information into structured categories.
+
+| Category | Planned Observations |
 | :--- | :--- |
-| New Launches | Explore recently observed token launches |
-| Active Markets | Explore tokens with recent trading activity |
-| Bonding Curve | Observe supported token lifecycle progress |
-| Graduated Tokens | Explore observed migration activity |
-| Liquidity | Observe available public liquidity information |
-| Ecosystem | Explore selected Solana ecosystem activity |
-| ALB3RT / AGENC | Observe the designated ecosystem assets |
+| Identity | Token address, name, symbol, and metadata |
+| Market | Available price, volume, and valuation observations |
+| Liquidity | Available liquidity and market pair information |
+| Distribution | Observable holder concentration |
+| Authorities | Available mint and freeze authority information |
+| Creator | Supported creator wallet observations |
+| Activity | Historical transaction and trading observations |
+| Risk | Evidence-based analytical indicators |
 
-### User Experience
+### Risk Intelligence
 
-Radar should allow users to discover assets
-without requiring prior knowledge of token
-mint addresses.
+Risk intelligence will evaluate supported observations rather than guarantee token safety.
 
-A user should be able to:
+Potential indicators include:
 
-1. Open the Radar interface.
-2. Select a discovery category.
-3. Browse public token observations.
-4. Select a token by name.
-5. Review the available information.
-6. Open supported external references.
-7. Access additional analysis where available.
+- Concentrated token ownership.
+- Unusual liquidity conditions.
+- Limited market activity.
+- Incomplete metadata.
+- Observable authority-related risks.
+- Unusual creator wallet activity.
+- Inconsistent market information.
+- Insufficient historical evidence.
 
-Technical identifiers will remain available
-for verification and advanced research but
-should not be mandatory for basic discovery.
+Missing or unavailable information must remain explicitly identified.
 
-### Discovery Boundaries
+### Sellability Research
 
-Radar will distinguish between:
+Future sellability analysis may evaluate:
 
-- Directly observed information.
-- Provider-reported information.
-- Calculated indicators.
-- Historical observations.
-- Unavailable or incomplete information.
+- Observable historical sales.
+- Available liquidity routes.
+- Supported transaction simulation.
+- Market accessibility.
+- Available token restrictions.
 
-Trading activity and discovery rankings are
-not intended to represent buy recommendations.
+Historical sales do not guarantee that a future sale will succeed.
 
-Paid promotion, when identifiable, must not
-be presented as organic market demand.
+Transaction simulation, when available, must remain distinguishable from actual transaction execution.
+
+### Development Foundation
+
+Preliminary development has evaluated:
+
+- Provider transport contracts.
+- Bounded discovery workflows.
+- Token information normalization.
+- Batch market observations.
+- Weighted provider resource accounting.
+- Wallet information retrieval.
+- Historical transaction evidence.
+- Provider failure handling.
+
+These activities represent technical development evidence rather than production availability.
+
+### Proposed Discord Integration
+
+**04 // PUMP INTELLIGENCE**
+
+| Channel | Planned Responsibility |
+| :--- | :--- |
+| `#pump-information` | Pump Intelligence information and analytical publications |
+| `#pump-terminal` | Interactive Pump Intelligence services |
+
+Production access will follow independent functional, security, resource, and operational acceptance.
 
 ---
 
-## ◈ 05 // ASCENSION Sentinel
+## ◈ 05 // ASCENSION Radar
 
 <div align="center">
 
-### SENTINEL // RISK INTELLIGENCE
-
-![Division](https://img.shields.io/badge/SYSTEM-SENTINEL-B49A70?style=for-the-badge&labelColor=101014)
-![Priority](https://img.shields.io/badge/PRIORITY-02-651C2C?style=for-the-badge&labelColor=101014)
+![System](https://img.shields.io/badge/SYSTEM-ASCENSION_RADAR-B49A70?style=for-the-badge&labelColor=101014)
+![Priority](https://img.shields.io/badge/DEVELOPMENT_PRIORITY-HIGH-B49A70?style=for-the-badge&labelColor=101014)
 ![Status](https://img.shields.io/badge/STATUS-PLANNED-92949D?style=for-the-badge&labelColor=101014)
 
-*Observe the evidence. Identify the exposure.*
+**DISCOVER WHAT IS EMERGING.**
 
 </div>
 
-ASCENSION Sentinel represents the proposed
-blockchain risk observation system.
+ASCENSION Radar is a planned blockchain discovery and ecosystem observation system.
 
-Its objective is to provide transparent
-indicators that help users understand
-observable token and market characteristics.
+Its objective is to identify relevant publicly observable activity across supported tokens, markets, wallets, and blockchain ecosystems.
 
-### Planned Risk Observations
+### Planned Capabilities
 
-Subject to verified data availability:
+- Emerging token discovery.
+- Market activity monitoring.
+- Liquidity change observations.
+- Volume change observations.
+- Ecosystem activity discovery.
+- Configurable discovery criteria.
+- Token watchlists.
+- Structured market observations.
+- Historical discovery records.
+- Personalized discovery filters.
+- Source availability indicators.
 
-- Token authority information.
-- Mint authority status.
-- Freeze authority status.
-- Holder distribution.
-- Holder concentration.
-- Observable creator activity.
-- Public liquidity conditions.
-- Token supply observations.
-- Significant public wallet movements.
-- Unusual trading activity.
-- Abnormal metadata characteristics.
-- Observable transaction correlations.
-- Supported liquidity lock information.
-
-### Risk Observation Categories
-
-| Category | Intended Analysis |
-| :--- | :--- |
-| Token Configuration | Public token authority information |
-| Ownership Distribution | Observable holder concentration |
-| Creator Activity | Publicly attributable creator transactions |
-| Liquidity | Observable market liquidity conditions |
-| Trading Activity | Unusual or changing market activity |
-| Data Integrity | Missing, stale, or conflicting information |
-
-### Observation Classification
-
-<div align="center">
-
-| CLASSIFICATION | INTERPRETATION |
-| :--- | :--- |
-| ![Observed](https://img.shields.io/badge/OBSERVED-92949D?style=flat-square) | Verified factual observation |
-| ![Caution](https://img.shields.io/badge/CAUTION-B49A70?style=flat-square) | Indicator requiring additional review |
-| ![Elevated](https://img.shields.io/badge/ELEVATED_RISK-651C2C?style=flat-square) | Observable conditions indicating increased exposure |
-| ![Unknown](https://img.shields.io/badge/INSUFFICIENT_DATA-53545C?style=flat-square) | Information unavailable or incomplete |
-
-</div>
-
-Final classification rules remain subject
-to implementation and validation.
-
-Risk indicators must include sufficient
-context to explain the observation.
-
-### Sentinel Analysis Workflow
+### Discovery Architecture
 
 ```mermaid
 flowchart TD
-    A["TOKEN SELECTED"]
-    B["VERIFY PUBLIC TOKEN IDENTITY"]
-    C["COLLECT AVAILABLE OBSERVATIONS"]
-    D["VALIDATE DATA QUALITY"]
-    E{"SUFFICIENT EVIDENCE?"}
-    F["GENERATE RISK OBSERVATIONS"]
-    G["DISPLAY SOURCE REFERENCES"]
-    H["DISCLOSE MISSING INFORMATION"]
+    A["SUPPORTED MARKET SOURCES"]
+    B["PUBLIC BLOCKCHAIN INFORMATION"]
 
-    A --> B --> C --> D --> E
-    E -->|Yes| F --> G
-    E -->|No| H --> G
+    A --> C["RADAR DISCOVERY ENGINE"]
+    B --> C
+
+    C --> D["NORMALIZATION"]
+    D --> E["OBSERVATION FILTERS"]
+    E --> F["INTELLIGENCE CLASSIFICATION"]
+
+    F --> G["DISCOVERY DASHBOARD"]
+    F --> H["WATCHLISTS"]
+    F --> I["INTELLIGENCE EVENTS"]
+
+    I -.-> J["ASCENSION SENTINEL"]
 
     classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
     classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
-    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8;
-    classDef titanium fill:#92949D,stroke:#E5D6B8,color:#101014;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
+
+    class A,B,G gold;
+    class C crimson;
+    class D,E,F,H,I,J dark;
+
+    linkStyle default stroke:#B49A70,stroke-width:1.5px;
+```
+
+### Relationship With AgenC Opportunity Radar
+
+AgenC Opportunity Radar focuses on publicly observable tasks and opportunities within the AgenC ecosystem.
+
+ASCENSION Radar will focus on broader blockchain and market discovery.
+
+Both systems may share information processing principles and reusable application infrastructure while maintaining distinct analytical responsibilities.
+
+---
+
+## ◈ 06 // ASCENSION Sentinel
+
+<div align="center">
+
+![System](https://img.shields.io/badge/SYSTEM-ASCENSION_SENTINEL-B49A70?style=for-the-badge&labelColor=101014)
+![Priority](https://img.shields.io/badge/DEVELOPMENT_PRIORITY-HIGH-B49A70?style=for-the-badge&labelColor=101014)
+![Status](https://img.shields.io/badge/STATUS-PLANNED-92949D?style=for-the-badge&labelColor=101014)
+
+**OBSERVE. DETECT. NOTIFY.**
+
+</div>
+
+ASCENSION Sentinel is a planned advanced monitoring and notification system.
+
+Its objective is to help users remain informed about relevant changes across supported blockchain and market information.
+
+### Planned Capabilities
+
+- Configurable token monitoring.
+- Wallet activity monitoring.
+- Liquidity change notifications.
+- Market activity notifications.
+- Available holder distribution changes.
+- Supported authority change observations.
+- Personalized intelligence subscriptions.
+- Event prioritization.
+- Configurable notification thresholds.
+- Persistent monitoring state.
+- Notification history.
+- Structured activity summaries.
+
+### Monitoring Architecture
+
+```mermaid
+flowchart TD
+    A["SUPPORTED INFORMATION SOURCES"]
+    B["MONITORING ENGINE"]
+    C["PERSISTENT OBSERVATION BASELINE"]
+
+    A --> B --> C
+
+    C --> D{"RELEVANT CHANGE?"}
+
+    D -->|No| E["CONTINUE OBSERVATION"]
+    D -->|Yes| F["VALIDATE EVENT"]
+
+    F --> G["USER CONFIGURATION"]
+    G --> H["DELIVERY ADMISSION"]
+    H --> I["INTELLIGENCE NOTIFICATION"]
+    I --> J["PERSISTENT DELIVERY RECORD"]
+
+    J -.-> C
+    E -.-> B
+
+    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
+    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
+
+    class A,D,I gold;
+    class B crimson;
+    class C,E,F,G,H,J dark;
+
+    linkStyle default stroke:#B49A70,stroke-width:1.5px;
+```
+
+### Relationship With AgenC Sentinel
+
+AgenC Sentinel currently provides foundational monitoring of supported AgenC version and documentation changes.
+
+ASCENSION Sentinel will expand monitoring capabilities into broader blockchain and market intelligence.
+
+Future development may reuse accepted notification persistence, duplicate protection, delivery recovery, and source observation mechanisms.
+
+Monitoring frequency and coverage will depend on supported information sources and accepted resource budgets.
+
+---
+
+## ◈ 07 // ASCENSION Intelligence Reports
+
+<div align="center">
+
+![System](https://img.shields.io/badge/SYSTEM-INTELLIGENCE_REPORTS-B49A70?style=for-the-badge&labelColor=101014)
+![Priority](https://img.shields.io/badge/DEVELOPMENT_PRIORITY-HIGH-B49A70?style=for-the-badge&labelColor=101014)
+![Status](https://img.shields.io/badge/STATUS-PLANNED-92949D?style=for-the-badge&labelColor=101014)
+
+**FROM OBSERVATIONS TO STRUCTURED INTELLIGENCE.**
+
+</div>
+
+ASCENSION Intelligence Reports will organize supported information into structured analytical publications.
+
+The objective is to improve accessibility to ecosystem activity, market observations, historical comparisons, and relevant research findings.
+
+### Planned Report Categories
+
+| Report | Proposed Responsibility |
+| :--- | :--- |
+| AgenC Ecosystem Report | Observable network and marketplace activity |
+| Market Intelligence Report | Supported cryptocurrency market observations |
+| Token Intelligence Report | Structured token information and risk indicators |
+| Liquidity Intelligence Report | Available liquidity and market structure observations |
+| Wallet Intelligence Report | Supported public wallet activity observations |
+| Ecosystem Discovery Report | Relevant emerging activity |
+| Treasury Intelligence Report | Transparent treasury information |
+| Research Report | Structured research and analytical findings |
+
+### Proposed Report Structure
+
+- Executive summary.
+- Observation period.
+- Information sources.
+- Relevant market observations.
+- Historical comparisons.
+- Analytical findings.
+- Risk indicators.
+- Information limitations.
+- Confidence considerations.
+- Source references.
+
+### Reporting Principles
+
+Reports will distinguish between:
+
+- Directly observed information.
+- Historical information.
+- Derived analytical calculations.
+- Interpretations.
+- Unavailable information.
+- Unverified claims.
+
+Report generation will prioritize reproducible calculations, transparent methodologies, and reliable information sources.
+
+Future agent-assisted research may be introduced through supported and independently accepted integrations.
+
+---
+
+## ◈ 08 // ASCENSION Watchtower
+
+<div align="center">
+
+![System](https://img.shields.io/badge/SYSTEM-ASCENSION_WATCHTOWER-B49A70?style=for-the-badge&labelColor=101014)
+![Status](https://img.shields.io/badge/STATUS-PLANNED-92949D?style=for-the-badge&labelColor=101014)
+
+**MONITOR THE BROADER NETWORK.**
+
+</div>
+
+ASCENSION Watchtower is a planned persistent intelligence monitoring system focused on broader ecosystem awareness and advanced observation workflows.
+
+### Planned Capabilities
+
+- Multi-asset monitoring.
+- Configurable wallet observation groups.
+- Ecosystem watchlists.
+- Long-term observation records.
+- Historical activity comparisons.
+- Correlated intelligence events.
+- Monitoring dashboards.
+- Advanced notification configurations.
+- Structured monitoring summaries.
+- Supported operational observations.
+
+### System Relationship
+
+| System | Primary Responsibility |
+| :--- | :--- |
+| Radar | Discovery of observable activity |
+| Sentinel | Change detection and notifications |
+| Watchtower | Persistent multi-entity monitoring |
+| Intelligence Reports | Structured analytical summaries |
+
+Watchtower will build upon the discovery, notification, and persistent information foundations established by earlier On-Chain Utility systems.
+
+---
+
+## ◈ 09 // ASCENSION Research Lab
+
+<div align="center">
+
+![System](https://img.shields.io/badge/SYSTEM-ASCENSION_RESEARCH_LAB-B49A70?style=for-the-badge&labelColor=101014)
+![Status](https://img.shields.io/badge/STATUS-PLANNED-92949D?style=for-the-badge&labelColor=101014)
+
+**RESEARCH. VERIFY. UNDERSTAND.**
+
+</div>
+
+ASCENSION Research Lab is a planned advanced research environment designed to organize supported blockchain, market, and AgenC ecosystem information.
+
+### Planned Capabilities
+
+- Structured token research.
+- Ecosystem research.
+- Public wallet research.
+- Historical information comparisons.
+- Source comparison.
+- Information verification workflows.
+- Research templates.
+- Research notes.
+- Structured analytical exports.
+- Agent-assisted research through supported future integrations.
+
+### Research Workflow
+
+```mermaid
+flowchart TD
+    A["RESEARCH OBJECTIVE"]
+    B["SUPPORTED INFORMATION SOURCES"]
+    C["EVIDENCE COLLECTION"]
+    D["SOURCE VALIDATION"]
+    E["STRUCTURED ANALYSIS"]
+    F["RESEARCH REPORT"]
+
+    A --> B --> C --> D --> E --> F
+
+    E -.-> G["ADDITIONAL RESEARCH"]
+    G -.-> B
+
+    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
+    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
 
     class A,F gold;
     class B,C,D,G dark;
     class E crimson;
-    class H titanium;
 
     linkStyle default stroke:#B49A70,stroke-width:1.5px;
 ```
 
-### Sentinel Boundaries
+Research Lab may eventually connect with ASCENSION Task Studio and the Native Execution Layer for supported agent-oriented research workflows.
 
-Sentinel will not:
-
-- Guarantee token safety.
-- Guarantee financial outcomes.
-- Label an asset as fraudulent without sufficient evidence.
-- Treat every concentrated holder as malicious.
-- Present wallet correlation as proof of common ownership.
-- Fabricate unavailable observations.
-- Automatically execute purchases or sales.
-- Replace independent user research.
-
-> [!CAUTION]
-> The absence of an observed risk indicator
-> does not establish that a token is safe.
->
-> Public blockchain analysis may be incomplete,
-> delayed, or affected by provider limitations.
+Such integrations remain subject to technical feasibility, authorization, resource controls, and separate acceptance.
 
 ---
 
-## ◈ 06 // ASCENSION Intelligence Reports
+## ◈ 10 // ASCENSION Treasury Explorer
 
 <div align="center">
 
-### INTELLIGENCE REPORTS // STRUCTURED MARKET OBSERVATION
-
-![Division](https://img.shields.io/badge/SYSTEM-INTELLIGENCE_REPORTS-B49A70?style=for-the-badge&labelColor=101014)
-![Priority](https://img.shields.io/badge/PRIORITY-03-651C2C?style=for-the-badge&labelColor=101014)
+![System](https://img.shields.io/badge/SYSTEM-TREASURY_EXPLORER-B49A70?style=for-the-badge&labelColor=101014)
 ![Status](https://img.shields.io/badge/STATUS-PLANNED-92949D?style=for-the-badge&labelColor=101014)
 
-*Information becomes intelligence through context.*
+**TRANSPARENCY THROUGH VERIFIABLE INFORMATION.**
 
 </div>
 
-ASCENSION Intelligence Reports are intended
-to consolidate relevant ecosystem observations
-into structured market intelligence publications.
+ASCENSION Treasury Explorer is a planned transparency interface designed to organize public information about designated ASCENSION treasury activities.
 
-The reporting system will support both
-community-accessible information and future
-advanced analytical capabilities.
+Its objective is to improve accessibility to relevant operational funding, ecosystem support, and verifiable on-chain records.
 
-### Planned Report Categories
+### Planned Capabilities
 
-| Report | Intended Scope |
+- Designated public treasury wallet information.
+- Public transaction references.
+- Treasury activity history.
+- Operational funding summaries.
+- Operational expense summaries.
+- Ecosystem support records.
+- Available reserve information.
+- ALB3RT and AGENC buyback records.
+- Verifiable burn transaction references.
+- Supported liquidity contribution records.
+- Structured treasury reports.
+
+### Transparency Architecture
+
+```mermaid
+flowchart TD
+    A["DESIGNATED TREASURY INFORMATION"]
+    B["PUBLIC ON-CHAIN RECORDS"]
+    C["AUTHORIZED ACCOUNTING RECORDS"]
+
+    A --> D["TREASURY EXPLORER"]
+    B --> D
+    C --> D
+
+    D --> E["VALIDATION & RECONCILIATION"]
+
+    E --> F["OPERATING FUNDING"]
+    E --> G["OPERATING EXPENSES"]
+    E --> H["ECOSYSTEM SUPPORT"]
+    E --> I["LIQUIDITY RECORDS"]
+
+    F --> J["PUBLIC TREASURY REPORTS"]
+    G --> J
+    H --> J
+    I --> J
+
+    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
+    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
+
+    class A,B,J gold;
+    class C,E,F,G,H,I dark;
+    class D crimson;
+
+    linkStyle default stroke:#B49A70,stroke-width:1.5px;
+```
+
+### Existing Transparency Foundation
+
+ASCENSION maintains public treasury reporting through its Discord transparency division.
+
+| Channel | Responsibility |
 | :--- | :--- |
-| Pump.fun Daily Intelligence | Launch activity and ecosystem observations |
-| PumpSwap Intelligence | Pool and supported market activity |
-| Solana Ecosystem | Broader network observations |
-| Market Activity | Volume, liquidity, and market conditions |
-| Risk Intelligence | Relevant verified risk observations |
-| ALB3RT / AGENC Ecosystem | Public ecosystem asset activity |
-| Weekly Intelligence | Consolidated historical observations |
+| `#network-treasury` | Relevant treasury activity and operational funding reports |
+| `#network-reports` | Development reports and project progress |
 
-### Report Content
+Treasury Explorer will extend this reporting foundation through structured interfaces and supported information verification.
 
-Reports may include:
+Public reporting will protect sensitive infrastructure information, private credentials, confidential accounting records, and operational security details.
 
-- Observed reporting period.
-- Public token launch activity.
-- Supported token lifecycle observations.
-- Selected market activity.
-- Liquidity observations.
-- Trading activity changes.
-- Relevant ecosystem events.
-- Selected risk indicators.
-- Historical comparisons.
-- Source references.
-- Data freshness information.
-- Provider limitations.
-- Coverage disclosures.
+Treasury Explorer is intended as an information and transparency system.
 
-### Illustrative Report Structure
-
-    ASCENSION // INTELLIGENCE REPORT
-
-    NETWORK: SOLANA
-    ECOSYSTEM: PUMP.FUN / PUMPSWAP
-    REPORTING PERIOD: [UTC TIME RANGE]
-
-    MARKET ACTIVITY
-    - Observed token launches
-    - Observed market transitions
-    - Supported trading activity
-
-    ECOSYSTEM OBSERVATIONS
-    - Relevant liquidity changes
-    - Selected public market events
-
-    RISK INTELLIGENCE
-    - Observable risk indicators
-    - Incomplete or unavailable information
-
-    DATA PROVENANCE
-    - Source references
-    - Observation timestamp
-    - Coverage limitations
-
-    ASCENSION // Initialize. Execute. Ascend.
-
-This structure is illustrative and does not
-represent a generated live market report.
-
-### Reporting Principles
-
-- Verified source attribution.
-- Explicit observation timestamps.
-- Controlled publication frequency.
-- Duplicate publication prevention.
-- Historical comparison integrity.
-- Clear data freshness disclosures.
-- Provider failure isolation.
-- No fabricated market statistics.
-- No guaranteed trading signals.
-
-Automated reporting schedules will be defined
-after provider evaluation, resource budgeting,
-and production acceptance.
-
-Historical or incomplete observations must
-never be presented as current confirmed data.
-
----
-
-## ◈ 07 // ASCENSION Watchtower
-
-<div align="center">
-
-![Division](https://img.shields.io/badge/SYSTEM-WATCHTOWER-B49A70?style=for-the-badge&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-FUTURE_EXPANSION-92949D?style=for-the-badge&labelColor=101014)
-
-*Maintain awareness across the network.*
-
-</div>
-
-ASCENSION Watchtower represents a proposed
-future blockchain monitoring system.
-
-Potential capabilities include:
-
-- Public wallet activity monitoring.
-- Token watchlists.
-- Significant transaction observations.
-- Liquidity change monitoring.
-- Public creator wallet observations.
-- Supported token lifecycle alerts.
-- Selected ecosystem event notifications.
-- User-configurable monitoring rules.
-
-### Monitoring Boundaries
-
-Watchtower will complement existing market
-price alerts rather than unnecessarily
-duplicating them.
-
-Monitoring will be restricted to supported
-public blockchain information.
-
-Wallets, tokens, and events selected for
-monitoring must remain subject to resource
-quotas and privacy-aware design.
-
-Watchtower will not have authority to execute
-transactions on behalf of monitored wallets.
-
----
-
-## ◈ 08 // ASCENSION Research Lab
-
-<div align="center">
-
-![Division](https://img.shields.io/badge/SYSTEM-RESEARCH_LAB-B49A70?style=for-the-badge&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-FUTURE_EXPANSION-92949D?style=for-the-badge&labelColor=101014)
-
-*Knowledge is a strategic capability.*
-
-</div>
-
-ASCENSION Research Lab represents a proposed
-advanced blockchain research environment.
-
-Potential capabilities include:
-
-- Structured project research.
-- Historical token analysis.
-- Public wallet relationship observations.
-- Liquidity lifecycle investigation.
-- Ecosystem comparison.
-- Historical market observations.
-- Blockchain data interpretation.
-- Structured research summaries.
-- Agent-assisted research workflows.
-
-Any future AI-assisted capability must remain
-subject to separate security and provider
-evaluation.
-
-AI-generated interpretations must be
-distinguished from verified source information.
-
-Research results must not fabricate missing
-evidence or establish unsupported conclusions.
-
----
-
-## ◈ 09 // ASCENSION Treasury Explorer
-
-<div align="center">
-
-![Division](https://img.shields.io/badge/SYSTEM-TREASURY_EXPLORER-B49A70?style=for-the-badge&labelColor=101014)
-![Mode](https://img.shields.io/badge/ACCESS-READ_ONLY-2E7D32?style=for-the-badge&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-FUTURE_EXPANSION-92949D?style=for-the-badge&labelColor=101014)
-
-*Transparency strengthens trust.*
-
-</div>
-
-Treasury Explorer represents a proposed
-public economic transparency interface.
-
-The system will complement the ASCENSION
-Sustainable Economy framework.
-
-### Potential Capabilities
-
-- Designated public treasury wallet observations.
-- ALB3RT/AGENC liquidity pool information.
-- Permanent liquidity position records.
-- Fee Key NFT references.
-- Verified liquidity contribution records.
-- Collected trading fee observations.
-- Public economic operation references.
-- Membership revenue allocation summaries.
-- Verified ALB3RT buyback records.
-- Verified ALB3RT burn records.
-- Published treasury reports.
-
-### Treasury Security
-
-Treasury Explorer must remain independent
-of treasury transaction signing.
-
-It will not require access to:
-
-- Treasury private keys.
-- Recovery phrases.
-- Transaction signing credentials.
-- User wallet credentials.
-- Private membership records.
-- Unrestricted financial execution privileges.
-
-A transparency interface does not authorize
-financial operations.
-
-All economic transactions remain subject
-to separate authorization and acceptance.
+Financial execution requires separate authorization and accepted operational controls.
 
 <div align="center">
 
@@ -813,353 +830,426 @@ to separate authorization and acceptance.
 
 ---
 
-## ◈ 10 // Future Operational Expansions
+## ◈ 11 // ASCENSION Operations
 
-### ASCENSION Operations
+<div align="center">
 
-![Status](https://img.shields.io/badge/STATUS-CONCEPTUAL-92949D?style=flat-square&labelColor=101014)
+![System](https://img.shields.io/badge/SYSTEM-ASCENSION_OPERATIONS-B49A70?style=for-the-badge&labelColor=101014)
+![Status](https://img.shields.io/badge/STATUS-PROPOSED-92949D?style=for-the-badge&labelColor=101014)
 
-ASCENSION Operations represents a proposed
-future operational intelligence environment.
+**ORGANIZE INTELLIGENCE INTO ACTIONABLE WORKFLOWS.**
 
-Potential development directions include:
+</div>
 
-- Personalized research workflows.
-- Configurable intelligence monitoring.
-- Structured blockchain investigations.
-- Supported agent-assisted workflows.
-- Event-driven intelligence organization.
-- Advanced research notifications.
+ASCENSION Operations is a proposed coordination environment for advanced intelligence, research, and agent-oriented workflows.
 
-Any integration with external autonomous
-agent execution will require separate
-permission and security acceptance.
+### Proposed Capabilities
 
-### ASCENSION Trading Arena
+- Structured research objectives.
+- Intelligence workflow coordination.
+- Monitoring configuration management.
+- Research task organization.
+- Operational activity records.
+- Intelligence report coordination.
+- Agent-oriented task preparation.
+- Supported workflow automation.
+- Future Native Execution Layer integration.
 
-![Status](https://img.shields.io/badge/STATUS-CONCEPTUAL-92949D?style=flat-square&labelColor=101014)
+### Native Execution Relationship
 
-Trading Arena represents a possible future
-simulation and educational market environment.
+ASCENSION Operations may eventually integrate with the planned ASCENSION Native Execution Layer.
 
-Potential development directions include:
+NEL will evaluate supported AgenC SDK, CLI, runtime, and protocol interfaces for controlled native agent workflows.
+
+Potential future integrations include:
+
+- Supported agent identity workflows.
+- Structured task publication.
+- Controlled autonomous workers.
+- Supported multi-agent coordination.
+- Persistent execution records.
+- Supported settlement workflows.
+
+These integrations require separate authorization, security validation, resource controls, and production acceptance.
+
+<div align="center">
+
+[![Gateway](https://img.shields.io/badge/EXPLORE-NATIVE_EXECUTION_ROADMAP-B49A70?style=for-the-badge&labelColor=101014)](agent-gateway.md)
+
+</div>
+
+---
+
+## ◈ 12 // ASCENSION Trading Arena
+
+<div align="center">
+
+![System](https://img.shields.io/badge/SYSTEM-ASCENSION_TRADING_ARENA-651C2C?style=for-the-badge&labelColor=101014)
+![Status](https://img.shields.io/badge/STATUS-PROPOSED-92949D?style=for-the-badge&labelColor=101014)
+
+**LEARN. ANALYZE. COMPETE.**
+
+</div>
+
+ASCENSION Trading Arena is a proposed educational and competitive market simulation environment.
+
+Its objective is to explore structured market analysis, decision-making, and community engagement through controlled simulation systems.
+
+### Proposed Capabilities
 
 - Simulated trading environments.
-- Virtual portfolios.
-- Market research challenges.
-- Historical performance analysis.
-- Educational competitions.
-- Strategy evaluation.
-- Community leaderboards.
+- Virtual portfolio management.
+- Market analysis challenges.
+- Historical market scenarios.
+- Performance statistics.
+- Risk management education.
+- Community competitions.
+- Structured leaderboards.
+- Educational progression.
+- Potential ASCENSION RPG integration.
 
-Trading Arena is not part of the initial
-Stage 02 operational release.
+### Simulation Principles
 
-The proposed initial conceptual scope is
-simulation-based and does not authorize
-real-money trading, wagering, or automated
-market execution.
+- Simulated balances remain distinguishable from real assets.
+- Simulated performance does not represent realized investment returns.
+- Historical performance does not guarantee future outcomes.
+- Market information remains subject to source limitations.
+- Competitive systems require transparent scoring methodologies.
 
----
+The proposed Trading Arena will prioritize educational simulation.
 
-## ◈ 11 // Discord User Experience
-
-<div align="center">
-
-![Interface](https://img.shields.io/badge/INTERFACE-DISCORD-5865F2?style=for-the-badge&labelColor=101014)
-![Design](https://img.shields.io/badge/DESIGN-ACCESSIBLE-B49A70?style=for-the-badge&labelColor=101014)
-
-</div>
-
-On-Chain Utility will follow the user experience
-principles established during AgenC Gateway
-development.
-
-The objective is to provide useful capabilities
-without overwhelming users with unnecessarily
-complex commands.
-
-### Proposed Interface Principles
-
-- Consolidated command groups.
-- Interactive discovery menus.
-- Search by understandable names and symbols.
-- Contextual token selection.
-- Native Discord buttons.
-- Bounded pagination.
-- Clear analytical summaries.
-- Direct external source references.
-- Private responses where appropriate.
-- Automatic intelligence publications.
-- Optional advanced technical parameters.
-
-Public token mint addresses and transaction
-signatures may remain available for advanced
-verification without being mandatory for
-basic interaction.
-
-Token names and symbols are discovery aids,
-not unique blockchain identities.
-
-The interface must distinguish assets with
-identical or similar names.
-
-### Illustrative Command Architecture
-
-Potential command group:
-
-    /onchain
-
-Possible capability entry points:
-
-| Proposed Entry Point | Intended Function |
-| :--- | :--- |
-| `/onchain help` | Discover available capabilities |
-| `/onchain radar` | Explore tokens and market activity |
-| `/onchain sentinel` | Review token risk observations |
-| `/onchain reports` | Explore structured intelligence reports |
-| `/onchain access` | Review available access and membership status |
-
-Additional functions should be reached through
-contextual menus wherever practical.
-
-The final command names, command count,
-parameters, and interaction contracts will
-be established during implementation.
-
-### Proposed Discord Channel Architecture
-
-    ◇ // ON-CHAIN UTILITY
-    ├── #onchain-intelligence
-    └── #onchain-terminal
-
-| Channel | Intended Function |
-| :--- | :--- |
-| `#onchain-intelligence` | Automated ecosystem intelligence publications |
-| `#onchain-terminal` | Interactive On-Chain Utility commands |
-
-Channel names and placement remain provisional
-until Discord integration acceptance.
-
-### Command Consolidation
-
-On-Chain Utility must not unnecessarily
-duplicate existing Core commands such as:
-
-- `/price`
-- `/token`
-- `/wallet`
-- `/trending`
-- `/alert`
-- `/alerts`
-- `/alert_cancel`
-
-Existing AgenC Gateway commands will also
-remain independently preserved.
-
-New functionality must provide distinct
-blockchain intelligence utility rather
-than simply exposing existing functionality
-under additional command names.
+Any future real-asset execution functionality would require an independently defined development and security acceptance process.
 
 ---
 
-## ◈ 12 // Access & Membership Architecture
+## ◈ 13 // Intelligence System Relationships
 
 <div align="center">
 
-![Access](https://img.shields.io/badge/ACCESS-CRYPTO_ROLE-B49A70?style=for-the-badge&labelColor=101014)
-![Basic](https://img.shields.io/badge/BASIC-FREE-2E7D32?style=for-the-badge&labelColor=101014)
-![Advanced](https://img.shields.io/badge/ADVANCED-ANNUAL_MEMBERSHIP-651C2C?style=for-the-badge&labelColor=101014)
+![Architecture](https://img.shields.io/badge/SYSTEM_ARCHITECTURE-INTERCONNECTED-B49A70?style=for-the-badge&labelColor=101014)
+
+**SPECIALIZED SYSTEMS. SHARED INTELLIGENCE.**
 
 </div>
 
-ASCENSION will preserve its existing
-community access architecture.
-
-The Crypto role remains the primary
-community access role for eligible
-intelligence services.
-
-No additional Discord membership-specific
-role is required.
-
-### Planned Access Comparison
-
-| Capability | Basic | Advanced |
-| :--- | :---: | :---: |
-| Existing Crypto Intelligence | Available | Available |
-| Existing AgenC Gateway | Available | Available |
-| Basic On-Chain Discovery | Planned | Planned |
-| Community Intelligence Reports | Planned | Planned |
-| Basic Radar | Planned | Planned |
-| Expanded Radar capabilities | Limited | Planned |
-| Advanced Sentinel observations | Limited | Planned |
-| Advanced Intelligence Reports | Limited | Planned |
-| Expanded blockchain research | Limited | Planned |
-| Advanced monitoring expansions | Limited | Future |
-| Extended analytical capabilities | Limited | Future |
-
-The exact distinction between basic and
-advanced capabilities will be established
-after technical feasibility and operating
-cost evaluations.
-
-The table represents the proposed service
-model, not a currently available service plan.
-
-### Advanced Membership Configuration
-
-<div align="center">
-
-![Price](https://img.shields.io/badge/PRICE-50_USD-B49A70?style=for-the-badge&labelColor=101014)
-![Payment](https://img.shields.io/badge/PAYMENT-NATIVE_SOL-92949D?style=for-the-badge&labelColor=101014)
-![Duration](https://img.shields.io/badge/ACCESS-365_DAYS-651C2C?style=for-the-badge&labelColor=101014)
-
-</div>
-
-| Parameter | Configuration |
-| :--- | :--- |
-| Proposed price | **$50 USD equivalent** |
-| Payment asset | Native SOL |
-| Access duration | 365 days |
-| Renewal model | Optional annual renewal |
-| Required base role | Crypto |
-| Additional Discord role | Not required |
-| Membership authorization | Internal application entitlement |
-| Production payments | Disabled |
-
-### Access Validation
+On-Chain Utility systems will maintain distinct responsibilities while sharing validated information, operational infrastructure, and reusable application components.
 
 ```mermaid
 flowchart TD
-    A["USER REQUEST"]
-    B{"AUTHORIZED SERVER & CHANNEL?"}
-    C{"ELIGIBLE ROLE?"}
-    D{"ADVANCED FEATURE?"}
-    E{"ACTIVE INTERNAL MEMBERSHIP?"}
-    F["ALLOW BASIC ACCESS"]
-    G["ALLOW ADVANCED ACCESS"]
-    H["DENY REQUEST PRIVATELY"]
-    I["DISPLAY MEMBERSHIP INFORMATION"]
+    A["ASCENSION ON-CHAIN UTILITY"]
 
-    A --> B
-    B -->|Yes| C
-    B -->|No| H
+    A --> B["PUMP INTELLIGENCE"]
+    A --> C["RADAR"]
+    A --> D["SENTINEL"]
+    A --> E["INTELLIGENCE REPORTS"]
 
-    C -->|Yes| D
-    C -->|No| H
+    C --> F["WATCHTOWER"]
+    D --> F
 
-    D -->|No| F
-    D -->|Yes| E
+    B --> G["RESEARCH LAB"]
+    C --> G
+    F --> G
 
-    E -->|Yes| G
-    E -->|No| I
+    E --> H["OPERATIONS"]
+    G --> H
+
+    A --> I["TREASURY EXPLORER"]
+    A --> J["TRADING ARENA"]
+
+    H -.-> K["NATIVE EXECUTION LAYER"]
+    K -.-> L["AGENC ECOSYSTEM"]
+
+    I -.-> M["SUSTAINABLE ECONOMY"]
+    J -.-> N["ASCENSION RPG"]
 
     classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
     classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
-    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8;
-    classDef titanium fill:#92949D,stroke:#E5D6B8,color:#101014;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
+    classDef future fill:#101014,stroke:#92949D,color:#E5D6B8,stroke-dasharray:5 5;
 
-    class A,F,G gold;
-    class B,C,D,E dark;
-    class H crimson;
-    class I titanium;
+    class A crimson;
+    class C,D,E,L gold;
+    class B,F,G,I dark;
+    class H,J,K,M,N future;
 
     linkStyle default stroke:#B49A70,stroke-width:1.5px;
 ```
 
-### Membership Boundaries
+This diagram represents the proposed future architecture rather than currently available production functionality.
 
-- Free Crypto Intelligence remains accessible.
-- Free AgenC Gateway remains accessible.
-- Basic On-Chain Utility is intended to remain free.
-- Advanced membership does not grant administrative access.
-- Advanced membership does not grant RPG initialization.
-- Membership expiration does not remove the Crypto role.
-- Membership expiration returns the user to eligible free access.
-- Existing security restrictions remain applicable.
-- No automated wallet withdrawals.
-- No custody of user funds.
+### System Directory
 
-> [!IMPORTANT]
-> The advanced membership model remains planned.
-> Public SOL payments are not currently accepted.
+| System | Primary Responsibility | Development Status |
+| :--- | :--- | :--- |
+| Pump Intelligence | Specialized token discovery and risk intelligence | Development initiated |
+| ASCENSION Radar | Blockchain and market discovery | Planned |
+| ASCENSION Sentinel | Advanced monitoring and notifications | Planned |
+| ASCENSION Intelligence Reports | Structured analytical publications | Planned |
+| ASCENSION Watchtower | Persistent multi-entity monitoring | Planned |
+| ASCENSION Research Lab | Advanced research workflows | Planned |
+| ASCENSION Treasury Explorer | Treasury transparency | Planned |
+| ASCENSION Operations | Intelligence workflow coordination | Proposed |
+| ASCENSION Trading Arena | Educational market simulation | Proposed |
+
+### Development Priorities
+
+The priority expansion systems are:
+
+1. ASCENSION Radar.
+2. ASCENSION Sentinel.
+3. ASCENSION Intelligence Reports.
+
+Pump Intelligence will continue through its dedicated development and acceptance process.
+
+Watchtower, Research Lab, Treasury Explorer, Operations, and Trading Arena will be introduced according to technical dependencies, operational priorities, and available resources.
 
 ---
 
-## ◈ 13 // Sustainable Economic Integration
+## ◈ 14 // Information Providers & Resource Management
 
 <div align="center">
 
-![Economy](https://img.shields.io/badge/ECONOMY-UTILITY_DRIVEN-B49A70?style=for-the-badge&labelColor=101014)
-![Revenue](https://img.shields.io/badge/REVENUE-NATIVE_SOL-92949D?style=for-the-badge&labelColor=101014)
+![Providers](https://img.shields.io/badge/INFORMATION-SUPPORTED_PROVIDERS-B49A70?style=for-the-badge&labelColor=101014)
+![Resources](https://img.shields.io/badge/RESOURCE_POLICY-CONTROLLED-651C2C?style=for-the-badge&labelColor=101014)
 
 </div>
 
-The proposed advanced membership model
-is intended to support ASCENSION operations
-and long-term ecosystem development.
+On-Chain Utility development will prioritize supported public information sources and controlled provider integrations.
 
-### Membership Revenue Allocation
+### Provider Foundation
 
-| Allocation | Target | Purpose |
-| :--- | ---: | :--- |
-| Operations & Development | **70%** | Infrastructure and service sustainability |
-| ALB3RT/AGENC Liquidity | **20%** | Ecosystem liquidity development |
-| ALB3RT Buyback & Burn | **10%** | Verified token supply reduction |
+| Provider | Information Responsibility |
+| :--- | :--- |
+| CoinGecko | Supported cryptocurrency market information |
+| DexScreener | Supported token and market pair information |
+| Jupiter | Supported Solana token price information |
+| Helius | Supported Solana blockchain and wallet information |
+| AgenC public interfaces | Supported AgenC ecosystem information |
+
+Additional information providers may be evaluated when required by specific analytical capabilities.
+
+Provider availability, supported endpoints, pricing, quotas, and usage conditions may change over time.
+
+### Provider Transport Development
+
+The provider transport architecture evaluates:
+
+- Provider-specific request contracts.
+- Controlled request concurrency.
+- Request admission budgets.
+- Weighted resource accounting.
+- Bounded discovery operations.
+- Bounded batch processing.
+- Response validation.
+- Cache behavior.
+- Independent provider recovery.
+- Integrated acceptance.
+
+### Resource Management Principles
+
+- Controlled upstream request budgets.
+- Provider-specific rate management.
+- Bounded response processing.
+- Shared information caching.
+- Request deduplication.
+- Controlled retry behavior.
+- Weighted provider resource accounting.
+- User-level service limits.
+- Global resource protection.
+- Independent failure isolation.
+- Operational resource monitoring.
+
+### Information Processing Workflow
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"pie1": "#B49A70", "pie2": "#92949D", "pie3": "#651C2C", "pieStrokeColor": "#101014", "pieStrokeWidth": "2px", "pieOpacity": "1"}}}%%
-pie showData
-    title Planned Advanced Membership Revenue
-    "Operations & Development" : 70
-    "ALB3RT / AGENC Liquidity" : 20
-    "ALB3RT Buyback & Burn" : 10
+flowchart TD
+    A["INTELLIGENCE REQUEST"]
+    B["AUTHORIZATION"]
+    C["CACHE LOOKUP"]
+
+    A --> B --> C
+
+    C --> D{"VALID CACHE?"}
+
+    D -->|Yes| E["CACHED INFORMATION"]
+    D -->|No| F["RESOURCE ADMISSION"]
+
+    F --> G["SUPPORTED PROVIDER"]
+    G --> H["RESPONSE VALIDATION"]
+    H --> I["NORMALIZATION"]
+
+    I --> J["CACHE UPDATE"]
+    J --> K["INTELLIGENCE RESPONSE"]
+    E --> K
+
+    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
+    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
+
+    class A,D,K gold;
+    class B,F crimson;
+    class C,E,G,H,I,J dark;
+
+    linkStyle default stroke:#B49A70,stroke-width:1.5px;
 ```
 
-The proposed allocation applies specifically
-to eligible realized advanced membership
-revenue.
+Local resource limits represent application-level safeguards rather than guaranteed external provider quotas.
 
-It does not automatically apply to RPG
-initialization contributions, RPG commerce,
-creator fees, or other revenue sources.
+Additional paid provider capacity will require an explicit operational and economic evaluation.
 
-### Operational Sustainability
+---
 
-Potential expenses include:
+## ◈ 15 // Intelligence Integrity & Analytical Confidence
+
+<div align="center">
+
+![Integrity](https://img.shields.io/badge/INFORMATION-INTEGRITY-B49A70?style=for-the-badge&labelColor=101014)
+![Analysis](https://img.shields.io/badge/ANALYSIS-EVIDENCE_BASED-2E7D32?style=for-the-badge&labelColor=101014)
+
+</div>
+
+ASCENSION intelligence systems will prioritize transparent information handling.
+
+### Observation Classification
+
+| Classification | Meaning |
+| :--- | :--- |
+| Current observation | Information retrieved within the accepted freshness policy |
+| Historical observation | Information associated with an earlier observation period |
+| Derived information | Calculations based on available source information |
+| Analytical interpretation | Structured interpretation of available observations |
+| Partial information | Information with identifiable missing components |
+| Unavailable information | Information that cannot currently be retrieved or verified |
+
+### Analytical Principles
+
+- Missing values must not be fabricated.
+- Unavailable information must remain distinguishable from zero.
+- Historical observations must identify their relevant period.
+- Derived calculations must preserve currency and unit consistency.
+- Source disagreements must remain identifiable.
+- Public information must not be represented as verified private information.
+- Analytical indicators must not be represented as guarantees.
+- Incomplete evidence must not produce unsupported certainty.
+
+### Risk Indicator Design
+
+Future risk indicators will evaluate observable information through documented analytical methodologies.
+
+Potential categories include:
+
+- Liquidity conditions.
+- Holder concentration.
+- Token authority information.
+- Historical market activity.
+- Available creator wallet observations.
+- Information consistency.
+- Market accessibility.
+- Source coverage.
+
+Risk indicators will remain informational and dependent on available evidence.
+
+A favorable analytical result does not guarantee token safety, future liquidity, or investment performance.
+
+---
+
+## ◈ 16 // Accessibility & Sustainable Economy
+
+<div align="center">
+
+![Access](https://img.shields.io/badge/FOUNDATIONAL_ACCESS-FREE-2E7D32?style=for-the-badge&labelColor=101014)
+![Utility](https://img.shields.io/badge/ADVANCED_UTILITY-PLANNED-B49A70?style=for-the-badge&labelColor=101014)
+![Economy](https://img.shields.io/badge/ECONOMY-SUSTAINABLE-651C2C?style=for-the-badge&labelColor=101014)
+
+</div>
+
+ASCENSION will develop On-Chain Utility through a sustainable service model that balances accessibility, operational resources, and continued technological development.
+
+### Service Access Framework
+
+| Access Level | Proposed Responsibility | Status |
+| :--- | :--- | :--- |
+| Free | Foundational intelligence and community services | Operational |
+| ASCENSION Utility | Optional advanced intelligence membership | Planned |
+| ASCENSION PRO | Expanded analytical and monitoring capabilities | Proposed |
+| Execution Credits | Usage-based specialized resource consumption | Proposed |
+
+The existing Crypto Intelligence and AgenC Gateway foundations remain freely accessible through the authorized community interfaces.
+
+### ASCENSION Utility
+
+The planned ASCENSION Utility membership will provide access to selected advanced capabilities.
+
+Potential service categories include:
+
+- Advanced discovery.
+- Personalized monitoring.
+- Historical intelligence.
+- Expanded analytical dashboards.
+- Advanced intelligence reports.
+- Research workflows.
+- Extended watchlists.
+- Selected advanced AgenC services.
+
+The current membership development target is **1 SOL for 12 months of access**.
+
+Final service entitlements, resource allowances, activation conditions, and renewal terms will be established before commercial activation.
+
+### ASCENSION PRO
+
+ASCENSION PRO is a proposed advanced service tier intended for users requiring more extensive intelligence, research, and monitoring capabilities.
+
+Its final service configuration and pricing remain subject to development and operational evaluation.
+
+### Execution Credits
+
+Execution Credits are proposed for specialized operations with identifiable additional resource costs.
+
+Potential applications include:
+
+- Advanced research requests.
+- Resource-intensive monitoring.
+- Supported agent-assisted workflows.
+- Specialized information retrieval.
+- Future native execution services.
+
+Credit pricing and resource allocation will require separate economic and technical acceptance.
+
+### Sustainable Revenue Objectives
+
+Future service revenue will support:
 
 - Cloud infrastructure.
-- Helius RPC and API services.
-- Solana data providers.
-- Market intelligence providers.
-- Development subscriptions.
-- Application development.
-- Infrastructure monitoring.
-- Security maintenance.
+- Information provider expenses.
+- Service delivery obligations.
 - Operational reserves.
+- Security and maintenance.
+- Continued development.
+- Expanded ecosystem utility.
+- Responsible long-term ecosystem support.
 
-### Ecosystem Development
+### Ecosystem Support
 
-The economic model is intended to connect
-actual service utility with sustainable
-ALB3RT ecosystem development.
+The approved economic framework prioritizes service obligations, operational sustainability, development, and reserve management.
 
-Liquidity allocations and buyback and burn
-operations will remain subject to available
-revenue, operating costs, necessary reserves,
-and explicit authorization.
+Subject to available eligible surplus, future ecosystem support may include ALB3RT and AGENC buyback and burn operations.
 
-Execution is intended to be manual initially,
-with public transaction references and
-transparent reporting.
+The designated buyback allocation will be divided equally between ALB3RT and AGENC.
 
-The annual membership is a digital service
-purchase, not an investment product.
+Economic operations will follow the applicable treasury authorization, accounting, transparency, and activation requirements.
 
-No financial return, token appreciation,
-yield, or economic reward is guaranteed.
+### Economic Activation Status
+
+| Component | Status |
+| :--- | :--- |
+| Free foundational services | Operational |
+| Operational treasury reporting | Operational |
+| ASCENSION Utility payments | Planned |
+| ASCENSION PRO payments | Proposed |
+| Execution Credits | Proposed |
+| Automated buyback and burn | Planned |
+| Automated treasury allocation | Disabled |
+| Commercial payment processing | Disabled |
 
 <div align="center">
 
@@ -1169,185 +1259,73 @@ yield, or economic reward is guaranteed.
 
 ---
 
-## ◈ 14 // Data Integrity & Resource Management
-
-<div align="center">
-
-![Data](https://img.shields.io/badge/DATA-VERIFIABLE-B49A70?style=for-the-badge&labelColor=101014)
-![Resources](https://img.shields.io/badge/RESOURCES-CONTROLLED-92949D?style=for-the-badge&labelColor=101014)
-
-</div>
-
-On-Chain Utility development will prioritize
-data integrity and responsible resource usage.
-
-### Data Quality Requirements
-
-- Verified source identity.
-- Canonical blockchain asset identifiers.
-- Validated response schemas.
-- Explicit observation timestamps.
-- Correct token decimal handling.
-- Consistent currency representation.
-- Controlled numerical precision.
-- Historical data identification.
-- Stale observation disclosure.
-- Incomplete data disclosure.
-- Duplicate observation prevention.
-- Conflicting source identification.
-- Bounded response processing.
-
-### Resource Management
-
-The planned architecture will establish:
-
-- Per-provider request budgets.
-- Global request concurrency limits.
-- Per-user command cooldowns.
-- Shared response caching.
-- Identical request coalescing.
-- Bounded cache storage.
-- Bounded monitoring subscriptions.
-- Retry and backoff policies.
-- Provider outage isolation.
-- Controlled background polling.
-- Subscription resource quotas.
-- Controlled persistent storage growth.
-
-Final resource limits will be determined
-during provider evaluation and load testing.
-
-### Streaming & Event Processing
-
-Where supported and operationally suitable,
-the system may evaluate:
-
-- Public blockchain event subscriptions.
-- WebSocket connections.
-- Supported provider webhooks.
-- Periodic polling.
-- Historical event backfill.
-- Event normalization.
-- Persistent event deduplication.
-
-The architecture must avoid uncontrolled
-high-frequency requests or unnecessary
-full-network scanning.
-
-### Failure Handling
-
-```mermaid
-flowchart TD
-    A["INTELLIGENCE REQUEST"]
-    B["CHECK AVAILABLE CACHE"]
-    C{"FRESH DATA AVAILABLE?"}
-    D["RETURN VERIFIED RESULT"]
-    E["CHECK PROVIDER BUDGET"]
-    F{"REQUEST AUTHORIZED?"}
-    G["QUERY SUPPORTED SOURCE"]
-    H{"VALID RESPONSE?"}
-    I["NORMALIZE & CACHE"]
-    J["DISCLOSE LIMITATION"]
-    K["RETURN VALID HISTORICAL DATA IF AVAILABLE"]
-
-    A --> B --> C
-    C -->|Yes| D
-    C -->|No| E --> F
-    F -->|Yes| G --> H
-    F -->|No| J
-    H -->|Yes| I --> D
-    H -->|No| J
-    J --> K
-
-    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
-    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
-    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8;
-    classDef titanium fill:#92949D,stroke:#E5D6B8,color:#101014;
-
-    class A,D,I gold;
-    class B,E,G dark;
-    class C,F,H,J crimson;
-    class K titanium;
-
-    linkStyle default stroke:#B49A70,stroke-width:1.5px;
-```
-
-Unavailable information must never be
-replaced with fabricated market values.
-
----
-
-## ◈ 15 // Security & Execution Boundaries
+## ◈ 17 // Security & Operational Boundaries
 
 <div align="center">
 
 ![Security](https://img.shields.io/badge/SECURITY-FIRST-651C2C?style=for-the-badge&labelColor=101014)
-![Mode](https://img.shields.io/badge/INITIAL_MODE-READ_ONLY-2E7D32?style=for-the-badge&labelColor=101014)
-![Payments](https://img.shields.io/badge/PAYMENTS-DISABLED-651C2C?style=for-the-badge&labelColor=101014)
+![Custody](https://img.shields.io/badge/INTERACTION-NON_CUSTODIAL-B49A70?style=for-the-badge&labelColor=101014)
+![Authorization](https://img.shields.io/badge/AUTHORIZATION-CONTROLLED-B49A70?style=for-the-badge&labelColor=101014)
 
 </div>
 
-Stage 02 will begin as a read-only
-blockchain intelligence development program.
+On-Chain Utility development will preserve the accepted ASCENSION security architecture.
 
-Read-only access does not authorize
-financial execution.
+### Security Principles
 
-### Initial Security Principles
-
-- Authorized Discord server validation.
-- Authorized channel validation.
-- Existing role validation.
-- Internal membership validation where applicable.
-- Interactive component ownership validation.
-- Access revalidation during interactions.
-- Private authorization failures.
-- Controlled external provider access.
-- Protected API credentials.
-- Restricted outbound network requests.
-- Prevention of unintended Discord mentions.
+- Role-based authorization.
+- Designated channel enforcement.
+- Controlled application permissions.
+- Non-custodial information access.
 - Input validation.
-- Untrusted metadata handling.
-- Safe external source references.
-- Persistent operational audit records.
+- External response validation.
+- User data protection.
+- Resource exhaustion protection.
+- Provider failure isolation.
+- Persistent operational records.
+- Controlled application recovery.
+- Explicit financial authorization.
 
-### Financial Execution Restrictions
+### Wallet Information
 
-| Capability | Initial Policy |
-| :--- | :--- |
-| Public blockchain research | Permitted after acceptance |
-| Public token discovery | Permitted after acceptance |
-| Public wallet observations | Permitted after acceptance |
-| Public market monitoring | Permitted after acceptance |
-| Automated market purchases | Disabled |
-| Automated market sales | Disabled |
-| Automated token launches | Not authorized |
-| Automated liquidity operations | Disabled |
-| Automated treasury operations | Disabled |
-| Automated buybacks | Disabled |
-| Automated token burns | Disabled |
-| Automated reward distribution | Disabled |
-| Wallet custody | Not supported |
-| Private key collection | Prohibited |
+Public wallet intelligence will operate through supported public blockchain information.
 
-### Protocol Safety
+ASCENSION does not require users to disclose:
 
-The ten protocol locks preserved after
-AgenC Gateway activation remain part
-of the accepted production baseline.
+- Wallet private keys.
+- Seed phrases.
+- Wallet recovery credentials.
+- External account passwords.
+- Unrestricted transaction authorization.
 
-No additional protocol lock may be
-removed merely because development
-of an On-Chain Utility capability
-has begun.
+Public wallet observation does not establish ownership or authorize transactions.
 
-Any required activation must follow
-a separately defined security and
-production acceptance process.
+### External Information
 
-> [!CAUTION]
-> ASCENSION will never request private keys
-> or wallet recovery phrases.
+Externally retrieved information must be treated as untrusted data.
+
+Token metadata, market information, wallet labels, external documentation, and agent-provided content must not override application authorization or operational security policies.
+
+### Financial Execution Boundaries
+
+Current production intelligence functionality operates without automated trading or commercial payment execution.
+
+Future financial or native agent execution capabilities require separate implementation and acceptance, including:
+
+- Explicit authorization.
+- Controlled transaction policies.
+- Resource and financial budgets.
+- Supported execution boundaries.
+- Persistent execution records.
+- Reconciliation procedures.
+- Emergency suspension controls.
+- Independent security validation.
+
+### Production Safety Locks
+
+The Awakening production release preserves ten protocol safety locks.
+
+Future activation of protected capabilities will require explicit authorization and independent acceptance.
 
 <div align="center">
 
@@ -1357,428 +1335,426 @@ production acceptance process.
 
 ---
 
-## ◈ 16 // Cloud Infrastructure Transition
+## ◈ 18 // Cloud Infrastructure & Operational Readiness
 
 <div align="center">
 
-![Cloud](https://img.shields.io/badge/NEXT_STAGE-CLOUD_INFRASTRUCTURE-B49A70?style=for-the-badge&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-PLANNED-92949D?style=for-the-badge&labelColor=101014)
+![Cloud](https://img.shields.io/badge/CLOUD_MIGRATION-100%25-2E7D32?style=for-the-badge&labelColor=101014)
+![Runtime](https://img.shields.io/badge/AGENT_001-ONLINE-2E7D32?style=for-the-badge&labelColor=101014)
+![Recovery](https://img.shields.io/badge/RECOVERY-VERIFIED-B49A70?style=for-the-badge&labelColor=101014)
 
 </div>
 
-Following initial operational acceptance of
-Pump.fun and Solana On-Chain Utility,
-ASCENSION will transition toward independent
-cloud infrastructure.
+ASCENSION completed its production cloud migration on December 21, 2026.
 
-The objective is to eliminate dependence
-on the developer's personal workstation
-for production availability.
+The accepted cloud environment provides an operational foundation for existing services and subsequent development.
 
-### Cloud Migration Objectives
+### Available Cloud Infrastructure
 
+- Dedicated production hosting.
 - Independent application runtime.
-- Persistent database storage.
-- Controlled production deployment.
-- Secure environment configuration.
-- Protected application credentials.
-- Automated infrastructure recovery where accepted.
-- Runtime monitoring.
-- Controlled service lifecycle management.
-- Persistent backup architecture.
-- Disaster recovery procedures.
-- Provider resource optimization.
+- Managed service supervision.
+- Automatic service startup.
+- Persistent application storage.
+- Restricted production access.
+- Controlled application restart.
+- Discord reconnection.
+- Verified recovery archives.
+- Isolated application restoration.
+- Development and production separation.
 
-### Development Sequence
+### Future Capacity Evaluation
+
+On-Chain Utility development will evaluate additional resource requirements associated with:
+
+- Expanded provider usage.
+- Historical information storage.
+- Persistent monitoring.
+- Intelligence report generation.
+- Advanced research workflows.
+- Personalized subscriptions.
+- Supported agent-assisted services.
+- Future native execution.
+
+Infrastructure expansion will follow measured operational requirements and sustainable economic planning.
+
+The existing cloud environment does not establish unlimited analytical capacity or guaranteed uninterrupted availability.
+
+---
+
+## ◈ 19 // Development Roadmap
+
+<div align="center">
+
+![Roadmap](https://img.shields.io/badge/ROADMAP-STAGE_02-B49A70?style=for-the-badge&labelColor=101014)
+![Foundation](https://img.shields.io/badge/PRODUCTION_FOUNDATION-COMPLETE-2E7D32?style=for-the-badge&labelColor=101014)
+
+</div>
+
+### Stage 02 // On-Chain Utility
+
+| Milestone | Development Objective | Status |
+| :--- | :--- | :--- |
+| 02.1 | Pump Intelligence | Development initiated |
+| 02.2 | ASCENSION Radar | Planned |
+| 02.3 | ASCENSION Sentinel | Planned |
+| 02.4 | ASCENSION Intelligence Reports | Planned |
+| 02.5 | ASCENSION Watchtower | Planned |
+| 02.6 | Advanced research and utility systems | Planned |
+| 02.7 | Advanced service access and economic integration | Planned |
+| 02.8 | Integrated On-Chain Utility acceptance | Planned |
+
+Milestone identifiers organize development scope and do not establish a mandatory chronological release order.
+
+### Advanced Research & Utility Systems
+
+Milestone 02.6 includes the planned or proposed development of:
+
+- ASCENSION Research Lab.
+- ASCENSION Treasury Explorer.
+- ASCENSION Operations.
+- ASCENSION Trading Arena.
+
+### Development Progression
 
 ```mermaid
 flowchart TD
-    A["CORE INFRASTRUCTURE - COMPLETE"]
-    B["AGENC GATEWAY - COMPLETE"]
-    C["STAGE 02 - ON-CHAIN UTILITY"]
-    D["PUMP.FUN & SOLANA ACCEPTANCE"]
-    E["STAGE 03 - CLOUD MIGRATION"]
-    F["INDEPENDENT PRODUCTION RUNTIME"]
-    G["STAGE 04 - ASCENSION RPG"]
-    H["STAGE 05 - UNIFIED NETWORK RELEASE"]
+    A["CORE INFRASTRUCTURE<br/>COMPLETE"]
+    B["CRYPTO INTELLIGENCE<br/>OPERATIONAL"]
+    C["AGENC GATEWAY<br/>OPERATIONAL"]
+    D["CLOUD INFRASTRUCTURE<br/>COMPLETE"]
 
-    A --> B --> C --> D --> E --> F --> G --> H
+    A --> E["THE AWAKENING<br/>v0.1.0"]
+    B --> E
+    C --> E
+    D --> E
 
-    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
-    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
-    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8;
-    classDef future fill:#101014,stroke:#92949D,color:#E5D6B8,stroke-dasharray:5 5;
+    E -.-> F["PUMP INTELLIGENCE"]
+    E -.-> G["RADAR"]
+    E -.-> H["SENTINEL"]
+    E -.-> I["INTELLIGENCE REPORTS"]
 
-    class A,B gold;
-    class C,E crimson;
-    class D,F dark;
-    class G,H future;
+    G -.-> J["WATCHTOWER"]
+    H -.-> J
+
+    F -.-> K["ADVANCED RESEARCH"]
+    I -.-> K
+    J -.-> K
+
+    K -.-> L["ADVANCED UTILITY SYSTEMS"]
+    L -.-> M["SERVICE ACCESS & ECONOMY"]
+    M -.-> N["STAGE 02 ACCEPTANCE"]
+
+    N -.-> O["COMPLETE FOUR-PILLAR RELEASE"]
+
+    classDef completed fill:#101014,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
+    classDef active fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:3px;
+    classDef priority fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
+    classDef planned fill:#101014,stroke:#92949D,color:#E5D6B8,stroke-dasharray:5 5;
+
+    class A,B,C,D completed;
+    class E active;
+    class G,H,I priority;
+    class F,J,K,L,M,N,O planned;
 
     linkStyle default stroke:#B49A70,stroke-width:1.5px;
 ```
 
-Cloud migration will precede primary
-ASCENSION RPG development.
+### Immediate Development Priorities
 
-Migration does not require completion
-of every future On-Chain Utility expansion
-or premature membership activation.
+- Maintain The Awakening production stability.
+- Improve existing intelligence dashboards.
+- Expand the five foundational AgenC intelligence services.
+- Continue On-Chain Utility technical development.
+- Establish Radar discovery capabilities.
+- Establish Sentinel monitoring capabilities.
+- Establish Intelligence Reports architecture.
+- Continue specialized Pump Intelligence development.
 
-Continuous hosted availability will only
-be claimed following successful cloud
-production acceptance.
+### Subsequent Development Priorities
+
+- Persistent advanced monitoring.
+- Historical intelligence infrastructure.
+- Research Lab capabilities.
+- Treasury Explorer capabilities.
+- Operations workflow coordination.
+- Trading Arena feasibility evaluation.
+- Advanced membership infrastructure.
+- Sustainable resource allocation.
+- Integrated production acceptance.
+
+Development priorities may evolve according to technical dependencies, ecosystem opportunities, and operational requirements.
 
 ---
 
-## ◈ 17 // Stage 02 Development Roadmap
+## ◈ 20 // Acceptance Framework
 
 <div align="center">
 
-![Stage](https://img.shields.io/badge/STAGE-02-B49A70?style=for-the-badge&labelColor=101014)
-![Priority](https://img.shields.io/badge/PRIORITY-ON--CHAIN_UTILITY-651C2C?style=for-the-badge&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-PRE_DEVELOPMENT-92949D?style=for-the-badge&labelColor=101014)
+![Validation](https://img.shields.io/badge/DEVELOPMENT-EVIDENCE_BASED-B49A70?style=for-the-badge&labelColor=101014)
+![Security](https://img.shields.io/badge/ACTIVATION-CONTROLLED-651C2C?style=for-the-badge&labelColor=101014)
 
 </div>
 
-The initial Stage 02 development program
-will prioritize Radar, Sentinel, and
-Intelligence Reports.
+Each On-Chain Utility system will require independent technical validation before production activation.
 
-### Proposed Milestone Architecture
+### Acceptance Stages
 
-| Milestone | Development Objective | Status |
-| :--- | :--- | :--- |
-| P.01 | Provider Discovery & Technical Evaluation | ⚪ Planned |
-| P.02 | Pump.fun & PumpSwap Data Infrastructure | ⚪ Planned |
-| P.03 | Solana On-Chain Data Infrastructure | ⚪ Planned |
-| P.04 | ASCENSION Radar | ⚪ Planned |
-| P.05 | ASCENSION Sentinel | ⚪ Planned |
-| P.06 | Intelligence Reports | ⚪ Planned |
-| P.07 | Discord Interface & Access Control | ⚪ Planned |
-| P.08 | Resource Management & Security | ⚪ Planned |
-| P.09 | Integrated Production Acceptance | ⚪ Planned |
+```mermaid
+flowchart TD
+    A["TECHNICAL RESEARCH"]
+    B["ISOLATED IMPLEMENTATION"]
+    C["FUNCTIONAL VALIDATION"]
+    D["SECURITY VALIDATION"]
+    E["RESOURCE VALIDATION"]
+    F["INTEGRATION ACCEPTANCE"]
+    G["CONTROLLED DEPLOYMENT"]
+    H["PRODUCTION OBSERVATION"]
 
-The final milestone inventory and technical
-requirements will be established during
-provider discovery.
+    A --> B --> C --> D --> E --> F --> G --> H
 
-### P.01 // Provider Discovery
+    H -.-> I["CONTINUOUS IMPROVEMENT"]
+    I -.-> B
 
-- [ ] Evaluate official Pump.fun documentation.
-- [ ] Evaluate supported PumpSwap interfaces.
-- [ ] Identify relevant Solana program information.
-- [ ] Evaluate available Helius capabilities.
-- [ ] Evaluate provider usage restrictions.
-- [ ] Establish source reliability requirements.
-- [ ] Establish preliminary provider cost estimates.
-- [ ] Establish read-only integration boundaries.
-- [ ] Document supported and unavailable capabilities.
+    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
+    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
 
-### P.02 // Pump.fun & PumpSwap Infrastructure
+    class A,H gold;
+    class B,C,E,F,I dark;
+    class D,G crimson;
 
-- [ ] Establish supported market data clients.
-- [ ] Validate source response contracts.
-- [ ] Implement public token normalization.
-- [ ] Implement supported market lifecycle observations.
-- [ ] Implement public pool information processing.
-- [ ] Validate duplicate event protection.
-- [ ] Validate source failure handling.
-
-### P.03 // Solana Data Infrastructure
-
-- [ ] Establish Solana data provider architecture.
-- [ ] Validate token identity resolution.
-- [ ] Validate public wallet data boundaries.
-- [ ] Validate transaction information processing.
-- [ ] Validate token supply and holder observations.
-- [ ] Establish shared provider resource budgets.
-
-### P.04 // ASCENSION Radar
-
-- [ ] Implement accessible token discovery.
-- [ ] Implement supported discovery categories.
-- [ ] Implement token search.
-- [ ] Implement interactive market selection.
-- [ ] Implement market observation summaries.
-- [ ] Validate public source references.
-- [ ] Validate data provenance and freshness.
-
-### P.05 // ASCENSION Sentinel
-
-- [ ] Define observable risk indicators.
-- [ ] Implement token configuration observations.
-- [ ] Implement holder concentration observations.
-- [ ] Implement supported creator activity observations.
-- [ ] Implement liquidity condition observations.
-- [ ] Implement uncertainty disclosures.
-- [ ] Validate evidence-based classification.
-
-### P.06 // Intelligence Reports
-
-- [ ] Define structured reporting contracts.
-- [ ] Implement selected ecosystem summaries.
-- [ ] Implement historical comparison logic.
-- [ ] Implement reporting provenance.
-- [ ] Implement publication deduplication.
-- [ ] Define controlled publication schedules.
-- [ ] Validate persistent reporting recovery.
-
-### P.07 // Discord Interface & Access Control
-
-- [ ] Establish final command architecture.
-- [ ] Establish dedicated channel architecture.
-- [ ] Preserve existing Crypto role access.
-- [ ] Preserve existing Core commands.
-- [ ] Preserve all eight AgenC Gateway commands.
-- [ ] Implement intuitive interactive interfaces.
-- [ ] Validate ownership and role revocation protection.
-- [ ] Establish basic and advanced capability boundaries.
-
-### P.08 // Resource Management & Security
-
-- [ ] Validate request concurrency limits.
-- [ ] Validate provider request budgets.
-- [ ] Validate cache capacity limits.
-- [ ] Validate background monitoring boundaries.
-- [ ] Validate upstream failure recovery.
-- [ ] Validate malformed data protection.
-- [ ] Validate persistent storage integrity.
-- [ ] Validate privacy and access boundaries.
-- [ ] Validate controlled startup and shutdown.
-- [ ] Preserve existing protocol locks.
-
-### P.09 // Integrated Production Acceptance
-
-- [ ] Complete isolated functional acceptance.
-- [ ] Complete integrated Core and Gateway acceptance.
-- [ ] Validate the final Discord command contract.
-- [ ] Complete controlled remote registration.
-- [ ] Complete live functional acceptance.
-- [ ] Complete production resource observations.
-- [ ] Complete database reconciliation.
-- [ ] Create the accepted recovery archive.
-- [ ] Complete the initial Stage 02 release.
-- [ ] Establish readiness for cloud migration.
-
-### Separate Economic Acceptance
-
-Advanced membership will require its own
-implementation and acceptance program.
-
-- [ ] Internal membership persistence.
-- [ ] SOL payment quotation validation.
-- [ ] Payment destination validation.
-- [ ] Finalized transaction verification.
-- [ ] Duplicate payment prevention.
-- [ ] Membership activation and expiration.
-- [ ] Membership renewal reconciliation.
-- [ ] Revenue accounting.
-- [ ] Treasury operation procedures.
-- [ ] Public reporting readiness.
-- [ ] Separate production authorization.
-
-Economic implementation must not weaken
-the initial read-only intelligence contract.
-
-### Future Expansion Tracks
-
-| Expansion | Status |
-| :--- | :--- |
-| ASCENSION Watchtower | Proposed |
-| ASCENSION Research Lab | Proposed |
-| ASCENSION Treasury Explorer | Proposed |
-| ASCENSION Operations | Conceptual |
-| ASCENSION Trading Arena | Conceptual |
-
-Future expansions are not required to delay
-the initial On-Chain Utility release
-or subsequent cloud migration.
-
----
-
-## ◈ 18 // Operational Acceptance Requirements
-
-Stage 02 will apply the controlled development
-and acceptance methodology established during
-Core Infrastructure and AgenC Gateway development.
+    linkStyle default stroke:#B49A70,stroke-width:1.5px;
+```
 
 ### Functional Acceptance
 
-- [ ] Supported source integration verified.
-- [ ] Public data normalization verified.
-- [ ] Token discovery verified.
-- [ ] Risk observation integrity verified.
-- [ ] Intelligence reporting verified.
-- [ ] Interactive Discord interfaces verified.
-- [ ] Intuitive user experience verified.
-- [ ] Existing functionality preserved.
+- Supported information retrieval.
+- Correct information normalization.
+- Valid analytical calculations.
+- Missing information handling.
+- Historical information disclosure.
+- Interactive interface validation.
+- Persistent information integrity.
+- Controlled error handling.
 
 ### Security Acceptance
 
-- [ ] Unauthorized server access rejected.
-- [ ] Unauthorized channel access rejected.
-- [ ] Unauthorized role access rejected.
-- [ ] Unauthorized component interactions rejected.
-- [ ] Role revocation handled correctly.
-- [ ] Malformed identifiers rejected.
-- [ ] Invalid source responses isolated.
-- [ ] Resource exhaustion controlled.
-- [ ] Untrusted metadata safely handled.
-- [ ] Financial execution restrictions preserved.
+- Authorization enforcement.
+- Channel restrictions.
+- Input protection.
+- External content validation.
+- Private user information protection.
+- Transaction authorization boundaries.
+- Protocol safety lock preservation.
+
+### Resource Acceptance
+
+- Provider request budgets.
+- Concurrent operation limits.
+- Cache capacity.
+- Response size protection.
+- Persistent storage growth.
+- Runtime resource observations.
+- Independent provider recovery.
+- Controlled shutdown.
 
 ### Production Acceptance
 
-- [ ] Exact application module contract.
-- [ ] Exact slash command contract.
-- [ ] Controlled startup.
-- [ ] Controlled shutdown.
-- [ ] Persistent database integrity.
-- [ ] Runtime resource stability.
-- [ ] Operational diagnostics.
-- [ ] Controlled deployment.
-- [ ] Production recovery checkpoint.
-- [ ] Verified release archive.
+- Controlled deployment.
+- Existing functionality preservation.
+- Discord command validation.
+- Database integrity.
+- Recovery verification.
+- Operational diagnostics.
+- Production restart behavior.
+- Manual functional acceptance.
 
-No feature will be represented as completed
-merely because its architecture has been
-documented.
-
-Each accepted capability must be supported
-by the corresponding implementation and
-validation evidence.
+Development completion will be established through recorded acceptance evidence rather than estimated implementation progress alone.
 
 ---
 
-## ◈ 19 // Development Status
+## ◈ 21 // Development Status
 
 <div align="center">
 
-![Completed](https://img.shields.io/badge/STATUS-COMPLETED-2E7D32?style=flat-square&labelColor=101014)
-![Defined](https://img.shields.io/badge/STATUS-DEFINED-B49A70?style=flat-square&labelColor=101014)
-![Planned](https://img.shields.io/badge/STATUS-PLANNED-92949D?style=flat-square&labelColor=101014)
-![Disabled](https://img.shields.io/badge/STATUS-DISABLED-651C2C?style=flat-square&labelColor=101014)
+![Core](https://img.shields.io/badge/CORE_FOUNDATION-100%25-2E7D32?style=for-the-badge&labelColor=101014)
+![Production](https://img.shields.io/badge/THE_AWAKENING-OPERATIONAL-2E7D32?style=for-the-badge&labelColor=101014)
+![Utility](https://img.shields.io/badge/ON_CHAIN_UTILITY-FUTURE_EXPANSION-B49A70?style=for-the-badge&labelColor=101014)
+
+**THE FOUNDATION IS OPERATIONAL.**
+
+**THE INTELLIGENCE WILL EXPAND.**
 
 </div>
 
-| System | Status |
+| Component | Status |
 | :--- | :--- |
-| ASCENSION Core Infrastructure | 🟢 Completed |
-| Crypto Intelligence | 🟢 Accepted |
-| AgenC Gateway | 🟢 Completed |
-| On-Chain Utility architecture | 🟡 Defined |
-| Pump.fun integration scope | 🟡 Defined |
-| PumpSwap integration scope | 🟡 Defined |
-| Advanced membership model | 🟡 Defined |
-| Membership revenue allocation | 🟡 Defined |
-| Provider technical evaluation | ⚪ Planned |
-| Pump.fun production integration | ⚪ Planned |
-| PumpSwap production integration | ⚪ Planned |
-| Solana advanced data infrastructure | ⚪ Planned |
+| ASCENSION Core infrastructure | 🟢 Completed |
+| Crypto Intelligence | 🟢 Operational |
+| AgenC Gateway | 🟢 Operational |
+| Foundational AgenC intelligence services | 🟢 5/5 |
+| Cloud production infrastructure | 🟢 Completed |
+| Integrated production acceptance | 🟢 19/19 |
+| Production database integrity | 🟢 4/4 |
+| Protocol safety locks | 🟢 10/10 |
+| Provider transport development | 🟡 Technical development |
+| Pump Intelligence research | 🟡 Development initiated |
+| Pump Intelligence production release | ⚪ Pending |
 | ASCENSION Radar | ⚪ Planned |
 | ASCENSION Sentinel | ⚪ Planned |
-| Intelligence Reports | ⚪ Planned |
-| ASCENSION Watchtower | ⚪ Proposed |
-| ASCENSION Research Lab | ⚪ Proposed |
-| ASCENSION Treasury Explorer | ⚪ Proposed |
-| ASCENSION Operations | ⚪ Conceptual |
-| ASCENSION Trading Arena | ⚪ Conceptual |
-| Advanced membership implementation | ⚪ Planned |
-| Cloud infrastructure migration | ⚪ Planned |
-| ASCENSION RPG | ⚪ Planned |
-| Public SOL payments | 🔴 Disabled |
-| Automated trading | 🔴 Not authorized |
-| Treasury automation | 🔴 Disabled |
-| Automated buybacks and burns | 🔴 Not authorized |
+| ASCENSION Intelligence Reports | ⚪ Planned |
+| ASCENSION Watchtower | ⚪ Planned |
+| ASCENSION Research Lab | ⚪ Planned |
+| ASCENSION Treasury Explorer | ⚪ Planned |
+| ASCENSION Operations | ⚪ Proposed |
+| ASCENSION Trading Arena | ⚪ Proposed |
+| ASCENSION Utility | ⚪ Planned |
+| ASCENSION PRO | ⚪ Proposed |
+| Execution Credits | ⚪ Proposed |
+| Native Execution Layer | ⚪ Planned |
+| Commercial payment operations | 🔒 Disabled |
+| Integrated Stage 02 acceptance | ⚪ Pending |
+
+### Completed Foundation Objectives
+
+- [x] Establish the ASCENSION application foundation.
+- [x] Complete Core infrastructure acceptance.
+- [x] Establish Crypto Intelligence services.
+- [x] Establish AgenC Gateway.
+- [x] Introduce five foundational AgenC intelligence services.
+- [x] Establish persistent information storage.
+- [x] Establish controlled provider access.
+- [x] Establish authorization and operational safeguards.
+- [x] Complete production cloud migration.
+- [x] Verify production database integrity.
+- [x] Verify isolated application restoration.
+- [x] Complete The Awakening production acceptance.
+
+### On-Chain Utility Development Objectives
+
+- [ ] Complete Pump Intelligence development and acceptance.
+- [ ] Implement ASCENSION Radar.
+- [ ] Implement ASCENSION Sentinel.
+- [ ] Implement ASCENSION Intelligence Reports.
+- [ ] Implement ASCENSION Watchtower.
+- [ ] Implement ASCENSION Research Lab.
+- [ ] Implement ASCENSION Treasury Explorer.
+- [ ] Evaluate ASCENSION Operations.
+- [ ] Evaluate ASCENSION Trading Arena.
+- [ ] Establish advanced service access.
+- [ ] Validate sustainable resource allocation.
+- [ ] Complete commercial activation acceptance.
+- [ ] Complete integrated On-Chain Utility acceptance.
 
 ---
 
-## ◈ 20 // Operational & Ecosystem Boundaries
+## ◈ 22 // Ecosystem Identity & Long-Term Utility
 
-ASCENSION On-Chain Utility is intended to
-provide information, education, research,
-and public blockchain intelligence.
+<div align="center">
 
-Market observations are not guaranteed
-predictions of future performance.
+**BUILT AROUND AGENC.**
 
-Blockchain data may be delayed, incomplete,
-incorrectly attributed, or affected by
-third-party provider limitations.
+**DESIGNED FOR LONG-TERM UTILITY.**
 
-Token identities must be independently
-verified before blockchain interactions.
+</div>
 
-ASCENSION does not guarantee:
+ASCENSION is an independently developed community project built around the AgenC ecosystem.
 
-- Token legitimacy.
-- Market stability.
-- Liquidity availability.
-- Trading profitability.
-- Investment returns.
-- Complete blockchain coverage.
-- Continuous provider availability.
-- The absence of smart contract risks.
+On-Chain Utility will expand the existing intelligence foundation through specialized blockchain discovery, monitoring, research, transparency, and practical analytical services.
 
-ASCENSION is independently developed.
+### Four-Pillar Architecture
 
-It is not an official product of Pump.fun,
-PumpSwap, Solana, AgenC, Helius, Raydium,
-Jupiter, DexScreener, or CoinGecko.
+```mermaid
+flowchart TD
+    A["AGENC ECOSYSTEM"]
+    B["ASCENSION NETWORK"]
+    C["ALB3RT // AGENT 001"]
 
-References to external ecosystems and
-providers identify intended technical
-integrations and research capabilities.
+    A --> B --> C
 
-They do not establish an affiliation,
-partnership, endorsement, or sponsorship.
+    C --> D["I // CRYPTO INTELLIGENCE"]
+    C --> E["II // AGENC GATEWAY"]
+    C -.-> F["III // ON-CHAIN UTILITY"]
+    C -.-> G["IV // ASCENSION RPG"]
 
-### The ASCENSION Vision
+    F -.-> H["DISCOVERY"]
+    F -.-> I["MONITORING"]
+    F -.-> J["RESEARCH"]
+    F -.-> K["TRANSPARENCY"]
 
-The long-term objective is to establish
-a unified network where:
+    L["SUSTAINABLE ECONOMY"]
 
-- Crypto Intelligence provides market awareness.
-- AgenC Gateway provides autonomous agent discovery.
-- On-Chain Utility provides blockchain intelligence.
-- ASCENSION RPG provides interactive entertainment
-  and narrative progression inspired by AgenC lore.
+    L -.-> B
+    L -.-> F
+    L -.-> G
 
-Together, these four pillars are intended
-to create an accessible ecosystem combining
-utility, intelligence, entertainment, and
-sustainable development.
+    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
+    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
+    classDef future fill:#101014,stroke:#92949D,color:#E5D6B8,stroke-dasharray:5 5;
+
+    class A,B,C gold;
+    class D,E dark;
+    class F crimson;
+    class G,H,I,J,K,L future;
+
+    linkStyle default stroke:#B49A70,stroke-width:1.5px;
+```
+
+Sustainable Economy supports the development of the four pillars through practical services, responsible resource allocation, and long-term infrastructure planning.
+
+### Information & Responsibility
+
+ASCENSION intelligence services are intended for informational, educational, research, and practical utility purposes.
+
+External information remains subject to source availability, accuracy, and applicable provider conditions.
+
+ASCENSION does not claim official partnership, endorsement, or authorization from AgenC.
+
+Analytical observations, risk indicators, market simulations, and intelligence reports do not guarantee investment performance, token appreciation, liquidity, or financial returns.
+
+Users remain responsible for independently evaluating information and authorizing external transactions.
 
 ---
 
-## ◈ Related Documentation
+## ◈ 23 // Related Documentation
 
 <div align="center">
 
 [![Overview](https://img.shields.io/badge/PROJECT-OVERVIEW-B49A70?style=for-the-badge&labelColor=101014)](../README.md)
 [![Roadmap](https://img.shields.io/badge/DEVELOPMENT-ROADMAP-92949D?style=for-the-badge&labelColor=101014)](../ROADMAP.md)
-[![Changelog](https://img.shields.io/badge/DEVELOPMENT-CHANGELOG-B49A70?style=for-the-badge&labelColor=101014)](../CHANGELOG.md)
+[![Intelligence](https://img.shields.io/badge/CRYPTO-INTELLIGENCE-B49A70?style=for-the-badge&labelColor=101014)](intelligence.md)
+[![Gateway](https://img.shields.io/badge/AGENC-GATEWAY-B49A70?style=for-the-badge&labelColor=101014)](agent-gateway.md)
 [![Security](https://img.shields.io/badge/NETWORK-SECURITY-651C2C?style=for-the-badge&labelColor=101014)](../SECURITY.md)
+[![RPG](https://img.shields.io/badge/ASCENSION-RPG-651C2C?style=for-the-badge&labelColor=101014)](rpg-universe.md)
+[![Economy](https://img.shields.io/badge/SUSTAINABLE-ECONOMY-92949D?style=for-the-badge&labelColor=101014)](economy.md)
+[![Changelog](https://img.shields.io/badge/DEVELOPMENT-CHANGELOG-B49A70?style=for-the-badge&labelColor=101014)](../CHANGELOG.md)
 
-[01 // Crypto Intelligence](intelligence.md) · [02 // AgenC Gateway](agent-gateway.md) · [03 // On-Chain Utility](on-chain-utility.md) · [04 // RPG Universe](rpg-universe.md)
+---
 
-[![Economy](https://img.shields.io/badge/FRAMEWORK-SUSTAINABLE_ECONOMY-B49A70?style=for-the-badge&labelColor=101014)](economy.md)
+[![AgenC](https://img.shields.io/badge/EXPLORE-AGENC_MARKETPLACE-B49A70?style=for-the-badge&labelColor=101014)](https://agenc.ag/browse)
+
+[![Discord](https://img.shields.io/badge/JOIN-ASCENSION_DISCORD-5865F2?style=for-the-badge&labelColor=101014)](https://discord.gg/sN2322V2hM)
 
 ---
 
 ### ASCENSION NETWORK
 
-**PILLAR III // ON-CHAIN UTILITY**
+**DIVISION 03 // ON-CHAIN UTILITY**
 
-**STAGE 02 // SOLANA INTELLIGENCE**
+**STAGE 02 // FUTURE EXPANSION**
 
-**SEASON 00 // AWAKENING**
+**SEASON 00 // THE AWAKENING**
 
-*Intelligence is not born. It evolves.*
+*Intelligence beyond the surface.*
 
-**DISCOVER. ANALYZE. MONITOR. ASCEND.**
+![Discover](https://img.shields.io/badge/DISCOVER-101014?style=for-the-badge)
+![Analyze](https://img.shields.io/badge/ANALYZE-651C2C?style=for-the-badge)
+![Anticipate](https://img.shields.io/badge/ANTICIPATE-B49A70?style=for-the-badge)
 
-![Initialize](https://img.shields.io/badge/INITIALIZE-101014?style=for-the-badge)
-![Execute](https://img.shields.io/badge/EXECUTE-651C2C?style=for-the-badge)
-![Ascend](https://img.shields.io/badge/ASCEND-B49A70?style=for-the-badge)
+---
+
+**Initialize. Execute. Ascend.**
 
 </div>

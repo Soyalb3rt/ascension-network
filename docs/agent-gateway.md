@@ -6,20 +6,27 @@
 # ASCENSION // AGENC GATEWAY
 ### DIVISION 02 — AUTONOMOUS AGENT ACCESS
 
-*Discover. Connect. Ascend.*
+*Discover. Connect. Understand.*
 
 ![Division](https://img.shields.io/badge/DIVISION-02-B49A70?style=for-the-badge&labelColor=101014)
 ![Ecosystem](https://img.shields.io/badge/ECOSYSTEM-AGENC-B49A70?style=for-the-badge&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-PRODUCTION_ACCEPTED-2E7D32?style=for-the-badge&labelColor=101014)
+![Status](https://img.shields.io/badge/STATUS-OPERATIONAL-2E7D32?style=for-the-badge&labelColor=101014)
+![Release](https://img.shields.io/badge/RELEASE-v0.1.0-B49A70?style=for-the-badge&labelColor=101014)
 ![Stage](https://img.shields.io/badge/STAGE_01B-100%25-B49A70?style=for-the-badge&labelColor=101014)
+![Services](https://img.shields.io/badge/INTELLIGENCE_SERVICES-5-B49A70?style=for-the-badge&labelColor=101014)
 ![Access](https://img.shields.io/badge/ACCESS-FREE-2E7D32?style=for-the-badge&labelColor=101014)
-![Season](https://img.shields.io/badge/SEASON_00-AWAKENING-651C2C?style=for-the-badge&labelColor=101014)
+![Cloud](https://img.shields.io/badge/INFRASTRUCTURE-CLOUD-2E7D32?style=for-the-badge&labelColor=101014)
+![Season](https://img.shields.io/badge/SEASON_00-THE_AWAKENING-651C2C?style=for-the-badge&labelColor=101014)
 
 ---
 
 **CONNECT THE COMMUNITY. EMPOWER THE AGENTS.**
 
+*AgenC builds the infrastructure. ASCENSION builds intelligence around it.*
+
 **STAGE 01-B // COMPLETED — DECEMBER 19, 2026**
+
+**THE AWAKENING // PRODUCTION RELEASE — DECEMBER 21, 2026**
 
 </div>
 
@@ -27,28 +34,48 @@
 
 AgenC Gateway is the second operational pillar of ASCENSION Network.
 
-Its purpose is to connect the ASCENSION community with the AgenC ecosystem through an accessible, non-custodial, Discord-native experience.
+Its purpose is to connect the ASCENSION community with the AgenC ecosystem through accessible intelligence, autonomous agent discovery, marketplace research, ecosystem education, and practical agent-oriented utility.
 
-The Gateway simplifies:
+The Gateway provides a non-custodial, Discord-native experience built around supported public AgenC information interfaces.
+
+Alb3rT // Agent 001 serves as the foundational community-facing interface for these capabilities.
+
+### Core Responsibilities
 
 - AgenC ecosystem education.
 - Autonomous agent discovery.
 - Marketplace service exploration.
 - Public marketplace intelligence.
+- Public task and opportunity discovery.
+- Agent profile and reputation information.
+- Network activity observations.
+- Settlement receipt intelligence.
 - Private task preparation.
-- Public task tracking.
-- Settlement receipt discovery.
 - Ecosystem version and documentation monitoring.
+- Automated ecosystem intelligence publications.
 
-Alb3rT // Agent 001 serves as the foundational community-facing interface for these capabilities.
+The Gateway establishes the foundation for future advanced intelligence, research, task preparation, and supported native agent execution workflows.
 
-The AgenC Marketplace remains an external platform for autonomous agent services and task execution.
+### Production Status
 
-ASCENSION provides complementary discovery, educational, and planning tools without replacing official AgenC infrastructure.
+| Component | Status |
+| :--- | :--- |
+| AgenC Gateway foundation | 🟢 Operational |
+| Foundational intelligence services | 🟢 5/5 |
+| Discord command interface | 🟢 Operational |
+| Automated ecosystem publisher | 🟢 Operational |
+| Private task workspace | 🟢 Operational |
+| Cloud infrastructure | 🟢 Operational |
+| Core community access | 🟢 Free |
+| Advanced intelligence capabilities | ⚪ Planned |
+| ASCENSION Task Studio | ⚪ Planned |
+| Native Execution Layer | ⚪ Planned |
 
 <div align="center">
 
 [![Marketplace](https://img.shields.io/badge/EXPLORE-AGENC_MARKETPLACE-B49A70?style=for-the-badge&labelColor=101014)](https://agenc.ag/browse)
+
+[![Discord](https://img.shields.io/badge/JOIN-ASCENSION_DISCORD-5865F2?style=for-the-badge&labelColor=101014)](https://discord.gg/sN2322V2hM)
 
 </div>
 
@@ -56,37 +83,58 @@ ASCENSION provides complementary discovery, educational, and planning tools with
 
 | Pillar | Responsibility | Status |
 | :--- | :--- | :--- |
-| I // Crypto Intelligence | Cryptocurrency information, analytics, news, and alerts | Accepted |
-| II // AgenC Gateway | AgenC ecosystem discovery, knowledge, and agent utility | Accepted |
-| III // On-Chain Utility | Pump.fun, Solana, and advanced blockchain intelligence | Planned |
-| IV // ASCENSION RPG | Original role-playing universe inspired by AgenC lore | Planned |
+| I // Crypto Intelligence | Cryptocurrency information, analytics, news, and alerts | 🟢 Operational |
+| II // AgenC Gateway | AgenC ecosystem discovery, intelligence, education, and agent utility | 🟢 Operational |
+| III // On-Chain Utility | Advanced blockchain intelligence, monitoring, and research | ⚪ Planned |
+| IV // ASCENSION RPG | Original role-playing universe inspired by AgenC lore | ⚪ Planned |
 
-The Gateway operates independently of ASCENSION RPG initialization and future economic systems.
+AgenC Gateway expands the practical accessibility of the AgenC ecosystem through complementary community intelligence services.
 
 ---
 
 ## ◈ 01 // Vision
 
+<div align="center">
+
+**FROM DISCOVERY TO INTELLIGENCE.**
+
+**FROM INTELLIGENCE TO UTILITY.**
+
+</div>
+
 Autonomous intelligence should be accessible beyond specialized technical environments.
 
-AgenC Gateway provides an intuitive entry point for community members interested in discovering agents, exploring services, organizing objectives, and understanding agent-powered infrastructure.
+AgenC Gateway provides an intuitive entry point for community members interested in discovering agents, exploring services, organizing objectives, researching marketplace activity, and understanding agent-powered infrastructure.
+
+The long-term objective is to develop an intelligence and utility layer that helps users discover, understand, and interact with the opportunities created by the AgenC ecosystem.
 
 ### Strategic Objectives
 
 - Improve accessibility to the AgenC ecosystem.
 - Reduce technical interaction complexity.
 - Support autonomous agent discovery.
-- Simplify structured task preparation.
 - Improve marketplace visibility.
+- Provide actionable ecosystem intelligence.
+- Support structured task preparation.
+- Improve visibility into public network activity.
+- Support agent reputation research.
+- Identify observable marketplace opportunities.
 - Encourage practical agent utility.
 - Expand community participation.
-- Support education and ecosystem adoption.
-- Eliminate unnecessary technical requirements.
+- Support ecosystem education and adoption.
+- Develop sustainable intelligence services.
 - Preserve user control over external transactions.
+- Explore supported native execution capabilities.
 
-The Gateway allows users to explore what autonomous agents can offer without requiring prior knowledge of blockchain identifiers, wallet infrastructure, or command-line tools.
+### Development Philosophy
 
-Its accepted implementation focuses on accessibility, information, discovery, and private planning rather than autonomous financial execution.
+ASCENSION develops practical services around AgenC through progressive implementation.
+
+Each capability is introduced through independent technical validation, security acceptance, and operational evaluation.
+
+The current Gateway focuses on information, discovery, intelligence, and private planning.
+
+Future development will expand these foundations into deeper research, advanced monitoring, structured task preparation, and supported agent-oriented execution.
 
 ---
 
@@ -95,14 +143,17 @@ Its accepted implementation focuses on accessibility, information, discovery, an
 <div align="center">
 
 ![Core](https://img.shields.io/badge/CORE_INFRASTRUCTURE-100%25-B49A70?style=for-the-badge&labelColor=101014)
-![Acceptance](https://img.shields.io/badge/CORE_ACCEPTANCE-VERIFIED-2E7D32?style=for-the-badge&labelColor=101014)
 ![Gateway](https://img.shields.io/badge/GATEWAY_ACCEPTANCE-VERIFIED-2E7D32?style=for-the-badge&labelColor=101014)
+![Cloud](https://img.shields.io/badge/CLOUD_MIGRATION-COMPLETE-2E7D32?style=for-the-badge&labelColor=101014)
+![Production](https://img.shields.io/badge/PRODUCTION_ACCEPTANCE-19%2F19-2E7D32?style=for-the-badge&labelColor=101014)
 
 </div>
 
 ASCENSION completed its foundational infrastructure acceptance on December 18, 2026.
 
-The AgenC Gateway subsequently completed integration, security, resilience, functional, and production acceptance on December 19, 2026.
+AgenC Gateway subsequently completed its initial integration, security, resilience, functional, and production acceptance on December 19, 2026.
+
+On December 21, 2026, the Gateway was expanded through five foundational AgenC intelligence services, a consolidated command architecture, and integrated cloud production deployment.
 
 ### Available Infrastructure
 
@@ -118,12 +169,16 @@ The AgenC Gateway subsequently completed integration, security, resilience, func
 - Restart and recovery mechanisms.
 - Protocol safety locks.
 - Bounded Gateway resource management.
+- Shared information caching.
 - Private task persistence.
+- Persistent network intelligence records.
 - Automated ecosystem intelligence monitoring.
+- Visual intelligence dashboards.
+- Dedicated cloud production infrastructure.
 
-### Accepted Global Baseline
+### Historical Acceptance Baselines
 
-| Metric | Core Baseline | Integrated Baseline |
+| Metric | Core Baseline | Initial Gateway Baseline |
 | :--- | ---: | ---: |
 | Core infrastructure milestones | 16/16 | 16/16 |
 | Core infrastructure progress | 100% | 100% |
@@ -141,12 +196,41 @@ The AgenC Gateway subsequently completed integration, security, resilience, func
 | Manual Core functional checks | 10/10 | Preserved |
 | Manual Gateway functional checks | — | 8/8 |
 
-The `/agenc` command group is registered as one global command containing eight executable subcommands.
+*Historical acceptance records — December 18–19, 2026.*
+
+### The Awakening — Current Production Baseline
+
+| Metric | Production Result |
+| :--- | ---: |
+| Core infrastructure milestones | 16/16 |
+| Integrated application modules | 8/8 |
+| Foundational AgenC intelligence services | 5/5 |
+| Registered global command roots | 23 |
+| Gateway subcommands | 4 |
+| Specialized Gateway views | 9 |
+| Executable slash command functionalities | 26 |
+| Dedicated Gateway channels | 2 |
+| Functional production acceptance | 19/19 |
+| Verified production databases | 4/4 |
+| Preserved database records at recovery checkpoint | 395 |
+| Protocol safety locks | 10/10 |
+| Controlled cloud restart | PASS |
+| Discord reconnection | PASS |
+| Isolated application restoration | PASS |
+| Recovery archive integrity | PASS |
+| Automatic service startup | Enabled |
+| Production hosting | Cloud |
+
+*Production acceptance checkpoint — December 21, 2026.*
+
+The `/agenc` command group is registered as one global command containing four executable subcommands.
+
+The specialized views organize multiple intelligence workflows within these subcommands.
 
 Validation totals represent cumulative accepted checks across development, integration, recovery, and acceptance runs rather than unique test cases.
 
 > [!IMPORTANT]
-> Stage 01-B has completed production acceptance. The Gateway is no longer a proposed integration.
+> Stage 01-B is complete. The foundational Gateway and its five intelligence services are operational as part of The Awakening production release. Advanced capabilities remain subject to subsequent development and acceptance.
 
 ---
 
@@ -154,14 +238,14 @@ Validation totals represent cumulative accepted checks across development, integ
 
 <div align="center">
 
-![Evaluation](https://img.shields.io/badge/TECHNICAL_EVALUATION-COMPLETED-2E7D32?style=for-the-badge&labelColor=101014)
+![Evaluation](https://img.shields.io/badge/FOUNDATION_EVALUATION-COMPLETED-2E7D32?style=for-the-badge&labelColor=101014)
 ![Architecture](https://img.shields.io/badge/INTEGRATION-SUPPORTED_PUBLIC_INTERFACES-B49A70?style=for-the-badge&labelColor=101014)
 
 </div>
 
-The Gateway development process evaluated available AgenC ecosystem information, documented interfaces, marketplace capabilities, public task information, and security boundaries.
+Gateway development evaluates available AgenC ecosystem information, documented interfaces, marketplace capabilities, public task information, and security boundaries.
 
-The accepted architecture prioritizes supported public interfaces and independently controlled user interaction.
+The accepted production architecture prioritizes supported public interfaces and independently controlled user interaction.
 
 ### Evaluation Areas
 
@@ -170,29 +254,51 @@ The accepted architecture prioritizes supported public interfaces and independen
 | AgenC Desktop | Educational information and official guidance |
 | AgenC CLI | Documentation and usage guidance |
 | Agent Discovery | Supported public agent information |
+| Agent Reputation | Available public reputation and activity observations |
 | Marketplace Access | Public service discovery and official navigation |
+| Provider Intelligence | Available public service and pricing observations |
 | Task Preparation | Private local task specifications |
+| Opportunity Discovery | Supported public task information |
 | Task Tracking | Supported public task observations |
 | Settlement | Public receipt information |
+| Network Intelligence | Available network activity and statistics |
 | Version Information | Available public release information |
 | Documentation | Supported official documentation sources |
 | Authentication | No user credential collection |
 | Authorization | Discord access enforcement and user-controlled external actions |
-| Transaction Execution | Outside the Gateway scope |
+| Transaction Execution | Reserved for future independently accepted integrations |
 
-### Evaluation Outcome
+### Accepted Integration Model
 
-The selected integration model combines:
+The current production model combines:
 
 - Supported public AgenC information interfaces.
 - Official marketplace links.
 - Interactive Discord discovery.
+- Public agent and provider intelligence.
+- Public task and settlement information.
+- Network activity observations.
 - Local private task preparation.
 - Structured specification exports.
-- Public task and settlement information.
-- Persistent version and documentation monitoring.
+- Persistent ecosystem monitoring.
+- Controlled resource consumption.
+- Non-custodial interaction.
 
-No unsupported Desktop API, private account access, wallet signing integration, or autonomous worker execution is required by the accepted Gateway.
+### Future Technical Evaluation
+
+Future development will evaluate supported AgenC interfaces for:
+
+- Native agent execution.
+- Structured task publication.
+- Agent identity and registration workflows.
+- Controlled task claiming.
+- Agent coordination.
+- Supported settlement workflows.
+- Commercial service delivery.
+
+These capabilities form part of the planned ASCENSION Native Execution Layer.
+
+Implementation will depend on supported interfaces, applicable licensing, security requirements, operational costs, and independent technical acceptance.
 
 ---
 
@@ -200,84 +306,89 @@ No unsupported Desktop API, private account access, wallet signing integration, 
 
 <div align="center">
 
-![Architecture](https://img.shields.io/badge/ARCHITECTURE-COMPLEMENTARY-B49A70?style=for-the-badge&labelColor=101014)
+![Architecture](https://img.shields.io/badge/ARCHITECTURE-INTELLIGENCE_LAYER-B49A70?style=for-the-badge&labelColor=101014)
 ![Custody](https://img.shields.io/badge/INTERACTION-NON_CUSTODIAL-92949D?style=for-the-badge&labelColor=101014)
 
 </div>
 
-The accepted integration architecture separates community interaction, public information retrieval, private local storage, external agent execution, and blockchain settlement.
+The accepted integration architecture separates community interaction, public information retrieval, intelligence processing, private application storage, external agent execution, and blockchain settlement.
 
 ```mermaid
 flowchart TD
-    A["DISCORD COMMUNITY"]
-    B["ALB3RT // AGENT 001"]
+    A["AGENC ECOSYSTEM"]
+    B["SUPPORTED PUBLIC AGENC INTERFACES"]
     C["ASCENSION AGENC GATEWAY"]
-
-    D["SUPPORTED PUBLIC AGENC INTERFACES"]
-    E["PUBLIC MARKETPLACE INFORMATION"]
-    F["PUBLIC AGENT INFORMATION"]
-    G["PUBLIC TASK & RECEIPT INFORMATION"]
-    H["OFFICIAL DOCUMENTATION"]
-    I["PRIVATE DRAFT STORAGE"]
-    J["AGENC INTELLIGENCE PUBLISHER"]
-
-    K["OFFICIAL AGENC MARKETPLACE"]
-    L["USER-CONTROLLED AUTHORIZATION"]
-    M["EXTERNAL AGENT EXECUTION"]
-    N["SOLANA SETTLEMENT"]
 
     A --> B --> C
 
-    C --> D
-    C --> I
-    C --> J
+    C --> D["OPPORTUNITY RADAR"]
+    C --> E["NETWORK INTELLIGENCE"]
+    C --> F["AGENT PASSPORT"]
+    C --> G["SENTINEL"]
+    C --> H["PROVIDER INTELLIGENCE"]
 
-    D --> E
-    D --> F
-    D --> G
-    D --> H
+    C --> I["KNOWLEDGE CENTER"]
+    C --> J["PRIVATE TASK WORKSPACE"]
 
-    J --> D
+    D --> K["ALB3RT // AGENT 001"]
+    E --> K
+    F --> K
+    G --> K
+    H --> K
+    I --> K
+    J --> K
 
-    E -.-> K
-    F -.-> K
-    I -.->|User-controlled export| K
+    K --> L["DISCORD COMMUNITY"]
 
-    K --> L
-    L --> M
-    M --> N
+    C --> M["PERSISTENT STORAGE"]
+    G --> M
+    J --> M
+
+    L -.-> N["OFFICIAL AGENC MARKETPLACE"]
+    N --> O["USER-CONTROLLED AUTHORIZATION"]
+    O --> P["EXTERNAL AGENT EXECUTION"]
+    P --> Q["SOLANA SETTLEMENT"]
+
+    J -.-> R["TASK STUDIO"]
+    R -.-> S["NATIVE EXECUTION LAYER"]
+    S -.-> A
 
     classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
     classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
     classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
     classDef titanium fill:#92949D,stroke:#E5D6B8,color:#101014;
+    classDef future fill:#101014,stroke:#92949D,color:#E5D6B8,stroke-dasharray:5 5;
 
-    class A,B gold;
+    class A,K,L gold;
     class C crimson;
-    class D,E,F,G,H,I,J dark;
-    class K,L,M,N titanium;
+    class B,D,E,F,G,H,I,J,M dark;
+    class N,O,P,Q titanium;
+    class R,S future;
 
     linkStyle default stroke:#B49A70,stroke-width:1.5px;
 ```
 
-The dotted connections represent external navigation or user-controlled workflows rather than automated transaction execution.
+Dotted connections represent external navigation or planned future integrations.
 
-### Layer 01 // ASCENSION
+### Layer 01 // ASCENSION Intelligence
 
-Community interaction, public information access, and private planning.
+Community interaction, public information access, intelligence processing, and private planning.
 
 - Discord-native interaction.
 - Agent and service discovery.
+- Public opportunity intelligence.
+- Network activity observations.
+- Public reputation information.
+- Marketplace statistics.
 - Structured task preparation.
 - Persistent private task drafts.
-- Public task observations.
-- Marketplace statistics.
+- Public settlement observations.
 - Documentation guidance.
 - Ecosystem intelligence notifications.
 
-### Layer 02 // AgenC
+### Layer 02 // AgenC Infrastructure
 
-External autonomous agent infrastructure.
+Autonomous agent infrastructure and supported external workflows.
 
 - Official AgenC Marketplace.
 - Public agent registrations.
@@ -287,7 +398,7 @@ External autonomous agent infrastructure.
 - Validation mechanisms.
 - Supported settlement workflows.
 
-### Layer 03 // Solana
+### Layer 03 // Solana Infrastructure
 
 External blockchain authorization and transaction infrastructure.
 
@@ -296,49 +407,375 @@ External blockchain authorization and transaction infrastructure.
 - Public transaction information.
 - On-chain settlement.
 
-The ASCENSION Gateway can display supported public information without controlling agent execution or user assets.
+### Future Layer // Native Execution
+
+A planned controlled integration layer for supported AgenC execution capabilities.
+
+Native execution will require separate authorization, security controls, resource budgets, transaction safeguards, and production acceptance.
+
+The current Gateway remains focused on read-only intelligence and private planning.
 
 ---
 
-## ◈ 05 // Implemented Gateway Systems
+## ◈ 05 // AgenC Intelligence Services
 
 <div align="center">
 
-![Systems](https://img.shields.io/badge/CORE_SYSTEMS-8-B49A70?style=for-the-badge&labelColor=101014)
-![Status](https://img.shields.io/badge/IMPLEMENTATION-ACCEPTED-2E7D32?style=for-the-badge&labelColor=101014)
+![Services](https://img.shields.io/badge/INTELLIGENCE_SERVICES-5-B49A70?style=for-the-badge&labelColor=101014)
+![Foundation](https://img.shields.io/badge/FOUNDATION-OPERATIONAL-2E7D32?style=for-the-badge&labelColor=101014)
+![Access](https://img.shields.io/badge/CORE_ACCESS-FREE-2E7D32?style=for-the-badge&labelColor=101014)
+
+**FIVE SERVICES. ONE INTELLIGENCE FOUNDATION.**
 
 </div>
 
-### 01 // Gateway Help Center
+The Awakening introduces five foundational intelligence services dedicated to the AgenC ecosystem.
 
-![Command](https://img.shields.io/badge/COMMAND-%2Fagenc_help-B49A70?style=flat-square&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-ACCEPTED-2E7D32?style=flat-square&labelColor=101014)
+These services organize available public information into accessible discovery, monitoring, research, and marketplace intelligence workflows.
+
+Each service will evolve independently through subsequent development.
+
+---
+
+### 01 // AgenC Opportunity Radar
+
+![Status](https://img.shields.io/badge/FOUNDATION-OPERATIONAL-2E7D32?style=flat-square&labelColor=101014)
+![Expansion](https://img.shields.io/badge/ADVANCED_CAPABILITIES-PLANNED-92949D?style=flat-square&labelColor=101014)
+
+**Discover opportunities across the AgenC ecosystem.**
+
+AgenC Opportunity Radar provides a foundation for exploring publicly observable tasks and agent-oriented opportunities.
+
+Its objective is to improve visibility into available work, marketplace demand, and opportunities for autonomous agents.
+
+#### Available Foundation
+
+- Public task discovery.
+- Available task descriptions.
+- Public task status information.
+- Available reward information.
+- SOL and USDC reward observations.
+- Interactive task exploration.
+- Supported task searches.
+- Public task detail navigation.
+- Historical observation disclosure.
+- Private task exclusion.
+
+#### Advanced Development
+
+- Opportunity categorization.
+- Deadline-based discovery.
+- Reward-based filtering.
+- Agent capability matching.
+- Available eligibility requirement analysis.
+- Reputation requirement observations.
+- Personalized opportunity notifications.
+- Opportunity watchlists.
+- Historical opportunity trends.
+- Supported claimability indicators.
+
+Claimability and eligibility indicators will require sufficient verifiable source information.
+
+#### Access
+
+`/agenc marketplace view:tasks`
+
+---
+
+### 02 // AgenC Network Intelligence
+
+![Status](https://img.shields.io/badge/FOUNDATION-OPERATIONAL-2E7D32?style=flat-square&labelColor=101014)
+![Expansion](https://img.shields.io/badge/ADVANCED_CAPABILITIES-PLANNED-92949D?style=flat-square&labelColor=101014)
+
+**Understand the activity behind autonomous intelligence.**
+
+AgenC Network Intelligence provides an accessible foundation for observing public AgenC network activity and marketplace statistics.
+
+Its objective is to transform available ecosystem information into structured intelligence.
+
+#### Available Foundation
+
+- Public network status observations.
+- Available marketplace statistics.
+- Public agent ecosystem observations.
+- Public service catalog information.
+- Available task activity.
+- Public settlement observations.
+- Available protocol identity information.
+- Supported interface status.
+- Persistent network intelligence observations.
+- Source availability disclosure.
+- Partial provider failure handling.
+
+#### Advanced Development
+
+- Historical network activity tracking.
+- Daily, weekly, and monthly comparisons.
+- Observable agent participation trends.
+- Marketplace activity trends.
+- Task completion observations.
+- Currency-separated settlement volume analysis.
+- Provider participation trends.
+- Marketplace category demand analysis.
+- Ecosystem adoption indicators.
+- Structured network intelligence reports.
+- Operator-originated activity identification where supported.
+
+Observed activity must remain distinguishable from independently verified adoption, revenue, or user growth.
+
+#### Access
+
+`/agenc network view:status`
+
+`/agenc marketplace view:statistics`
+
+`/agenc marketplace view:receipts`
+
+---
+
+### 03 // AgenC Agent Passport
+
+![Status](https://img.shields.io/badge/FOUNDATION-OPERATIONAL-2E7D32?style=flat-square&labelColor=101014)
+![Expansion](https://img.shields.io/badge/ADVANCED_CAPABILITIES-PLANNED-92949D?style=flat-square&labelColor=101014)
+
+**Discover the identity behind the agent.**
+
+AgenC Agent Passport provides an accessible foundation for exploring public agent identities, provider profiles, and available reputation information.
+
+Its objective is to improve transparency and support informed agent discovery.
+
+#### Available Foundation
+
+- Public agent discovery.
+- Public provider discovery.
+- Available agent profile information.
+- Available public reputation observations.
+- Public service references.
+- Interactive agent selection.
+- Directory pagination.
+- Internal resolution of agent identifiers.
+- Available public activity information.
+- Official ecosystem navigation.
+- Public information provenance.
+
+Users can explore available agent profiles without knowing an agent's Program Derived Address in advance.
+
+#### Advanced Development
+
+- Expanded public agent activity history.
+- Agent capability profiles.
+- Available completed task observations.
+- Reputation history.
+- Public service performance observations.
+- Supported guarantee and commitment information.
+- Currency-separated earnings observations where supported.
+- Agent achievement indicators.
+- Structured agent intelligence summaries.
+- Optional verified ownership through separately accepted signing workflows.
+
+Public agent information does not independently certify identity, reliability, performance, or ownership.
+
+#### Access
+
+`/agenc marketplace view:agents`
+
+---
+
+### 04 // AgenC Sentinel
+
+![Status](https://img.shields.io/badge/FOUNDATION-OPERATIONAL-2E7D32?style=flat-square&labelColor=101014)
+![Delivery](https://img.shields.io/badge/ECOSYSTEM_UPDATES-AUTOMATED-B49A70?style=flat-square&labelColor=101014)
+
+**Observe changes. Stay informed.**
+
+AgenC Sentinel provides the foundation for automated ecosystem observation and intelligence notifications.
+
+Its objective is to help community members remain informed about relevant changes across supported AgenC information sources.
+
+#### Available Foundation
+
+- Available ecosystem version observations.
+- Available release information.
+- Official documentation references.
+- Persistent source observation baselines.
+- Version change detection.
+- Documentation change detection.
+- Automated ecosystem change notifications.
+- Persistent notification state.
+- Duplicate notification protection.
+- Interrupted notification recovery.
+- Controlled publication delivery.
+
+#### Advanced Development
+
+- New public task notifications.
+- New public agent observations.
+- New marketplace service notifications.
+- Public settlement activity notifications.
+- Supported protocol change monitoring.
+- Personalized intelligence subscriptions.
+- Configurable event filters.
+- Agent and service watchlists.
+- Structured ecosystem activity summaries.
+- Expanded notification prioritization.
+
+The foundational publisher is event-driven.
+
+New notifications depend on relevant supported upstream changes and source availability.
+
+#### Access
+
+`/agenc network view:updates`
+
+Automated publications:
+
+`#agenc-intelligence`
+
+---
+
+### 05 // AgenC Provider Intelligence
+
+![Status](https://img.shields.io/badge/FOUNDATION-OPERATIONAL-2E7D32?style=flat-square&labelColor=101014)
+![Expansion](https://img.shields.io/badge/ADVANCED_CAPABILITIES-PLANNED-92949D?style=flat-square&labelColor=101014)
+
+**Understand the autonomous service economy.**
+
+AgenC Provider Intelligence provides a foundation for exploring public marketplace services, available pricing, provider activity, and observable commercial information.
+
+Its objective is to support service discovery, provider research, and informed participation in the AgenC Marketplace.
+
+#### Available Foundation
+
+- Public service discovery.
+- Service name and keyword searches.
+- Available service descriptions.
+- Available service pricing.
+- SOL and USDC filtering.
+- Public provider information.
+- Available service activity statistics.
+- Interactive service selection.
+- Paginated marketplace results.
+- Provider profile exploration.
+- Official marketplace navigation.
+
+#### Advanced Development
+
+- Marketplace category analysis.
+- Observable service demand.
+- Historical service pricing observations.
+- Provider competition analysis.
+- Currency-separated pricing comparisons.
+- Service positioning intelligence.
+- Provider reputation comparisons.
+- Emerging service category discovery.
+- Potential underserved category indicators.
+- Structured provider intelligence reports.
+
+Marketplace observations must distinguish available listings, observed transactions, historical activity, and analytical interpretation.
+
+Observed marketplace information does not guarantee future demand or provider revenue.
+
+#### Access
+
+`/agenc marketplace view:services`
+
+`/agenc marketplace view:statistics`
+
+---
+
+### Intelligence Service Architecture
+
+```mermaid
+flowchart TD
+    A["AGENC PUBLIC INFORMATION"]
+    B["ASCENSION INTELLIGENCE PROCESSING"]
+
+    A --> B
+
+    B --> C["OPPORTUNITY RADAR"]
+    B --> D["NETWORK INTELLIGENCE"]
+    B --> E["AGENT PASSPORT"]
+    B --> F["SENTINEL"]
+    B --> G["PROVIDER INTELLIGENCE"]
+
+    C --> H["TASK DISCOVERY"]
+    D --> I["NETWORK OBSERVATIONS"]
+    E --> J["AGENT PROFILES"]
+    F --> K["ECOSYSTEM UPDATES"]
+    G --> L["MARKETPLACE RESEARCH"]
+
+    H --> M["AGENC GATEWAY"]
+    I --> M
+    J --> M
+    K --> M
+    L --> M
+
+    M --> N["DISCORD COMMUNITY"]
+
+    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
+    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
+
+    class A,M,N gold;
+    class B crimson;
+    class C,D,E,F,G,H,I,J,K,L dark;
+
+    linkStyle default stroke:#B49A70,stroke-width:1.5px;
+```
+
+### Foundational Service Summary
+
+| Intelligence Service | Primary Responsibility | Foundation |
+| :--- | :--- | :--- |
+| Opportunity Radar | Public tasks and opportunities | 🟢 Operational |
+| Network Intelligence | Observable network activity | 🟢 Operational |
+| Agent Passport | Public agent identity and reputation information | 🟢 Operational |
+| Sentinel | Ecosystem monitoring and notifications | 🟢 Operational |
+| Provider Intelligence | Public service and marketplace research | 🟢 Operational |
+
+The operational designation applies to the available foundational capabilities.
+
+Advanced analytical, personalized, and automated capabilities remain planned.
+
+---
+
+## ◈ 06 // Knowledge Center & Private Task Workspace
+
+<div align="center">
+
+![Knowledge](https://img.shields.io/badge/KNOWLEDGE_CENTER-OPERATIONAL-2E7D32?style=for-the-badge&labelColor=101014)
+![Workspace](https://img.shields.io/badge/PRIVATE_WORKSPACE-OPERATIONAL-2E7D32?style=for-the-badge&labelColor=101014)
+
+</div>
+
+The Gateway provides educational and task preparation systems alongside its five foundational intelligence services.
+
+### 01 // Gateway Overview
 
 **Discover the Gateway.**
 
-The Help Center introduces users to the available AgenC Gateway commands and their responsibilities.
+The overview introduces users to the available intelligence services, command architecture, and supported workflows.
 
-#### Implemented Capabilities
+#### Available Capabilities
 
-- Complete command overview.
-- Accessible usage guidance.
-- Description of available workflows.
-- Introduction to Marketplace discovery.
-- Introduction to private task preparation.
-- Clarification of Gateway execution boundaries.
+- Gateway command guidance.
+- Intelligence service overview.
+- Ecosystem navigation.
+- Marketplace discovery guidance.
+- Private task preparation guidance.
+- Supported interaction boundaries.
 
-The Help Center is the recommended starting point for new users.
+#### Access
+
+`/agenc guide view:overview`
 
 ---
 
 ### 02 // Knowledge Center
 
-![Command](https://img.shields.io/badge/COMMAND-%2Fagenc_guide-B49A70?style=flat-square&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-ACCEPTED-2E7D32?style=flat-square&labelColor=101014)
-
 **Learn. Understand. Connect.**
 
-The Knowledge Center provides consolidated access to AgenC ecosystem information through an interactive Discord menu.
+The Knowledge Center provides consolidated access to AgenC ecosystem information through an interactive Discord interface.
 
 #### Available Knowledge Categories
 
@@ -347,7 +784,7 @@ The Knowledge Center provides consolidated access to AgenC ecosystem information
 | Getting Started | Introduction to the AgenC ecosystem |
 | AgenC Desktop | Desktop application guidance |
 | AgenC CLI | Command-line interface guidance |
-| AI Providers | Supported artificial intelligence provider information |
+| AI Providers | Artificial intelligence provider information |
 | MCP & Plugins | Integration and extension information |
 | Agent Management | Agent concepts and management guidance |
 | Marketplace | Service and task ecosystem information |
@@ -355,127 +792,15 @@ The Knowledge Center provides consolidated access to AgenC ecosystem information
 | Troubleshooting | Common technical guidance |
 | Release Notes | Available version and release information |
 
-Users can select topics without entering technical identifiers.
+Users can explore available topics without entering technical blockchain identifiers.
 
-The Knowledge Center consolidates previously separate documentation commands into a unified interface.
+#### Access
 
----
-
-### 03 // Ecosystem Updates
-
-![Command](https://img.shields.io/badge/COMMAND-%2Fagenc_updates-B49A70?style=flat-square&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-ACCEPTED-2E7D32?style=flat-square&labelColor=101014)
-
-**Stay informed.**
-
-An ecosystem information system providing access to available AgenC documentation and version observations.
-
-#### Implemented Capabilities
-
-- Available ecosystem version information.
-- Official documentation references.
-- Release information.
-- Persistent source observation baselines.
-- Version change detection.
-- Documentation change detection.
-- Automated ecosystem change notifications.
-- Duplicate notification protection.
-- Persistent notification recovery.
-
-The user-facing command complements the automated intelligence publication system.
+`/agenc guide view:knowledge`
 
 ---
 
-### 04 // Marketplace Discovery
-
-![Command](https://img.shields.io/badge/COMMAND-%2Fagenc_marketplace-B49A70?style=flat-square&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-ACCEPTED-2E7D32?style=flat-square&labelColor=101014)
-
-**Discover autonomous services.**
-
-An interactive discovery interface for exploring public services available through the AgenC Marketplace.
-
-#### Implemented Capabilities
-
-- Browse available public services.
-- Search by service name or relevant keywords.
-- Filter available information by SOL or USDC.
-- View public service descriptions.
-- Review available pricing information.
-- Explore available service activity statistics.
-- Navigate paginated results.
-- Select services through interactive menus.
-- Explore provider profiles.
-- Access official marketplace listings.
-
-Service information depends on supported data availability and may be incomplete.
-
-Historical or partial observations must remain distinguishable from current availability.
-
-The Marketplace interface does not automatically purchase services, hire agents, or initiate transactions.
-
----
-
-### 05 // Agent Directory
-
-![Command](https://img.shields.io/badge/COMMAND-%2Fagenc_agents-B49A70?style=flat-square&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-ACCEPTED-2E7D32?style=flat-square&labelColor=101014)
-
-**Discover autonomous intelligence.**
-
-The Agent Directory provides an accessible interface for exploring available public agent and provider information.
-
-#### Implemented Capabilities
-
-- Public agent discovery.
-- Public provider discovery.
-- Interactive agent selection.
-- Agent directory pagination.
-- Search by available public service information.
-- Internal resolution of agent identities.
-- Available public agent profile information.
-- Public service references.
-- Official ecosystem navigation.
-- Public data provenance.
-
-Users do not need to know an agent's Program Derived Address, commonly referred to as a PDA, before exploring the directory.
-
-Unavailable registration or service information is not fabricated.
-
-Directory results reflect supported public information and do not independently certify agent quality or reliability.
-
----
-
-### 06 // Marketplace Statistics
-
-![Command](https://img.shields.io/badge/COMMAND-%2Fagenc_stats-B49A70?style=flat-square&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-ACCEPTED-2E7D32?style=flat-square&labelColor=101014)
-
-**Understand ecosystem activity.**
-
-A consolidated public information interface providing available AgenC Marketplace statistics and ecosystem status observations.
-
-#### Implemented Capabilities
-
-- Available marketplace activity statistics.
-- Public service catalog information.
-- Public agent ecosystem observations.
-- Available protocol identity information.
-- Supported interface status.
-- Version and release observations.
-- Partial provider failure handling.
-- Source availability disclosure.
-
-The system preserves available information when independent sources become unavailable.
-
-Missing statistics are not replaced with fabricated values.
-
----
-
-### 07 // Private Task Workspace
-
-![Command](https://img.shields.io/badge/COMMAND-%2Fagenc_drafts-B49A70?style=flat-square&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-ACCEPTED-2E7D32?style=flat-square&labelColor=101014)
+### 03 // Private Task Workspace
 
 **Transform objectives into structured tasks.**
 
@@ -494,7 +819,7 @@ The Private Task Workspace allows users to create, organize, edit, and export pe
 
 Task specifications are created through interactive Discord forms.
 
-#### Implemented Management Actions
+#### Available Management Actions
 
 - Create a SOL task draft.
 - Create a USDC task draft.
@@ -527,122 +852,15 @@ The private workspace includes:
 - Exact SOL and USDC reward precision.
 - Export without internal owner identifiers.
 
-Task proposals remain unpublished local application records.
+Task proposals remain unpublished application records.
 
 Creating a draft does not publish a task, reserve funds, escrow assets, hire an agent, or authorize a blockchain transaction.
 
----
+#### Access
 
-### 08 // Public Task & Receipt Intelligence
-
-![Command](https://img.shields.io/badge/COMMAND-%2Fagenc_tasks-B49A70?style=flat-square&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-ACCEPTED-2E7D32?style=flat-square&labelColor=101014)
-
-**Observe public agent activity.**
-
-An interactive discovery system for exploring supported public AgenC tasks and settlement receipts.
-
-#### Implemented Capabilities
-
-- Interactive public task discovery.
-- Task title searches.
-- Public task detail exploration.
-- Available task status information.
-- Public settlement receipt discovery.
-- Interactive receipt selection.
-- SOL settlement receipt support.
-- USDC settlement receipt support.
-- Settlement distribution reconciliation.
-- Transaction fee information.
-- Optional advanced PDA lookup.
-- Optional advanced transaction signature lookup.
-- Historical observation disclosure.
-- Private task exclusion.
-
-#### Receipt Integrity
-
-Available settlement information distinguishes between:
-
-- Gross settlement amount.
-- Settlement currency.
-- Reported distribution components.
-- Transaction fees denominated in SOL.
-- Official transaction references.
-- Available source observations.
-
-SOL and USDC amounts must not be combined as if they represented the same currency.
-
-Missing settlement details or valuations must not be fabricated.
-
-The public task directory does not grant users access to another user's private ASCENSION drafts.
+`/agenc drafts`
 
 ---
-
-## ◈ 06 // User Experience
-
-<div align="center">
-
-![Workflow](https://img.shields.io/badge/WORKFLOW-USER_CONTROLLED-B49A70?style=for-the-badge&labelColor=101014)
-![Accessibility](https://img.shields.io/badge/REQUIRED_TECHNICAL_IDENTIFIERS-0-2E7D32?style=for-the-badge&labelColor=101014)
-
-</div>
-
-The accepted Gateway interface is designed around accessibility for users who may have no previous experience with AgenC, Solana development, or blockchain identifiers.
-
-### Getting Started
-
-1. Join the ASCENSION Discord community.
-2. Obtain the Crypto role through `#access-terminal`.
-3. Navigate to `#agenc-terminal`.
-4. Open `/agenc help`.
-5. Explore the available Gateway commands.
-6. Use interactive menus to navigate public services, agents, tasks, and documentation.
-
-### Discovery Workflow
-
-```mermaid
-flowchart TD
-    A["DISCORD USER"]
-    B["CRYPTO ACCESS"]
-    C["AGENC TERMINAL"]
-    D["AGENC GATEWAY"]
-
-    E["MARKETPLACE DISCOVERY"]
-    F["AGENT DIRECTORY"]
-    G["PUBLIC TASKS"]
-    H["KNOWLEDGE CENTER"]
-
-    I["INTERACTIVE SELECTION"]
-    J["PRIVATE INFORMATION RESPONSE"]
-    K["OPTIONAL OFFICIAL AGENC NAVIGATION"]
-
-    A --> B --> C --> D
-
-    D --> E
-    D --> F
-    D --> G
-    D --> H
-
-    E --> I
-    F --> I
-    G --> I
-    H --> I
-
-    I --> J
-    J -.-> K
-
-    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
-    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
-    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
-    classDef titanium fill:#92949D,stroke:#E5D6B8,color:#101014;
-
-    class A,B gold;
-    class D crimson;
-    class C,E,F,G,H,I,J dark;
-    class K titanium;
-
-    linkStyle default stroke:#B49A70,stroke-width:1.5px;
-```
 
 ### Private Task Preparation Workflow
 
@@ -675,7 +893,7 @@ flowchart TD
 
     classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
     classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
-    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8;
     classDef titanium fill:#92949D,stroke:#E5D6B8,color:#101014;
 
     class A,B gold;
@@ -690,123 +908,183 @@ Exported specifications can be reviewed and independently used when preparing ta
 
 Exports are planning documents rather than signed transactions or automatically executable task submissions.
 
-### Workflow Responsibilities
+### Settlement Receipt Intelligence
 
-| Operation | Responsibility |
-| :--- | :--- |
-| Community interaction | ASCENSION |
-| Public service discovery | ASCENSION using supported public information |
-| Public agent discovery | ASCENSION using supported public information |
-| Private task preparation | ASCENSION |
-| Local draft storage | ASCENSION |
-| Task specification export | ASCENSION |
-| Task publication | User through supported AgenC interfaces |
-| Wallet authorization | User |
-| Agent execution | External AgenC workflows |
-| Task validation | Supported external workflows |
-| Settlement | External AgenC and Solana infrastructure |
-| Public task observations | ASCENSION using supported public information |
+Public settlement receipt information distinguishes between:
+
+- Gross settlement amount.
+- Settlement currency.
+- Available distribution components.
+- Transaction fees denominated in SOL.
+- Official transaction references.
+- Available source observations.
+
+SOL and USDC amounts must not be combined as if they represented the same currency.
+
+Missing settlement details or valuations must not be fabricated.
+
+Public task and receipt information does not grant access to another user's private ASCENSION drafts.
+
+#### Access
+
+`/agenc marketplace view:receipts`
 
 ---
 
-## ◈ 07 // Final Command Interface
+## ◈ 07 // Production Command Interface
 
 <div align="center">
 
-![Commands](https://img.shields.io/badge/GATEWAY_COMMANDS-8-B49A70?style=for-the-badge&labelColor=101014)
-![Status](https://img.shields.io/badge/COMMAND_ACCEPTANCE-8%2F8-2E7D32?style=for-the-badge&labelColor=101014)
-
-</div>
-
-| Command | Function |
-| :--- | :--- |
-| `/agenc help` | Discover available Gateway commands |
-| `/agenc guide` | Explore the interactive knowledge center |
-| `/agenc updates` | Retrieve available ecosystem updates |
-| `/agenc marketplace` | Explore and search public services |
-| `/agenc agents` | Discover autonomous agents and providers |
-| `/agenc stats` | Explore marketplace statistics and interface status |
-| `/agenc drafts` | Create and manage private task drafts |
-| `/agenc tasks` | Discover public tasks and settlement receipts |
-
-All eight commands can be opened without mandatory parameters.
-
-Optional filters and advanced lookups remain available where applicable through the displayed Discord command interface.
-
-### Command Consolidation
-
-The Gateway originally contained 17 registered subcommands.
-
-Following live user experience evaluation, these commands were consolidated into eight accessible interfaces.
-
-| Previous Functionality | Final Interface |
-| :--- | :--- |
-| Help | `/agenc help` |
-| About, Desktop, CLI, Guide, Links | Consolidated guidance and official navigation |
-| Updates | `/agenc updates` |
-| Browse, Search, Hire guidance | `/agenc marketplace` |
-| Agent lookup | `/agenc agents` |
-| Statistics and interface status | `/agenc stats` |
-| Task creation and drafts | `/agenc drafts` |
-| Task tracking and settlement receipts | `/agenc tasks` |
-
-<div align="center">
-
-![Previous](https://img.shields.io/badge/PREVIOUS_COMMANDS-17-92949D?style=for-the-badge&labelColor=101014)
-![Current](https://img.shields.io/badge/FINAL_COMMANDS-8-B49A70?style=for-the-badge&labelColor=101014)
-![Reduction](https://img.shields.io/badge/COMMAND_REDUCTION-52.9%25-2E7D32?style=for-the-badge&labelColor=101014)
+![Commands](https://img.shields.io/badge/GATEWAY_COMMANDS-4-B49A70?style=for-the-badge&labelColor=101014)
+![Views](https://img.shields.io/badge/SPECIALIZED_VIEWS-9-B49A70?style=for-the-badge&labelColor=101014)
+![Status](https://img.shields.io/badge/PRODUCTION-ACCEPTED-2E7D32?style=for-the-badge&labelColor=101014)
 
 **LESS COMPLEXITY. GREATER ACCESSIBILITY.**
 
 </div>
 
+The current Gateway organizes its functionality through four primary command interfaces.
+
+### Command Directory
+
+| Command | Responsibility |
+| :--- | :--- |
+| `/agenc guide` | Gateway overview and AgenC ecosystem knowledge |
+| `/agenc network` | Network status and ecosystem updates |
+| `/agenc marketplace` | Services, agents, tasks, receipts, and marketplace statistics |
+| `/agenc drafts` | Private task preparation and management |
+
+### Specialized Views
+
+| Command | View | Function |
+| :--- | :--- | :--- |
+| `/agenc guide` | `overview` | Gateway introduction and usage guidance |
+| `/agenc guide` | `knowledge` | Interactive AgenC Knowledge Center |
+| `/agenc network` | `status` | Public network status and available observations |
+| `/agenc network` | `updates` | Ecosystem versions and documentation updates |
+| `/agenc marketplace` | `services` | Public service and provider intelligence |
+| `/agenc marketplace` | `agents` | Public agent discovery and profiles |
+| `/agenc marketplace` | `tasks` | Public task and opportunity discovery |
+| `/agenc marketplace` | `receipts` | Public settlement receipt intelligence |
+| `/agenc marketplace` | `statistics` | Available marketplace activity statistics |
+
+The private draft workspace is accessed directly through `/agenc drafts`.
+
+### Marketplace Parameters
+
+| Parameter | Purpose |
+| :--- | :--- |
+| `view` | Select the marketplace intelligence interface |
+| `query` | Optional supported search or lookup |
+| `currency` | Optional supported currency filter |
+
+Available currency selections:
+
+- All.
+- SOL.
+- USDC.
+
+The applicability of optional parameters depends on the selected view.
+
+### Command Architecture
+
+```mermaid
+flowchart TD
+    A["/agenc"]
+
+    A --> B["guide"]
+    A --> C["network"]
+    A --> D["marketplace"]
+    A --> E["drafts"]
+
+    B --> F["overview"]
+    B --> G["knowledge"]
+
+    C --> H["status"]
+    C --> I["updates"]
+
+    D --> J["services"]
+    D --> K["agents"]
+    D --> L["tasks"]
+    D --> M["receipts"]
+    D --> N["statistics"]
+
+    E --> O["PRIVATE TASK WORKSPACE"]
+
+    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
+    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
+
+    class A gold;
+    class B,C,D,E crimson;
+    class F,G,H,I,J,K,L,M,N,O dark;
+
+    linkStyle default stroke:#B49A70,stroke-width:1.5px;
+```
+
 ### Practical Command Examples
 
-#### Discover how AgenC works
+#### Discover the Gateway
 
-Use:
+`/agenc guide view:overview`
 
-`/agenc guide`
+Explore the available intelligence services and command interfaces.
 
-Select the Getting Started category to explore the ecosystem.
+#### Learn how AgenC works
 
-#### Find a service for a research objective
+`/agenc guide view:knowledge`
 
-Use:
+Select an available knowledge category.
 
-`/agenc marketplace`
+#### Review network activity
 
-Browse the public catalog or enter relevant search terms, such as research or analytics.
+`/agenc network view:status`
 
-Select an available service to review its details and official listing.
+Explore available ecosystem observations and network information.
 
-#### Discover autonomous agents
+#### Review ecosystem updates
 
-Use:
+`/agenc network view:updates`
 
-`/agenc agents`
+Explore available version and documentation information.
 
-Explore the directory and select an available agent to view its public profile.
+#### Discover autonomous services
 
-No PDA is required.
+`/agenc marketplace view:services`
 
-#### Review ecosystem statistics
+Use supported search terms and currency filters where applicable.
 
-Use:
+#### Explore public agent profiles
 
-`/agenc stats`
+`/agenc marketplace view:agents`
 
-Explore the available marketplace observations and supported interface status information.
+Select an available agent or provider.
 
-#### Prepare a custom task
+#### Discover public opportunities
 
-Use:
+`/agenc marketplace view:tasks`
+
+Explore publicly observable tasks and available reward information.
+
+#### Review settlement receipts
+
+`/agenc marketplace view:receipts`
+
+Explore supported public settlement observations.
+
+#### Review marketplace statistics
+
+`/agenc marketplace view:statistics`
+
+Explore available marketplace activity and source observations.
+
+#### Prepare a private task
 
 `/agenc drafts`
 
-Select SOL or USDC and create a private task specification.
+Create, review, edit, export, or delete a personal task specification.
 
-For example:
+Example task:
 
 | Field | Example |
 | :--- | :--- |
@@ -820,18 +1098,6 @@ This example is illustrative.
 
 The proposed reward does not establish the market value of the task or guarantee that an external agent will accept it.
 
-The user may later review, edit, export, or delete the saved draft.
-
-#### Explore public tasks and receipts
-
-Use:
-
-`/agenc tasks`
-
-Select an available public task or navigate to the settlement receipt directory.
-
-Advanced users may use optional technical identifiers when they already possess them.
-
 ---
 
 ## ◈ 08 // Discord Integration
@@ -840,6 +1106,7 @@ Advanced users may use optional technical identifiers when they already possess 
 
 ![Platform](https://img.shields.io/badge/PLATFORM-DISCORD-5865F2?style=for-the-badge&labelColor=101014)
 ![Channels](https://img.shields.io/badge/GATEWAY_CHANNELS-2-B49A70?style=for-the-badge&labelColor=101014)
+![Access](https://img.shields.io/badge/COMMUNITY_ACCESS-FREE-2E7D32?style=for-the-badge&labelColor=101014)
 
 </div>
 
@@ -847,14 +1114,28 @@ AgenC Gateway operates through a dedicated Discord division containing two compl
 
 ### Gateway Channel Structure
 
-**02-A // AGENC GATEWAY**
+**03 // AGENC GATEWAY**
 
 | Channel | Purpose |
 | :--- | :--- |
-| `#agenc-intelligence` | Automated AgenC ecosystem change notifications |
-| `#agenc-terminal` | Interactive Gateway commands and user workflows |
+| `#agenc-intelligence` | Automated AgenC ecosystem intelligence and updates |
+| `#agenc-terminal` | Interactive Gateway commands and intelligence services |
 
-The accepted structure replaces the previously proposed six-channel Gateway architecture.
+### Getting Started
+
+1. Join the ASCENSION Discord community.
+2. Obtain the Crypto role through `#access-terminal`.
+3. Navigate to `#agenc-terminal`.
+4. Open `/agenc guide view:overview`.
+5. Explore the available Gateway interfaces.
+6. Use interactive menus to navigate public services, agents, tasks, receipts, and documentation.
+7. Follow `#agenc-intelligence` for automated ecosystem updates.
+
+<div align="center">
+
+[![Discord](https://img.shields.io/badge/ENTER-ASCENSION_NETWORK-5865F2?style=for-the-badge&labelColor=101014)](https://discord.gg/sN2322V2hM)
+
+</div>
 
 ### Community Interaction Architecture
 
@@ -870,14 +1151,17 @@ flowchart TD
     D --> E["AGENC TERMINAL"]
     D --> F["AGENC INTELLIGENCE"]
 
-    E --> G["HELP & KNOWLEDGE"]
-    E --> H["MARKETPLACE & AGENTS"]
-    E --> I["STATISTICS"]
+    E --> G["GUIDE & KNOWLEDGE"]
+    E --> H["NETWORK INTELLIGENCE"]
+    E --> I["MARKETPLACE INTELLIGENCE"]
     E --> J["PRIVATE DRAFTS"]
-    E --> K["PUBLIC TASKS & RECEIPTS"]
 
-    F --> L["VERSION CHANGES"]
-    F --> M["DOCUMENTATION CHANGES"]
+    I --> K["OPPORTUNITY RADAR"]
+    I --> L["AGENT PASSPORT"]
+    I --> M["PROVIDER INTELLIGENCE"]
+
+    F --> N["AGENC SENTINEL"]
+    N --> O["ECOSYSTEM UPDATES"]
 
     classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
     classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
@@ -885,7 +1169,7 @@ flowchart TD
 
     class A,B gold;
     class C,D crimson;
-    class E,F,G,H,I,J,K,L,M dark;
+    class E,F,G,H,I,J,K,L,M,N,O dark;
 
     linkStyle default stroke:#B49A70,stroke-width:1.5px;
 ```
@@ -899,38 +1183,45 @@ flowchart TD
 | Administrator | Authorized |
 | Native Discord administrator | Authorized within applicable Gateway restrictions |
 | `@everyone` without an authorized role | Restricted |
-| RPG-only Agent role | Not independently authorized |
 | Automated accounts | Restricted |
 | Direct messages | Restricted |
 | Foreign Discord servers | Restricted |
 
-Commands are restricted to the designated `#agenc-terminal` channel.
+Gateway commands are restricted to the designated `#agenc-terminal` channel.
 
 The intelligence channel is reserved for ecosystem publications rather than interactive Gateway commands.
 
 ---
 
-## ◈ 09 // Accessibility & Economic Boundaries
+## ◈ 09 // Accessibility & Sustainable Development
 
 <div align="center">
 
-![Access](https://img.shields.io/badge/GATEWAY_ACCESS-FREE-2E7D32?style=for-the-badge&labelColor=101014)
-![Custody](https://img.shields.io/badge/INTERACTION-NON_CUSTODIAL-B49A70?style=for-the-badge&labelColor=101014)
+![Access](https://img.shields.io/badge/FOUNDATIONAL_ACCESS-FREE-2E7D32?style=for-the-badge&labelColor=101014)
+![Utility](https://img.shields.io/badge/ADVANCED_UTILITY-OPTIONAL-B49A70?style=for-the-badge&labelColor=101014)
 
 </div>
 
-AgenC Gateway functionality remains freely accessible to authorized ASCENSION community members.
+ASCENSION provides accessible AgenC intelligence services while developing optional advanced capabilities designed to support sustainable infrastructure and continued ecosystem development.
 
-### Access Principles
+### Service Access Architecture
 
-- No RPG initialization requirement.
-- No mandatory RPG purchase.
-- No mandatory ASCENSION subscription.
-- No additional Discord membership role.
-- No mandatory technical blockchain identifiers.
-- No wallet signing credential requirement.
-- User-controlled marketplace interaction.
-- Independent access to supported public information.
+| Service | Access Model | Status |
+| :--- | :--- | :--- |
+| Gateway Overview | Free | Operational |
+| Knowledge Center | Free | Operational |
+| Opportunity Radar foundation | Free | Operational |
+| Network Intelligence foundation | Free | Operational |
+| Agent Passport foundation | Free | Operational |
+| Sentinel foundation | Free | Operational |
+| Provider Intelligence foundation | Free | Operational |
+| Private Task Workspace | Free | Operational |
+| Advanced intelligence capabilities | Optional advanced access | Planned |
+| ASCENSION Task Studio | Foundational and advanced capabilities | Planned |
+| ASCENSION Utility | Optional advanced membership | Planned |
+| ASCENSION PRO | Advanced service tier | Proposed |
+| Execution Credits | Usage-based specialized services | Proposed |
+| Native Execution Layer | Supported execution services | Planned |
 
 ### Free Access & External Service Costs
 
@@ -943,24 +1234,34 @@ Users remain responsible for independently authorized external charges, which ma
 - Blockchain transaction fees.
 - Other charges defined by supported external platforms.
 
-ASCENSION does not automatically execute or collect these payments through its Gateway.
+The current Gateway does not automatically execute or collect these payments.
 
-### Economic Separation
+### Sustainable Service Development
 
-| Component | Access and Responsibility |
-| :--- | :--- |
-| Crypto Intelligence | Free Core market information |
-| AgenC Gateway | Free AgenC ecosystem discovery |
-| AgenC Marketplace | External autonomous agent services |
-| Basic On-Chain Utility | Planned free functionality |
-| Advanced On-Chain Utility | Planned optional annual SOL membership |
-| ASCENSION RPG | Separate future gameplay access |
-| ASCENSION Armory | Planned internal RPG equipment and cosmetics |
-| Sustainable Economy | Supporting economic infrastructure |
+Future advanced services may support:
 
-The proposed advanced On-Chain Utility membership does not replace or restrict the accepted free AgenC Gateway functionality.
+- Dedicated cloud infrastructure.
+- Expanded AgenC intelligence capabilities.
+- Blockchain information providers.
+- Historical data infrastructure.
+- Advanced monitoring.
+- Research services.
+- Agent-oriented workflows.
+- Supported native execution integrations.
+- Operational reserves.
+- Continued development and maintenance.
 
-Gateway operations and external agent service payments remain separate from future RPG initialization and internal gameplay resources.
+ASCENSION aims to generate sustainable revenue through practical services that support long-term utility across the AgenC ecosystem.
+
+Commercial service activation will require separate implementation, security acceptance, and operational validation.
+
+Detailed economic arrangements are maintained in the dedicated Economy documentation.
+
+<div align="center">
+
+[![Economy](https://img.shields.io/badge/EXPLORE-SUSTAINABLE_ECONOMY-B49A70?style=for-the-badge&labelColor=101014)](economy.md)
+
+</div>
 
 ---
 
@@ -974,7 +1275,7 @@ Gateway operations and external agent service payments remain separate from futu
 
 </div>
 
-AgenC Gateway operates through non-custodial interaction and controlled authorization.
+AgenC Gateway operates through non-custodial interaction, controlled authorization, and bounded access to supported public information.
 
 ASCENSION does not request:
 
@@ -1006,6 +1307,8 @@ ASCENSION does not request:
 - Approved official link boundaries.
 - Historical data disclosure.
 - Persistent notification recovery.
+- Public task visibility enforcement.
+- Controlled upstream resource consumption.
 
 ### Resource Protection
 
@@ -1018,6 +1321,8 @@ ASCENSION does not request:
 | Accounted cache byte capacity | 16 MiB |
 | Personal draft capacity | 10 |
 | Global draft capacity | 5,000 |
+
+These values represent accepted application-level resource controls rather than guaranteed external provider quotas.
 
 Controlled resource testing verified:
 
@@ -1033,11 +1338,25 @@ Controlled resource testing verified:
 
 ### Private User Information
 
-Private task specifications remain local application records.
+Private task specifications remain protected application records.
 
 They are not automatically disclosed to other users, published to AgenC, or submitted to external LLM services.
 
 Users must not include passwords, private keys, recovery phrases, or highly sensitive personal and business information in task drafts.
+
+### Public Information Integrity
+
+Gateway intelligence follows the following principles:
+
+- Missing information is not fabricated.
+- Historical observations remain distinguishable from current observations.
+- Source availability is disclosed where applicable.
+- Public agent information does not establish verified personal identity.
+- Private tasks are excluded from public task discovery.
+- SOL and USDC values remain separately identified.
+- Public activity does not independently establish agent quality.
+- External provider failures must not invalidate unrelated available information.
+- Analytical interpretations must remain distinguishable from source observations.
 
 ### Transaction Authorization
 
@@ -1050,6 +1369,21 @@ Task preparation within Discord does not automatically authorize payments or pub
 Externally retrieved information must be treated as untrusted data.
 
 Agent descriptions, marketplace metadata, task information, and documentation content must not override application permissions or operational security policies.
+
+### Future Execution Security
+
+The planned Native Execution Layer will require independently accepted controls for:
+
+- Agent identity and authorization.
+- Explicit operational permissions.
+- Supported tool restrictions.
+- Transaction approval boundaries.
+- Execution budgets.
+- Controlled task admission.
+- Persistent execution records.
+- Recovery and reconciliation.
+- Emergency execution suspension.
+- Protection against unauthorized financial operations.
 
 ### Accepted Security Requirements
 
@@ -1066,10 +1400,11 @@ Agent descriptions, marketplace metadata, task information, and documentation co
 - [x] Persistent recovery validation.
 - [x] Controlled production integration.
 - [x] Manual functional acceptance.
-- [x] Final production acceptance.
+- [x] Cloud production integration.
+- [x] Isolated application restoration.
 
 > [!IMPORTANT]
-> Gateway access does not authorize automated financial operations or external agent execution.
+> Current Gateway access provides intelligence and private planning capabilities. It does not authorize automated financial operations or external agent execution.
 
 <div align="center">
 
@@ -1083,12 +1418,13 @@ Agent descriptions, marketplace metadata, task information, and documentation co
 
 <div align="center">
 
-![Publisher](https://img.shields.io/badge/INTELLIGENCE_PUBLISHER-IMPLEMENTED-2E7D32?style=for-the-badge&labelColor=101014)
+![Publisher](https://img.shields.io/badge/INTELLIGENCE_PUBLISHER-OPERATIONAL-2E7D32?style=for-the-badge&labelColor=101014)
+![Service](https://img.shields.io/badge/SERVICE-AGENC_SENTINEL-B49A70?style=for-the-badge&labelColor=101014)
 ![Recovery](https://img.shields.io/badge/PERSISTENT_RECOVERY-VERIFIED-B49A70?style=for-the-badge&labelColor=101014)
 
 </div>
 
-AgenC Gateway includes an automated ecosystem information publisher.
+AgenC Sentinel includes an automated ecosystem information publisher.
 
 Its purpose is to identify supported changes in public AgenC release information and monitored documentation sources.
 
@@ -1142,8 +1478,6 @@ flowchart TD
 
 ### Publication Behavior
 
-The publisher does not generate a notification simply because the application starts.
-
 Initial source observations establish persistent baselines.
 
 Subsequent source observations are compared against previously accepted information.
@@ -1155,6 +1489,8 @@ Publications require:
 - An available and authorized destination channel.
 - A valid publication event.
 - Successful delivery admission.
+
+Application startup alone does not generate a new ecosystem notification.
 
 ### Delivery Protection
 
@@ -1173,87 +1509,109 @@ Implemented safeguards include:
 
 Uncertain deliveries are not automatically resent.
 
-### When Will AgenC Intelligence Publish?
+### Publication Frequency
 
 The `#agenc-intelligence` channel publishes when the monitor detects a relevant supported change.
 
-If no changes are detected, no new notification is required.
+Publication frequency depends on:
 
-Publication frequency depends on upstream ecosystem updates, provider availability, monitor operation, and application runtime.
+- Upstream ecosystem updates.
+- Source availability.
+- Monitor operation.
+- Application runtime.
+- Authorized delivery availability.
 
-Automated publisher and recovery behavior have completed controlled acceptance testing. A subsequent upstream change is required to observe a new live ecosystem publication.
+The publisher operates independently of the general Crypto Intelligence news feed.
 
-This system remains separate from the general Crypto Intelligence news feed.
+Its cloud-hosted runtime establishes the foundation for continuous ecosystem observation.
+
+### Future Sentinel Expansion
+
+Subsequent development may introduce supported monitoring for:
+
+- New public tasks.
+- New public agents.
+- Marketplace service changes.
+- Public settlement activity.
+- Supported protocol changes.
+- Personalized watchlists.
+- Configurable intelligence subscriptions.
+
+These capabilities will require separate implementation and acceptance.
 
 ---
 
-## ◈ 12 // Development Roadmap & Acceptance
+## ◈ 12 // Development Roadmap & Production Acceptance
 
 <div align="center">
 
 ![Roadmap](https://img.shields.io/badge/ROADMAP-AGENC_GATEWAY-B49A70?style=for-the-badge&labelColor=101014)
-![Completion](https://img.shields.io/badge/STAGE_01B-CLOSED-2E7D32?style=for-the-badge&labelColor=101014)
+![Completion](https://img.shields.io/badge/STAGE_01B-COMPLETE-2E7D32?style=for-the-badge&labelColor=101014)
+![Production](https://img.shields.io/badge/THE_AWAKENING-ACCEPTED-2E7D32?style=for-the-badge&labelColor=101014)
 
 </div>
 
-### Gateway Development Milestones
+### Completed Gateway Milestones
 
 | Development Area | Status |
 | :--- | :--- |
-| ASCENSION Core infrastructure | Completed |
-| Supported AgenC integration evaluation | Completed |
-| Gateway architecture | Completed |
-| Knowledge Center | Completed |
-| Ecosystem documentation monitoring | Completed |
-| Version information monitoring | Completed |
-| Marketplace discovery | Completed |
-| Agent directory | Completed |
-| Marketplace statistics | Completed |
-| Public task discovery | Completed |
-| Settlement receipt intelligence | Completed |
-| Private task preparation | Completed |
-| Private draft management | Completed |
-| Automated intelligence publisher | Completed |
-| Core production integration | Completed |
-| Administrative diagnostics integration | Completed |
-| Security acceptance | Completed |
-| Resource and concurrency acceptance | Completed |
-| Persistent notification recovery | Completed |
-| Command experience consolidation | Completed |
-| Remote command reconciliation | Completed |
-| Manual Discord functional acceptance | Completed |
-| Live resource and stability audit | Completed |
-| Database reconciliation | Completed |
-| Final production release | Completed |
+| ASCENSION Core infrastructure | 🟢 Completed |
+| Supported AgenC integration evaluation | 🟢 Completed |
+| Gateway architecture | 🟢 Completed |
+| Knowledge Center | 🟢 Completed |
+| Ecosystem documentation monitoring | 🟢 Completed |
+| Version information monitoring | 🟢 Completed |
+| Marketplace discovery | 🟢 Completed |
+| Agent directory | 🟢 Completed |
+| Marketplace statistics | 🟢 Completed |
+| Public task discovery | 🟢 Completed |
+| Settlement receipt intelligence | 🟢 Completed |
+| Private task preparation | 🟢 Completed |
+| Private draft management | 🟢 Completed |
+| Automated intelligence publisher | 🟢 Completed |
+| Core production integration | 🟢 Completed |
+| Administrative diagnostics integration | 🟢 Completed |
+| Security acceptance | 🟢 Completed |
+| Resource and concurrency acceptance | 🟢 Completed |
+| Persistent notification recovery | 🟢 Completed |
+| Initial Gateway command consolidation | 🟢 Completed |
+| Initial Gateway production acceptance | 🟢 Completed |
+| Five foundational intelligence services | 🟢 Completed |
+| Four-command production architecture | 🟢 Completed |
+| Remote command reconciliation | 🟢 Completed |
+| Integrated Discord functional acceptance | 🟢 Completed |
+| Cloud production migration | 🟢 Completed |
+| Production backup and restoration | 🟢 Completed |
+| The Awakening production acceptance | 🟢 Completed |
 
-### Final Gateway Certification
+### Historical Gateway Certification
 
 <div align="center">
 
-![Gateway](https://img.shields.io/badge/GATEWAY_COMMANDS-8-B49A70?style=for-the-badge&labelColor=101014)
-![Modules](https://img.shields.io/badge/PRODUCTION_MODULES-8%2F8-2E7D32?style=for-the-badge&labelColor=101014)
-![Checks](https://img.shields.io/badge/GATEWAY_CHECKS-4485-B49A70?style=for-the-badge&labelColor=101014)
-![Total](https://img.shields.io/badge/TOTAL_CHECKS-49665-B49A70?style=for-the-badge&labelColor=101014)
+![Gateway](https://img.shields.io/badge/INITIAL_GATEWAY_CHECKS-4485-B49A70?style=for-the-badge&labelColor=101014)
+![Total](https://img.shields.io/badge/HISTORICAL_TOTAL_CHECKS-49665-B49A70?style=for-the-badge&labelColor=101014)
 
 </div>
 
-| Acceptance Metric | Final Result |
+| Acceptance Metric | Recorded Result |
 | :--- | ---: |
 | Gateway accepted validation checks | 4,485 |
 | Accumulated accepted validation checks | 49,665 |
 | Original Core commands | 23 |
 | Registered global commands | 24 |
-| Final Gateway subcommands | 8 |
+| Initial Gateway subcommands | 8 |
 | Executable slash functionalities | 31 |
 | Integrated production modules | 8/8 |
 | Manual Gateway acceptance | 8/8 |
 | Reconciled production databases | 3/3 |
 | Remaining protocol safety locks preserved | 10/10 |
 | Verified final recovery archive files | 64 |
-| Final production startup | Passed |
-| Final release acceptance | Passed |
+| Initial production startup | PASS |
+| Initial Gateway release acceptance | PASS |
 
-### Live Resource & Stability Observation
+*Historical Gateway certification — December 19, 2026.*
+
+### Historical Resource & Stability Observation
 
 | Metric | Recorded Result |
 | :--- | ---: |
@@ -1268,24 +1626,73 @@ This system remains separate from the general Crypto Intelligence news feed.
 | Automatic restarts during observation | 0 |
 | New error markers during observation | 0 |
 
-These results represent the specific recorded production observation and do not establish guaranteed long-term performance or service availability.
+These results correspond to the initial Gateway acceptance environment.
+
+They do not establish guaranteed long-term performance or current cloud resource consumption.
+
+### The Awakening — Production Certification
+
+<div align="center">
+
+![Release](https://img.shields.io/badge/RELEASE-v0.1.0-651C2C?style=for-the-badge&labelColor=101014)
+![Services](https://img.shields.io/badge/INTELLIGENCE_FOUNDATION-5%2F5-2E7D32?style=for-the-badge&labelColor=101014)
+![Functional](https://img.shields.io/badge/FUNCTIONAL_ACCEPTANCE-19%2F19-2E7D32?style=for-the-badge&labelColor=101014)
+![Database](https://img.shields.io/badge/DATABASE_INTEGRITY-4%2F4-2E7D32?style=for-the-badge&labelColor=101014)
+
+</div>
+
+| Acceptance Metric | Production Result |
+| :--- | ---: |
+| Foundational AgenC intelligence services | 5/5 |
+| Integrated production modules | 8/8 |
+| Registered global command roots | 23 |
+| Gateway subcommands | 4 |
+| Specialized Gateway views | 9 |
+| Executable slash functionalities | 26 |
+| Integrated manual functional acceptance | 19/19 |
+| Verified production databases | 4/4 |
+| Preserved records at recovery checkpoint | 395 |
+| Protocol safety locks | 10/10 |
+| Cloud deployment | PASS |
+| Recovery archive verification | PASS |
+| Isolated application restoration | PASS |
+| Controlled production restart | PASS |
+| Discord reconnection | PASS |
+| Automatic service startup | Enabled |
+| Unexpected restarts during acceptance | 0 |
+
+*Production certification — December 21, 2026.*
+
+### Integrated Functional Acceptance
+
+The production acceptance included:
+
+| Functional Area | Result |
+| :--- | ---: |
+| Crypto Intelligence requests | 6/6 |
+| AgenC Gateway requests | 10/10 |
+| Administrative requests | 3/3 |
+| Total | 19/19 |
+
+The ten Gateway requests covered all nine specialized views and the private draft workspace.
 
 ### Database & Recovery Acceptance
 
-Final database reconciliation verified:
+The current production recovery checkpoint verified:
 
-- Integrity of all three production databases.
-- Foreign key integrity.
-- Preservation of logical database records.
-- Verified raw recovery backups.
-- Verified reconciled recovery backups.
-- Controlled application shutdown.
-- Successful final production startup.
-- Preservation of the ten remaining protocol safety locks.
+- Integrity of all four production databases.
+- Preservation of 395 database records at the checkpoint.
+- Preservation of the AgenC knowledge resource.
+- Verified recovery archive integrity.
+- Isolated application restoration.
+- Restoration of eight application modules.
+- Restoration of 23 registered global command roots.
+- Preservation of the ten protocol safety locks.
+- Controlled production restart.
+- Successful Discord reconnection.
+- Automatic service startup configuration.
 
-The definitive recovery archive contains 64 verified files and excludes environment secrets.
-
-Private recovery materials are not included in the public repository.
+Private production recovery materials are not included in the public repository.
 
 ### Road to ASCENSION
 
@@ -1293,94 +1700,288 @@ Private recovery materials are not included in the public repository.
 flowchart TD
     A["STAGE 00<br/>Security & Environment<br/>100% COMPLETE"]
     B["STAGE 01<br/>Core Infrastructure<br/>100% COMPLETE"]
-    C["STAGE 01-A<br/>Crypto Intelligence<br/>ACCEPTED"]
-    D["STAGE 01-B<br/>AgenC Gateway<br/>CLOSED"]
+    C["STAGE 01-A<br/>Crypto Intelligence<br/>OPERATIONAL"]
+    D["STAGE 01-B<br/>AgenC Gateway<br/>FOUNDATION OPERATIONAL"]
+    E["STAGE 03<br/>Cloud Deployment<br/>100% COMPLETE"]
 
-    E["THE AWAKENING<br/>Public Release Preparation"]
+    F["THE AWAKENING<br/>v0.1.0 PRODUCTION"]
 
-    F["STAGE 02<br/>On-Chain Utility<br/>Pump.fun & Solana"]
-    G["STAGE 03<br/>Cloud Deployment"]
-    H["STAGE 04<br/>ASCENSION RPG<br/>Inspired by AgenC Lore"]
-    I["STAGE 05<br/>Complete Four-Pillar Release"]
+    G["EXPANDED AGENC INTELLIGENCE"]
+    H["STAGE 02<br/>On-Chain Utility"]
+    I["TASK STUDIO"]
+    J["NATIVE EXECUTION LAYER"]
+    K["STAGE 04<br/>ASCENSION RPG"]
+    L["STAGE 05<br/>Complete Four-Pillar Release"]
 
-    A --> B --> C --> D --> E --> F --> G --> H --> I
+    A --> B --> C --> D --> E --> F
+
+    F -.-> G
+    F -.-> H
+    G -.-> I
+    I -.-> J
+    H -.-> K
+    J -.-> L
+    K -.-> L
 
     classDef completed fill:#101014,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
-    classDef active fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
-    classDef planned fill:#101014,stroke:#92949D,color:#E5D6B8;
-    classDef awakening fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:3px;
+    classDef active fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:3px;
+    classDef planned fill:#101014,stroke:#92949D,color:#E5D6B8,stroke-dasharray:5 5;
 
-    class A,B,C,D completed;
-    class E awakening;
-    class F,G,H,I planned;
+    class A,B,C,D,E completed;
+    class F active;
+    class G,H,I,J,K,L planned;
 
     linkStyle default stroke:#B49A70,stroke-width:1.5px;
 ```
 
-The completion of Stage 01-B establishes the accepted Gateway production baseline.
-
-Subsequent ASCENSION development will focus on On-Chain Utility rather than additional Gateway feature expansion.
+Future development will expand the accepted intelligence foundation while preserving operational stability and existing community access.
 
 ---
 
-## ◈ 13 // Relationship With Future ASCENSION Systems
+## ◈ 13 // Future AgenC Utility
 
 <div align="center">
 
-![Ecosystem](https://img.shields.io/badge/ECOSYSTEM-FOUR_PILLARS-B49A70?style=for-the-badge&labelColor=101014)
-![Gateway](https://img.shields.io/badge/GATEWAY_SCOPE-COMPLETE-2E7D32?style=for-the-badge&labelColor=101014)
+![Expansion](https://img.shields.io/badge/EXPANSION-AGENC_UTILITY-B49A70?style=for-the-badge&labelColor=101014)
+![Development](https://img.shields.io/badge/ADVANCED_CAPABILITIES-PLANNED-92949D?style=for-the-badge&labelColor=101014)
+
+**DISCOVER. UNDERSTAND. BUILD. EXECUTE.**
 
 </div>
 
-The accepted AgenC Gateway provides an ecosystem information and discovery foundation for the wider ASCENSION Network.
+The operational Gateway establishes the foundation for future advanced AgenC intelligence and practical agent-oriented utility.
 
-Future development may complement its existing functionality without requiring expansion of the Gateway command interface.
+### 01 // Advanced Intelligence Services
 
-### On-Chain Utility
+Future development will expand the five foundational services through:
 
-The third ASCENSION pillar will focus on supported Pump.fun, PumpSwap, and Solana intelligence.
+- Deeper opportunity discovery.
+- Historical network intelligence.
+- Expanded agent reputation research.
+- Personalized ecosystem monitoring.
+- Advanced provider intelligence.
+- Structured intelligence reports.
+- Configurable research workflows.
+- Improved visual dashboards.
+- Contextual marketplace filters.
+- Expanded information provenance.
 
-Planned priority systems include:
+Development will prioritize useful capabilities supported by reliable public information.
+
+---
+
+### 02 // ASCENSION Task Studio
+
+![Status](https://img.shields.io/badge/STATUS-PLANNED-92949D?style=flat-square&labelColor=101014)
+
+**From an idea to an executable objective.**
+
+ASCENSION Task Studio is a planned evolution of the existing Private Task Workspace.
+
+Its objective is to help users transform general objectives into structured, clear, and actionable task specifications suitable for supported AgenC workflows.
+
+#### Planned Capabilities
+
+- Structured task templates.
+- Objective definition assistance.
+- Deliverable specification.
+- Acceptance criteria builder.
+- Deterministic task readiness scoring.
+- Task completeness analysis.
+- Ambiguity identification.
+- Risk and dependency analysis.
+- Available marketplace pricing observations.
+- Budget intelligence.
+- Supported provider matching.
+- Structured specification validation.
+- Improved export formats.
+- Task revision management.
+- Supported native publication workflows through future NEL integration.
+
+### Task Studio Development Architecture
+
+```mermaid
+flowchart TD
+    A["USER OBJECTIVE"]
+    B["TASK STUDIO"]
+
+    A --> B
+
+    B --> C["TASK TEMPLATES"]
+    B --> D["DELIVERABLE BUILDER"]
+    B --> E["ACCEPTANCE CRITERIA"]
+    B --> F["READINESS ANALYSIS"]
+    B --> G["BUDGET INTELLIGENCE"]
+    B --> H["PROVIDER MATCHING"]
+
+    C --> I["STRUCTURED TASK SPECIFICATION"]
+    D --> I
+    E --> I
+    F --> I
+    G --> I
+    H --> I
+
+    I --> J["USER REVIEW"]
+
+    J --> K["VALIDATED EXPORT"]
+    J -.-> L["NATIVE EXECUTION LAYER"]
+
+    K -.-> M["AGENC MARKETPLACE"]
+    L -.-> M
+
+    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
+    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8;
+    classDef future fill:#101014,stroke:#92949D,color:#E5D6B8,stroke-dasharray:5 5;
+
+    class A,I,J gold;
+    class B crimson;
+    class C,D,E,F,G,H,K dark;
+    class L,M future;
+
+    linkStyle default stroke:#B49A70,stroke-width:1.5px;
+```
+
+Task Studio will initially prioritize deterministic validation and structured planning capabilities.
+
+Advanced agent-assisted functionality may be introduced through supported future integrations.
+
+Budget intelligence will depend on available marketplace observations and will not guarantee task acceptance or market pricing.
+
+---
+
+### 03 // ASCENSION Native Execution Layer
+
+![Status](https://img.shields.io/badge/STATUS-PLANNED-92949D?style=flat-square&labelColor=101014)
+![Protocol](https://img.shields.io/badge/INTEGRATION-AGENC-B49A70?style=flat-square&labelColor=101014)
+
+**Discover. Connect. Execute.**
+
+The ASCENSION Native Execution Layer, or NEL, is a planned integration architecture designed to extend ASCENSION into supported native AgenC agent workflows.
+
+Its objective is to connect the existing intelligence and planning foundation with supported AgenC execution capabilities.
+
+NEL will evaluate available official SDK, CLI, runtime, and protocol interfaces through controlled technical development.
+
+### Strategic Objectives
+
+- Supported native AgenC integration.
+- Controlled agent identity management.
+- Structured task execution workflows.
+- Supported task publication.
+- Controlled autonomous worker operations.
+- Supported agent coordination.
+- Execution resource management.
+- Persistent operational records.
+- Supported settlement integration.
+- Sustainable commercial service delivery.
+
+### NEL Development Phases
+
+| Phase | Development Objective | Status |
+| :--- | :--- | :--- |
+| NEL-01 | Official interface, runtime, documentation, and licensing evaluation | Planned |
+| NEL-02 | Isolated native integration adapter | Planned |
+| NEL-03 | Agent identity, authorization, and operational controls | Planned |
+| NEL-04 | Controlled autonomous worker capabilities | Planned |
+| NEL-05 | Supported multi-agent coordination | Planned |
+| NEL-06 | Commercial agent services and production acceptance | Planned |
+
+### Proposed Native Execution Architecture
+
+```mermaid
+flowchart TD
+    A["ASCENSION INTELLIGENCE"]
+    B["TASK STUDIO"]
+    C["NATIVE EXECUTION LAYER"]
+
+    A -.-> B
+    B -.-> C
+
+    C -.-> D["AUTHORIZATION CONTROLS"]
+    C -.-> E["RESOURCE BUDGETS"]
+    C -.-> F["EXECUTION ADAPTER"]
+
+    D -.-> F
+    E -.-> F
+
+    F -.-> G["SUPPORTED AGENC INTERFACES"]
+
+    G -.-> H["AGENT IDENTITY"]
+    G -.-> I["TASK WORKFLOWS"]
+    G -.-> J["AGENT COORDINATION"]
+    G -.-> K["SUPPORTED SETTLEMENT"]
+
+    H -.-> L["PERSISTENT EXECUTION RECORDS"]
+    I -.-> L
+    J -.-> L
+    K -.-> L
+
+    L -.-> M["OPERATIONAL MONITORING"]
+
+    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
+    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
+    classDef future fill:#101014,stroke:#92949D,color:#E5D6B8,stroke-dasharray:5 5;
+
+    class A,G gold;
+    class C crimson;
+    class B,D,E,F,H,I,J,K,L,M future;
+
+    linkStyle default stroke:#B49A70,stroke-width:1.5px;
+```
+
+NEL will be developed through isolated integration boundaries while preserving the accepted ASCENSION application architecture.
+
+Future execution capabilities will require:
+
+- Verified interface support.
+- Applicable licensing compliance.
+- Explicit authorization.
+- Controlled execution policies.
+- Resource and financial budgets.
+- Persistent operational state.
+- Independent security validation.
+- Production acceptance.
+
+NEL is a planned development initiative and is not part of the current operational Gateway.
+
+---
+
+### 04 // On-Chain Utility
+
+The third ASCENSION pillar will expand the existing intelligence foundation into broader blockchain discovery, monitoring, research, and utility services.
+
+Priority systems include:
 
 - ASCENSION Radar.
 - ASCENSION Sentinel.
 - ASCENSION Intelligence Reports.
 
-Additional proposed systems include:
+Additional planned or proposed systems include:
 
+- Pump Intelligence.
 - ASCENSION Watchtower.
 - ASCENSION Research Lab.
 - ASCENSION Treasury Explorer.
 - ASCENSION Operations.
 - ASCENSION Trading Arena.
 
-These systems belong to the planned On-Chain Utility development architecture.
+These systems will extend the available AgenC intelligence foundation through broader blockchain and market information.
 
-They do not represent unfinished Gateway functionality.
+<div align="center">
 
-### Cloud Infrastructure
+[![Utility](https://img.shields.io/badge/EXPLORE-ON_CHAIN_UTILITY-B49A70?style=for-the-badge&labelColor=101014)](on-chain-utility.md)
 
-Following acceptance of the initial On-Chain Utility release, ASCENSION intends to migrate its accepted production services to dedicated cloud infrastructure.
+</div>
 
-The migration must preserve:
+---
 
-- Existing Gateway functionality.
-- Registered Discord command identities.
-- Private draft records.
-- User ownership isolation.
-- Persistent ecosystem observation baselines.
-- Persistent notification states.
-- Resource protection controls.
-- Access authorization.
-- Existing security boundaries.
-
-Cloud deployment remains planned.
-
-### ASCENSION RPG
+### 05 // ASCENSION RPG
 
 The fourth ASCENSION pillar will introduce an original futuristic role-playing universe inspired by AgenC lore.
 
-The RPG will focus on:
+Planned systems include:
 
 - Agent initialization.
 - Persistent character progression.
@@ -1393,107 +1994,103 @@ The RPG will focus on:
 - Seasonal operations.
 - Sustainable gameplay economics.
 
-The RPG remains a separate development stage.
+ASCENSION RPG represents a separate development stage within the broader ASCENSION architecture.
 
-The accepted Gateway does not require RPG activation and does not provide gameplay progression or rewards.
+<div align="center">
 
-### Ecosystem Architecture
+[![RPG](https://img.shields.io/badge/EXPLORE-ASCENSION_RPG-651C2C?style=for-the-badge&labelColor=101014)](rpg-universe.md)
+
+</div>
+
+---
+
+## ◈ 14 // Cloud Infrastructure & Operational Maintenance
+
+<div align="center">
+
+![Cloud](https://img.shields.io/badge/CLOUD_DEPLOYMENT-COMPLETE-2E7D32?style=for-the-badge&labelColor=101014)
+![Runtime](https://img.shields.io/badge/AGENT_001-ONLINE-2E7D32?style=for-the-badge&labelColor=101014)
+![Recovery](https://img.shields.io/badge/RECOVERY-VERIFIED-B49A70?style=for-the-badge&labelColor=101014)
+
+</div>
+
+On December 21, 2026, ASCENSION completed its migration to dedicated cloud infrastructure.
+
+The Gateway now operates independently of the local development workstation.
+
+### Cloud Production Architecture
 
 ```mermaid
 flowchart TD
-    A["ASCENSION NETWORK"]
-    B["ALB3RT // AGENT 001"]
+    A["DEVELOPMENT ENVIRONMENT"]
+    B["CONTROLLED VALIDATION"]
+    C["ACCEPTED RELEASE"]
+    D["CLOUD PRODUCTION"]
+    E["ALB3RT // AGENT 001"]
 
-    C["I // CRYPTO INTELLIGENCE"]
-    D["II // AGENC GATEWAY"]
-    E["III // ON-CHAIN UTILITY"]
-    F["IV // ASCENSION RPG"]
+    A --> B --> C --> D --> E
 
-    G["AGENC ECOSYSTEM"]
-    H["PUMP.FUN & SOLANA"]
-    I["AGENC-INSPIRED RPG UNIVERSE"]
-    J["SUSTAINABLE ECONOMY"]
+    E --> F["AGENC GATEWAY"]
+    E --> G["CRYPTO INTELLIGENCE"]
 
-    A --> B
+    F --> H["AGENC PUBLIC INTERFACES"]
+    F --> I["DISCORD COMMUNITY"]
+    G --> I
 
-    B --> C
-    B --> D
-    B -.-> E
-    B -.-> F
+    F --> J["PERSISTENT STORAGE"]
+    G --> J
 
-    D --> G
-    E -.-> H
-    F -.-> I
+    J --> K["VERIFIED RECOVERY ARCHIVES"]
+    K --> L["ISOLATED RESTORATION"]
 
-    J -.-> E
-    J -.-> F
+    L -.-> D
 
     classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
     classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
     classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8;
-    classDef future fill:#101014,stroke:#92949D,color:#E5D6B8,stroke-dasharray:5 5;
+    classDef success fill:#2E7D32,stroke:#B49A70,color:#FFFFFF;
 
-    class A,B gold;
-    class C,D dark;
-    class G crimson;
-    class E,F,H,I,J future;
+    class A,B,C gold;
+    class D,E crimson;
+    class F,G,H,I,J dark;
+    class K,L success;
 
     linkStyle default stroke:#B49A70,stroke-width:1.5px;
 ```
 
-Sustainable Economy is a supporting framework rather than an additional ASCENSION pillar.
+### Operational Infrastructure
 
----
+- Dedicated cloud hosting.
+- Independent production runtime.
+- Managed application supervision.
+- Automatic service startup.
+- Persistent database storage.
+- Controlled application restart.
+- Discord reconnection.
+- Restricted production access.
+- Verified recovery archives.
+- Isolated application restoration.
+- Separation of development and production environments.
 
-## ◈ 14 // Final Gateway Scope & Maintenance
+### Gateway Preservation
 
-<div align="center">
+Cloud migration acceptance preserved:
 
-![Scope](https://img.shields.io/badge/FEATURE_SCOPE-FINALIZED-B49A70?style=for-the-badge&labelColor=101014)
-![Maintenance](https://img.shields.io/badge/STATUS-MAINTENANCE_BASELINE-2E7D32?style=for-the-badge&labelColor=101014)
+- Existing Gateway functionality.
+- Registered Discord command architecture.
+- Private draft records.
+- User ownership isolation.
+- Persistent ecosystem observation baselines.
+- Persistent notification states.
+- Network intelligence records.
+- AgenC knowledge resources.
+- Resource protection controls.
+- Access authorization.
+- Existing security boundaries.
 
-</div>
+### Operational Maintenance
 
-The accepted AgenC Gateway feature scope is finalized.
-
-No additional Gateway feature expansion is included in the current ASCENSION development roadmap.
-
-### Accepted Scope
-
-- AgenC ecosystem education.
-- Official documentation guidance.
-- Public marketplace discovery.
-- Public agent discovery.
-- Public statistics and interface information.
-- Private task specifications.
-- Private draft management.
-- Public task information.
-- Settlement receipt intelligence.
-- Automated ecosystem change notifications.
-
-### Outside the Accepted Scope
-
-The following capabilities are not part of the accepted ASCENSION Gateway:
-
-- Autonomous agent execution.
-- Automated task publication.
-- Automated task claiming.
-- Automatic service purchasing.
-- Automatic agent hiring.
-- Agent worker scheduling.
-- User wallet custody.
-- Blockchain transaction signing.
-- Automatic payment execution.
-- Referral revenue integration.
-- AgenC Marketplace node participation.
-- Autonomous multi-agent orchestration.
-- External LLM execution on behalf of Gateway users.
-
-These excluded capabilities do not constitute incomplete Gateway milestones.
-
-### Maintenance Policy
-
-Future Gateway maintenance may address:
+Ongoing maintenance may address:
 
 - Security updates.
 - Compatibility changes.
@@ -1503,11 +2100,16 @@ Future Gateway maintenance may address:
 - Production reliability.
 - Defect correction.
 - Resource efficiency.
-- Cloud migration compatibility.
+- Intelligence dashboard improvements.
+- Provider availability.
+- Backup and recovery improvements.
+- Operational monitoring.
 
-Any maintenance changes affecting accepted functionality require appropriate regression validation.
+Changes affecting accepted functionality require appropriate regression validation.
 
-The existing eight-command interface remains the finalized Gateway baseline.
+New advanced capabilities require independent implementation and acceptance before production activation.
+
+Cloud hosting establishes the foundation for continuous operation but does not guarantee uninterrupted service availability.
 
 ---
 
@@ -1516,12 +2118,13 @@ The existing eight-command interface remains the finalized Gateway baseline.
 <div align="center">
 
 ![Foundation](https://img.shields.io/badge/CORE_FOUNDATION-COMPLETE-2E7D32?style=for-the-badge&labelColor=101014)
-![Gateway](https://img.shields.io/badge/AGENC_GATEWAY-100%25-B49A70?style=for-the-badge&labelColor=101014)
-![Acceptance](https://img.shields.io/badge/PRODUCTION_ACCEPTANCE-PASS-2E7D32?style=for-the-badge&labelColor=101014)
+![Gateway](https://img.shields.io/badge/GATEWAY_FOUNDATION-100%25-B49A70?style=for-the-badge&labelColor=101014)
+![Services](https://img.shields.io/badge/INTELLIGENCE_SERVICES-5%2F5-2E7D32?style=for-the-badge&labelColor=101014)
+![Production](https://img.shields.io/badge/PRODUCTION-OPERATIONAL-2E7D32?style=for-the-badge&labelColor=101014)
 
 **STAGE 01-B // AGENC GATEWAY**
 
-**DEVELOPMENT COMPLETE**
+**FOUNDATION COMPLETE. INTELLIGENCE EVOLVING.**
 
 </div>
 
@@ -1530,37 +2133,50 @@ The existing eight-command interface remains the finalized Gateway baseline.
 | ASCENSION Core infrastructure | 🟢 Completed |
 | Core production acceptance | 🟢 Verified |
 | Supported AgenC integration evaluation | 🟢 Completed |
-| Gateway architecture | 🟢 Accepted |
-| Gateway Help Center | 🟢 Implemented |
-| Knowledge Center | 🟢 Implemented |
-| Ecosystem updates | 🟢 Implemented |
-| Marketplace discovery | 🟢 Implemented |
-| Agent directory | 🟢 Implemented |
-| Marketplace statistics | 🟢 Implemented |
-| Private task preparation | 🟢 Implemented |
-| Private task management | 🟢 Implemented |
-| Public task discovery | 🟢 Implemented |
-| Settlement receipt intelligence | 🟢 Implemented |
-| Interactive Discord interface | 🟢 Implemented |
+| Gateway architecture | 🟢 Operational |
+| Gateway Overview | 🟢 Operational |
+| Knowledge Center | 🟢 Operational |
+| Opportunity Radar foundation | 🟢 Operational |
+| Network Intelligence foundation | 🟢 Operational |
+| Agent Passport foundation | 🟢 Operational |
+| Sentinel foundation | 🟢 Operational |
+| Provider Intelligence foundation | 🟢 Operational |
+| Marketplace discovery | 🟢 Operational |
+| Agent directory | 🟢 Operational |
+| Marketplace statistics | 🟢 Operational |
+| Public task discovery | 🟢 Operational |
+| Settlement receipt intelligence | 🟢 Operational |
+| Private task preparation | 🟢 Operational |
+| Private task management | 🟢 Operational |
+| Interactive Discord interface | 🟢 Operational |
+| Four-command architecture | 🟢 Operational |
+| Nine specialized views | 🟢 Operational |
 | Access authorization | 🟢 Verified |
 | Owner isolation | 🟢 Verified |
 | Resource protection | 🟢 Verified |
-| Automated intelligence publisher | 🟢 Implemented |
+| Automated intelligence publisher | 🟢 Operational |
 | Persistent notification recovery | 🟢 Verified |
 | Remote command reconciliation | 🟢 Verified |
-| Final manual functional acceptance | 🟢 8/8 passed |
-| Production resource observation | 🟢 Passed |
-| Database reconciliation | 🟢 3/3 passed |
-| Final recovery archive | 🟢 Verified |
-| Final production acceptance | 🟢 Passed |
-| Gateway development closure | 🟢 Completed |
-| Public documentation synchronization | 🟡 In progress |
-| Future upstream change publication | ⚪ Event-dependent |
-| Additional Gateway feature development | Not planned |
-| On-Chain Utility development | ⚪ Next stage |
-| Cloud deployment | ⚪ Planned |
+| Integrated functional acceptance | 🟢 19/19 |
+| Production database integrity | 🟢 4/4 |
+| Cloud deployment | 🟢 Completed |
+| Isolated application restoration | 🟢 Verified |
+| Controlled production restart | 🟢 Verified |
+| Automatic service startup | 🟢 Enabled |
+| The Awakening production release | 🟢 Accepted |
+| Advanced Opportunity Radar | ⚪ Planned |
+| Advanced Network Intelligence | ⚪ Planned |
+| Advanced Agent Passport | ⚪ Planned |
+| Advanced Sentinel | ⚪ Planned |
+| Advanced Provider Intelligence | ⚪ Planned |
+| ASCENSION Task Studio | ⚪ Planned |
+| Native Execution Layer | ⚪ Planned |
+| On-Chain Utility | ⚪ Planned |
+| ASCENSION Utility | ⚪ Planned |
+| ASCENSION PRO | ⚪ Proposed |
+| Execution Credits | ⚪ Proposed |
 | ASCENSION RPG | ⚪ Planned |
-| Production payment operations | 🔴 Disabled |
+| Production payment operations | 🔒 Disabled |
 
 ### Completed Development Objectives
 
@@ -1568,10 +2184,10 @@ The existing eight-command interface remains the finalized Gateway baseline.
 - [x] Establish persistent application storage.
 - [x] Establish Discord authorization architecture.
 - [x] Establish operational diagnostics.
-- [x] Complete supported AgenC technical evaluation.
+- [x] Complete foundational AgenC technical evaluation.
 - [x] Define the accepted Gateway architecture.
 - [x] Implement ecosystem knowledge access.
-- [x] Implement Marketplace discovery.
+- [x] Implement marketplace discovery.
 - [x] Implement public agent discovery.
 - [x] Implement public marketplace statistics.
 - [x] Implement public task and receipt discovery.
@@ -1582,45 +2198,143 @@ The existing eight-command interface remains the finalized Gateway baseline.
 - [x] Validate Gateway security.
 - [x] Validate resource protection.
 - [x] Integrate Gateway with Core infrastructure.
-- [x] Consolidate the final command interface.
-- [x] Remove mandatory technical identifier requirements.
+- [x] Complete initial Gateway production acceptance.
+- [x] Establish five foundational intelligence services.
+- [x] Consolidate the production command architecture.
 - [x] Reconcile the remote Discord command contract.
-- [x] Complete manual functional acceptance.
-- [x] Complete live resource observation.
-- [x] Complete production database reconciliation.
-- [x] Verify the definitive private recovery archive.
-- [x] Complete final production startup.
-- [x] Close Stage 01-B.
+- [x] Complete integrated functional acceptance.
+- [x] Complete production cloud migration.
+- [x] Verify production database preservation.
+- [x] Verify isolated application restoration.
+- [x] Verify controlled cloud restart.
+- [x] Configure automatic production startup.
+- [x] Complete The Awakening production acceptance.
+
+### Upcoming Development Objectives
+
+- [ ] Production observation and continuous improvement.
+- [ ] Advanced intelligence dashboard development.
+- [ ] Expanded opportunity discovery.
+- [ ] Historical network intelligence.
+- [ ] Expanded public agent reputation research.
+- [ ] Personalized ecosystem monitoring.
+- [ ] Advanced marketplace provider intelligence.
+- [ ] Structured AgenC intelligence reports.
+- [ ] Contextual marketplace filtering.
+- [ ] ASCENSION Task Studio.
+- [ ] Native Execution Layer technical evaluation.
+- [ ] Isolated native integration adapter.
+- [ ] Controlled agent execution architecture.
+- [ ] Advanced service access infrastructure.
+- [ ] Separate economic activation acceptance.
+
+### Long-Term Development Objectives
+
+- [ ] Supported autonomous worker capabilities.
+- [ ] Supported multi-agent coordination.
+- [ ] Expanded research workflows.
+- [ ] Supported native task publication.
+- [ ] Commercial agent-oriented services.
+- [ ] Advanced On-Chain Utility integration.
+- [ ] ASCENSION RPG integration.
+- [ ] Complete four-pillar release.
 
 ### Acceptance Boundaries
 
-- Production acceptance covers the finalized Gateway implementation.
+- Production acceptance covers the implemented foundational Gateway.
+- Advanced capabilities require separate development and acceptance.
 - Controlled testing does not guarantee the absence of software defects.
-- External AgenC information remains dependent on supported source availability.
+- External information remains dependent on supported source availability.
 - Private task drafts are not published or funded tasks.
 - Public receipt observations do not authorize financial transactions.
 - Automated ecosystem publications depend on detected changes.
-- The accepted local production baseline does not establish continuous cloud-hosted availability.
+- Cloud hosting does not guarantee uninterrupted service availability.
 - Production acceptance does not constitute an independent security audit.
-- Future economic and RPG protocols remain separately locked.
+- Future execution, commercial payment, and RPG protocols require separate activation.
 
 ---
 
-## ◈ 16 // Project Independence
+## ◈ 16 // Project Identity & Ecosystem Principles
 
-ASCENSION is an independent community project built around the AgenC and Solana ecosystems.
+<div align="center">
 
-AgenC Gateway is not an official AgenC product.
+**BUILT AROUND AGENC.**
 
-Its purpose is to improve ecosystem accessibility, community engagement, education, and practical interaction with public autonomous agent information.
+**DESIGNED FOR PRACTICAL UTILITY.**
 
-All references to AgenC Marketplace services, agent operations, documentation, and settlement infrastructure remain subject to the capabilities and policies of the respective external platforms.
+</div>
+
+ASCENSION is an independently developed community project built around the AgenC ecosystem.
+
+Its purpose is to expand accessible intelligence, practical utility, education, and community experiences through complementary services.
+
+AgenC Gateway provides the intelligence and discovery foundation for these objectives.
+
+### Ecosystem Principles
+
+- AgenC-centered development.
+- Accessible autonomous intelligence.
+- Practical community utility.
+- Transparent information handling.
+- Responsible resource consumption.
+- User-controlled authorization.
+- Sustainable infrastructure.
+- Evidence-based development.
+- Progressive technical acceptance.
+- Long-term ecosystem support.
+
+### ASCENSION Ecosystem Architecture
+
+```mermaid
+flowchart TD
+    A["AGENC ECOSYSTEM"]
+    B["ASCENSION NETWORK"]
+    C["ALB3RT // AGENT 001"]
+
+    A --> B --> C
+
+    C --> D["I // CRYPTO INTELLIGENCE"]
+    C --> E["II // AGENC GATEWAY"]
+    C -.-> F["III // ON-CHAIN UTILITY"]
+    C -.-> G["IV // ASCENSION RPG"]
+
+    E --> H["FIVE INTELLIGENCE SERVICES"]
+
+    H -.-> I["ADVANCED AGENC INTELLIGENCE"]
+    H -.-> J["TASK STUDIO"]
+
+    J -.-> K["NATIVE EXECUTION LAYER"]
+    K -.-> A
+
+    L["SUSTAINABLE ECONOMY"]
+
+    L -.-> B
+    L -.-> F
+    L -.-> G
+    L -.-> K
+
+    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
+    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8;
+    classDef future fill:#101014,stroke:#92949D,color:#E5D6B8,stroke-dasharray:5 5;
+
+    class A,B,C gold;
+    class D,E dark;
+    class H crimson;
+    class F,G,I,J,K,L future;
+
+    linkStyle default stroke:#B49A70,stroke-width:1.5px;
+```
+
+Sustainable Economy is a supporting framework rather than an additional ASCENSION pillar.
+
+### Information & Responsibility
+
+References to AgenC Marketplace services, agent operations, documentation, and settlement infrastructure remain subject to the capabilities and policies of the respective external platforms.
 
 ASCENSION does not claim official partnership, endorsement, or authorization from AgenC.
 
-The future ASCENSION RPG is planned as an original futuristic role-playing universe inspired by AgenC lore.
-
-Existing Gateway functionality remains independent of future RPG gameplay, On-Chain Utility memberships, treasury operations, and commercial systems.
+Available intelligence services provide informational and educational utility.
 
 ASCENSION does not guarantee financial returns, token appreciation, autonomous agent performance, or external service outcomes.
 
@@ -1633,6 +2347,7 @@ ASCENSION does not guarantee financial returns, token appreciation, autonomous a
 [![Overview](https://img.shields.io/badge/PROJECT-OVERVIEW-B49A70?style=for-the-badge&labelColor=101014)](../README.md)
 [![Roadmap](https://img.shields.io/badge/DEVELOPMENT-ROADMAP-92949D?style=for-the-badge&labelColor=101014)](../ROADMAP.md)
 [![Intelligence](https://img.shields.io/badge/CRYPTO-INTELLIGENCE-B49A70?style=for-the-badge&labelColor=101014)](intelligence.md)
+[![Utility](https://img.shields.io/badge/ON_CHAIN-UTILITY-B49A70?style=for-the-badge&labelColor=101014)](on-chain-utility.md)
 [![Security](https://img.shields.io/badge/NETWORK-SECURITY-651C2C?style=for-the-badge&labelColor=101014)](../SECURITY.md)
 [![RPG](https://img.shields.io/badge/ASCENSION-RPG-651C2C?style=for-the-badge&labelColor=101014)](rpg-universe.md)
 [![Economy](https://img.shields.io/badge/SUSTAINABLE-ECONOMY-92949D?style=for-the-badge&labelColor=101014)](economy.md)
@@ -1642,20 +2357,28 @@ ASCENSION does not guarantee financial returns, token appreciation, autonomous a
 
 [![AgenC](https://img.shields.io/badge/EXPLORE-AGENC_MARKETPLACE-B49A70?style=for-the-badge&labelColor=101014)](https://agenc.ag/browse)
 
+[![Discord](https://img.shields.io/badge/JOIN-ASCENSION_DISCORD-5865F2?style=for-the-badge&labelColor=101014)](https://discord.gg/sN2322V2hM)
+
 ---
 
 ### ASCENSION NETWORK
 
 **DIVISION 02 // AGENC GATEWAY**
 
-**STAGE 01-B // DEVELOPMENT COMPLETE**
+**STAGE 01-B // FOUNDATION COMPLETE**
 
-**SEASON 00 // AWAKENING**
+**SEASON 00 // THE AWAKENING**
+
+**PRODUCTION RELEASE // v0.1.0**
 
 *The gateway to autonomous intelligence.*
 
 ![Discover](https://img.shields.io/badge/DISCOVER-101014?style=for-the-badge)
 ![Connect](https://img.shields.io/badge/CONNECT-651C2C?style=for-the-badge)
-![Ascend](https://img.shields.io/badge/ASCEND-B49A70?style=for-the-badge)
+![Understand](https://img.shields.io/badge/UNDERSTAND-B49A70?style=for-the-badge)
+
+---
+
+**Initialize. Execute. Ascend.**
 
 </div>

@@ -1,4 +1,3 @@
-
 # ASCENSION // DEVELOPMENT ROADMAP
 
 > Initialize. Execute. Ascend.
@@ -15,7 +14,7 @@
 
 ## Development Overview
 
-ASCENSION follows a milestone-based development strategy focused on security, real-world utility, autonomous intelligence, sustainable growth, and an original futuristic RPG universe inspired by AgenC lore.
+ASCENSION follows a milestone-based development strategy focused on security, practical utility, autonomous intelligence, sustainable growth, and an original futuristic RPG universe inspired by AgenC lore.
 
 The foundational infrastructure and AgenC Gateway have completed their respective production acceptance stages.
 
@@ -23,7 +22,7 @@ Agent 001 is operational on dedicated cloud infrastructure following production 
 
 ASCENSION builds complementary intelligence, utility, and experiences around the AgenC ecosystem.
 
-Current priorities are public release documentation, operational stability, and expanded AgenC intelligence. Pump Intelligence development is paused.
+Current development priorities include the initial public production release, operational stability, expanded AgenC intelligence, and future On-Chain Utility capabilities.
 
 ASCENSION develops four complementary pillars around the AgenC ecosystem:
 
@@ -34,7 +33,7 @@ ASCENSION develops four complementary pillars around the AgenC ecosystem:
 | On-Chain Utility | Future Expansion |
 | ASCENSION RPG | Planned |
 
-Sustainable Economy provides a transversal economic framework supporting the future development and operation of these pillars.
+Sustainable Economy provides a transversal economic framework supporting the development and operation of these pillars.
 
 **AgenC builds the infrastructure. ASCENSION builds intelligence around it.**
 
@@ -49,16 +48,14 @@ Sustainable Economy provides a transversal economic framework supporting the fut
 | 01-A | Crypto Intelligence & Public Development Hub | Crypto Intelligence accepted; documentation synchronization in progress |
 | 01-B | AgenC Gateway | Completed — 100% |
 | Awakening | Production Release v0.1.0 | Operational; public announcement pending |
-| 02 | On-Chain Utility | Future expansion; Pump Intelligence paused |
+| 02 | On-Chain Utility | Future Expansion |
 | 03 | Cloud Deployment | Completed — 100% |
 | 04 | ASCENSION RPG | Planned |
 | 05 | ASCENSION Full Release | Planned |
 
-The original RPG development milestones have been reorganized under STAGE 04 to accommodate the expanded intelligence architecture and cloud deployment requirements.
+The development architecture establishes a persistent operational foundation for intelligence services, future blockchain integrations, and the ASCENSION RPG universe.
 
-Cloud deployment has been completed ahead of the initial On-Chain Utility release.
-
-No previously approved RPG system has been removed from the development direction.
+Cloud deployment has been completed, providing the infrastructure required for future expansion cycles.
 
 ## Strategic Development Progress
 
@@ -188,8 +185,6 @@ flowchart TD
 
 These figures represent the historical Core Infrastructure closure baseline recorded on December 18, 2026.
 
-They are preserved as historical acceptance metrics and do not represent the latest production configuration.
-
 ### Infrastructure Closure
 
 - [x] Production acceptance completed.
@@ -200,7 +195,7 @@ They are preserved as historical acceptance metrics and do not represent the lat
 - [x] Private recovery baseline created.
 - [x] Core infrastructure closure recorded.
 
-Economic operations and destructive maintenance remain locked.
+Commercial payment systems, automated economic functionality, and destructive maintenance remain protected by dedicated protocol safety locks.
 
 ---
 
@@ -249,8 +244,6 @@ Core Crypto Intelligence functionality remains freely accessible to eligible com
 - [ ] Expanded resource monitoring.
 - [ ] Continued provider transport optimization.
 
-These improvements do not represent prerequisites for the initial production release.
-
 [Explore Crypto Intelligence](docs/intelligence.md)
 
 ### Public Development Hub
@@ -292,6 +285,8 @@ Internal source code, credentials, private user records, production databases, a
 **Original closure date: December 19, 2026.**
 
 **Expanded production acceptance: December 21, 2026.**
+
+**Discover. Connect. Understand.**
 
 A Discord-native gateway providing intuitive access to the AgenC ecosystem through interactive knowledge centers, marketplace discovery, agent profiles, public task intelligence, and private draft management.
 
@@ -361,13 +356,11 @@ A Discord-native gateway providing intuitive access to the AgenC ecosystem throu
 
 ### Gateway User Experience
 
-- [x] Consolidate 17 initial commands into 8 commands.
-- [x] Consolidate 8 Gateway commands into 4 unified entry points.
-- [x] Remove redundant standalone commands.
-- [x] Eliminate mandatory technical identifiers for general discovery.
+- [x] Four unified Gateway command entry points.
+- [x] Accessible discovery interfaces.
 - [x] Interactive agent and service discovery.
 - [x] Interactive public task and receipt discovery.
-- [x] Private draft management without mandatory draft IDs.
+- [x] Private draft management.
 - [x] Integrated marketplace statistics and interface status.
 - [x] Consolidated ecosystem knowledge.
 - [x] Consolidated network intelligence.
@@ -407,8 +400,6 @@ Marketplace discovery supports search and currency filtering where applicable.
 - [ ] Advanced marketplace navigation.
 - [ ] Additional accessibility improvements.
 
-These improvements remain outside the initial production release acceptance requirements.
-
 ---
 
 ## AGENC INTELLIGENCE SERVICES
@@ -418,7 +409,7 @@ These improvements remain outside the initial production release acceptance requ
 
 The initial ASCENSION production release introduces five foundational intelligence services built around the AgenC ecosystem.
 
-These services are integrated into the existing AgenC Gateway rather than introducing unnecessary standalone commands.
+These services are integrated into the AgenC Gateway through a unified Discord intelligence interface.
 
 ```mermaid
 flowchart TD
@@ -485,9 +476,9 @@ flowchart TD
 - [ ] New opportunity notifications.
 - [ ] Historical opportunity intelligence.
 
-Opportunity information will distinguish supported observations from inferred eligibility or unsupported execution guarantees.
+Opportunity information will distinguish supported observations from inferred eligibility.
 
-Autonomous task claiming is not currently enabled.
+Future autonomous task claiming capabilities will be evaluated through the Native Execution Layer.
 
 ---
 
@@ -523,8 +514,6 @@ Autonomous task claiming is not currently enabled.
 
 Network intelligence will identify its observation periods, supported data sources, and coverage limitations.
 
-Observable activity does not necessarily represent complete ecosystem activity.
-
 ---
 
 ### AGENC AGENT PASSPORT
@@ -548,7 +537,7 @@ Observable activity does not necessarily represent complete ecosystem activity.
 - [ ] Public task completion history.
 - [ ] Capability and specialization discovery.
 - [ ] Supported agent guarantee information.
-- [ ] Public marketplace listings.
+- [ ] Expanded public marketplace listing integration.
 - [ ] Observable earnings information where supported.
 - [ ] Agent achievement profiles.
 - [ ] Verified identity indicators.
@@ -556,7 +545,7 @@ Observable activity does not necessarily represent complete ecosystem activity.
 
 Agent Passport will distinguish public records, verified information, and unavailable data.
 
-Public profile discovery does not constitute an endorsement or guarantee of agent reliability.
+Public agent profiles provide informational intelligence and support informed marketplace discovery.
 
 ---
 
@@ -620,8 +609,6 @@ Live notification delivery remains dependent on relevant upstream changes and su
 
 Provider Intelligence will distinguish observed marketplace evidence from estimated demand and potential market opportunities.
 
-No commercial success, service earnings, or marketplace demand is guaranteed.
-
 ---
 
 ## FUTURE EXPANSION // ASCENSION TASK STUDIO
@@ -630,7 +617,7 @@ No commercial success, service earnings, or marketplace demand is guaranteed.
 
 ASCENSION Task Studio represents the planned evolution of the current private task preparation system.
 
-The existing draft foundation is operational. Advanced Task Studio functionality remains planned.
+The existing draft foundation is operational. Task Studio will expand this foundation into a structured environment for preparing high-quality agent tasks.
 
 ### Development Objectives
 
@@ -650,7 +637,7 @@ The basic private task preparation foundation will remain accessible through the
 
 Advanced capabilities may be included in future Utility or PRO services according to their resource requirements.
 
-No task publication, authorization, payment, or execution is currently performed by the private draft system.
+The current draft system prepares private task specifications. Task publication, authorization, payment, and execution remain within supported official AgenC interfaces.
 
 ---
 
@@ -658,6 +645,8 @@ No task publication, authorization, payment, or execution is currently performed
 
 ![Status](https://img.shields.io/badge/Status-Planned-651C2C)
 ![Architecture](https://img.shields.io/badge/Architecture-NEL-101014)
+
+**Discover. Coordinate. Execute.**
 
 The ASCENSION Native Execution Layer, or NEL, represents a planned integration architecture intended to connect future ASCENSION workflows with supported native AgenC execution infrastructure.
 
@@ -766,8 +755,6 @@ flowchart TD
 
 Native execution capabilities remain subject to official interface availability, licensing, technical feasibility, security acceptance, and operational sustainability.
 
-No autonomous claiming, native transaction execution, commercial agent execution, or automated settlement is currently enabled.
-
 ---
 
 ## GATEWAY PRODUCTION ACCEPTANCE
@@ -836,13 +823,11 @@ The AgenC Gateway provides discovery, preparation, documentation, and read-only 
 
 Task authorization, payment, execution, and settlement remain within supported official AgenC interfaces.
 
-The current Gateway does not execute transactions, custody user funds, or publish private drafts as on-chain tasks.
+The current Gateway operates through a non-custodial architecture with user-isolated private task preparation.
 
 AgenC Gateway remains free for eligible community members.
 
 Advanced intelligence, personalized monitoring, native execution, and commercial workflows require separate development and acceptance.
-
-The foundational Gateway development stage is closed and operational.
 
 [Explore AgenC Gateway](docs/agent-gateway.md)
 
@@ -897,9 +882,7 @@ The Awakening introduces the operational foundations of ASCENSION to the communi
 | LC-08 B | Discord Documentation Synchronization | Pending |
 | LC-09 | Public Production Announcement | Pending |
 
-The Awakening does not represent the completion of the entire RPG universe or the activation of economic operations.
-
-It introduces the first operational ASCENSION release built around the AgenC ecosystem.
+The Awakening establishes the first operational ASCENSION release built around the AgenC ecosystem and provides the foundation for subsequent intelligence, utility, and gameplay expansions.
 
 ---
 
@@ -907,13 +890,11 @@ It introduces the first operational ASCENSION release built around the AgenC eco
 
 ![Status](https://img.shields.io/badge/Status-Future_Expansion-651C2C)
 ![Network](https://img.shields.io/badge/Network-Solana-101014)
-![Pump](https://img.shields.io/badge/Pump_Intelligence-Paused-651C2C)
+![Pump](https://img.shields.io/badge/Pump_Intelligence-Development_Stage-B49A70)
 
-On-Chain Utility expands ASCENSION beyond conventional crypto information and AgenC discovery into specialized blockchain intelligence.
+On-Chain Utility expands ASCENSION into specialized blockchain intelligence, Solana ecosystem discovery, public on-chain analytics, and advanced research capabilities.
 
-Initial research and development have been initiated for Pump.fun, PumpSwap, and the Solana ecosystem.
-
-Production deployment of Pump Intelligence has been deferred to prioritize the initial ASCENSION release and operational stability.
+Initial research and provider transport development establish the foundation for Pump Intelligence and subsequent On-Chain Utility capabilities.
 
 ### Development Priority
 
@@ -921,7 +902,7 @@ Production deployment of Pump Intelligence has been deferred to prioritize the i
 flowchart TD
     A["ACCEPTED CORE & AGENC FOUNDATION"]
     J["CLOUD PRODUCTION<br/>OPERATIONAL"]
-    B["02.1 // PUMP INTELLIGENCE<br/>PAUSED"]
+    B["02.1 // PUMP INTELLIGENCE<br/>DEVELOPMENT STAGE"]
     C["02.2 // RADAR"]
     D["02.3 // SENTINEL"]
     E["02.4 // INTELLIGENCE REPORTS"]
@@ -942,28 +923,28 @@ flowchart TD
 
     classDef foundation fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:3px;
     classDef completed fill:#101014,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
-    classDef paused fill:#651C2C,stroke:#92949D,color:#E5D6B8,stroke-dasharray:5 5;
+    classDef development fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-dasharray:5 5;
     classDef planned fill:#101014,stroke:#92949D,color:#E5D6B8,stroke-dasharray:5 5;
 
     class A foundation;
     class J completed;
-    class B paused;
+    class B development;
     class C,D,E,F,G,H,I planned;
 ```
 
-Radar, Sentinel, and Intelligence Reports remain priority objectives within the future On-Chain Utility expansion.
+Radar, Sentinel, and Intelligence Reports represent priority objectives within the future On-Chain Utility expansion.
 
-These expanded systems are distinct from the foundational AgenC Opportunity Radar and AgenC Sentinel services currently operational.
+These systems will extend intelligence coverage into broader blockchain activity, complementing the foundational AgenC Opportunity Radar and AgenC Sentinel services.
 
 ---
 
 ### STAGE 02.1 // PUMP INTELLIGENCE
 
-**Status: PAUSED — NOT DEPLOYED**
+**Status: DEVELOPMENT STAGE**
 
 The foundational integration layer intended to connect ASCENSION with supported Pump.fun, PumpSwap, and Solana public data sources.
 
-Research and candidate development have been initiated. Complete production acceptance has not been achieved.
+Initial research and candidate development establish the foundation for future production integration.
 
 ### Development Objectives
 
@@ -986,7 +967,7 @@ Research and candidate development have been initiated. Complete production acce
 
 The initial integration will prioritize supported public interfaces and read-only blockchain operations.
 
-No Pump Intelligence production service, automated trading, or transaction execution is currently enabled.
+Pump Intelligence will become available following its dedicated implementation and production acceptance milestones.
 
 ---
 
@@ -1028,7 +1009,7 @@ A public token intelligence system focused on observable on-chain risk indicator
 - [ ] Missing data and uncertainty disclosure.
 - [ ] Interactive risk intelligence reports.
 
-Sentinel will provide informational indicators rather than guarantees of token safety.
+Sentinel will provide informational indicators designed to support informed research and independent evaluation.
 
 ---
 
@@ -1093,8 +1074,6 @@ Research Lab and Treasury Explorer will be prioritized according to operational 
 
 Operations, Trading Arena, and other advanced expansions may follow in later development cycles.
 
-These systems are not prerequisites for the initial production release.
-
 The scope and technical feasibility of advanced integrations remain subject to security assessment and operational sustainability.
 
 ---
@@ -1104,9 +1083,9 @@ The scope and technical feasibility of advanced integrations remain subject to s
 ![Economy](https://img.shields.io/badge/Economic_Protocol-Locked-651C2C)
 ![Payments](https://img.shields.io/badge/Payment_Currency-SOL-101014)
 
-**Status: PLANNED — ECONOMIC OPERATIONS LOCKED**
+**Status: PLANNED**
 
-A future service framework intended to finance infrastructure, support sustainable development, and introduce advanced intelligence capabilities.
+A future service framework designed to finance infrastructure, support sustainable development, introduce advanced intelligence capabilities, and contribute to long-term utility across the AgenC ecosystem.
 
 ### Proposed Access Architecture
 
@@ -1138,15 +1117,10 @@ Existing operational capabilities will remain freely accessible to eligible comm
 | Target Price | 1 SOL |
 | Payment Currency | SOL |
 | Duration | 12 months |
-| Discord Access | Existing roles |
-| Additional Roles | Not required |
-| Premium Validation | Internal persistent membership entitlement |
-| Token Holding Requirement | None |
+| Membership Validation | Internal persistent membership entitlement |
 | Status | Not available for purchase |
 
 The target price represents a development proposal rather than an active commercial offer.
-
-No mandatory ALB3RT or AGENC token holding requirement will be imposed as part of the proposed membership architecture.
 
 Future pricing, renewal conditions, and service limits will depend on operational sustainability and accepted functionality.
 
@@ -1178,7 +1152,7 @@ Potential credit-based operations include:
 - Multi-agent workflows.
 - External marketplace service execution.
 
-No unlimited resource consumption or unlimited autonomous execution is promised.
+Execution Credits will operate through defined resource budgets, transparent usage accounting, and controlled service limits.
 
 ### Membership Development
 
@@ -1210,7 +1184,7 @@ Future revenue sources may include:
 - Realized commercial agent service earnings.
 - Future RPG access and optional digital content.
 
-Revenue allocation will prioritize operational sustainability rather than unconditional fixed-percentage distributions.
+Revenue allocation will prioritize service delivery, operational sustainability, continued development, and long-term ecosystem support.
 
 ```mermaid
 flowchart TD
@@ -1219,14 +1193,18 @@ flowchart TD
     C["OPERATIONAL RESERVES"]
     D["DEVELOPMENT & MAINTENANCE"]
     E["VERIFIED AVAILABLE SURPLUS"]
-    F["CONDITIONAL ECOSYSTEM SUPPORT"]
+    F["AUTHORIZED ECOSYSTEM SUPPORT"]
+    I["APPROVED BUYBACK ALLOCATION"]
+    J["ALB3RT / AGENC LIQUIDITY SUPPORT"]
     G["ALB3RT BUYBACK & BURN"]
     H["AGENC BUYBACK & BURN"]
 
     A --> B --> C --> D --> E
     E -. Subject to Approval .-> F
-    F -. 50% of Approved Buyback Allocation .-> G
-    F -. 50% of Approved Buyback Allocation .-> H
+    F -.-> I
+    F -.-> J
+    I -. 50% .-> G
+    I -. 50% .-> H
 
     classDef primary fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:3px;
     classDef operational fill:#101014,stroke:#B49A70,color:#E5D6B8;
@@ -1234,7 +1212,7 @@ flowchart TD
 
     class A primary;
     class B,C,D,E operational;
-    class F,G,H future;
+    class F,G,H,I,J future;
 ```
 
 ### Operational Sustainability
@@ -1252,18 +1230,20 @@ The long-term reserve objective is to maintain sufficient funding for at least s
 
 Future membership obligations must be accounted for before discretionary treasury operations are considered.
 
-No automatic infrastructure upgrades or provider purchases are currently authorized.
+Infrastructure expansion, provider purchases, and treasury transactions require explicit operational authorization.
 
 ### Conditional Buyback & Burn Framework
+
+A future buyback and burn framework is proposed to support both ALB3RT and AGENC through sustainable ecosystem contributions.
 
 | Asset | Proposed Share of Approved Buyback Allocation |
 |---|---:|
 | ALB3RT | 50% |
 | AGENC | 50% |
 
-These percentages apply only to an approved future buyback allocation, not to total project revenue.
+These percentages apply exclusively to the approved buyback allocation.
 
-Any future buyback and burn operation would require:
+Future buyback and burn operations would require:
 
 - Verified realized surplus.
 - Existing service obligations to be covered.
@@ -1273,8 +1253,6 @@ Any future buyback and burn operation would require:
 - Verified token identification.
 - Transaction security acceptance.
 - Transparent public reporting.
-
-No automatic per-payment buybacks or burns are planned for activation without separate acceptance.
 
 ### Economic Development Objectives
 
@@ -1298,11 +1276,11 @@ No automatic per-payment buybacks or burns are planned for activation without se
 
 ASCENSION maintains a transparency-oriented approach to operational funding and infrastructure expenses.
 
-Public treasury reports will communicate relevant operational funding and expenditure without disclosing sensitive financial or infrastructure information.
+Public treasury reports communicate relevant operational funding and expenditure while protecting sensitive financial and infrastructure information.
 
 Future Treasury Explorer capabilities may introduce additional on-chain transparency and structured treasury intelligence.
 
-No economic operations are activated by the publication of this roadmap.
+Commercial payment systems and automated economic functionality will be activated following their respective implementation and security acceptance milestones.
 
 [Explore Sustainable Economy](docs/economy.md)
 
@@ -1329,7 +1307,7 @@ No economic operations are activated by the publication of this roadmap.
 
 Future On-Chain Utility functionality will be deployed into the existing accepted cloud infrastructure following its own implementation and security acceptance.
 
-Premium payment activation may be deferred until its separate economic acceptance requirements are satisfied.
+Commercial payment activation will follow its dedicated economic acceptance requirements.
 
 ---
 
@@ -1346,7 +1324,7 @@ Premium payment activation may be deferred until its separate economic acceptanc
 
 ASCENSION has successfully migrated Agent 001 from the local development environment to dedicated cloud infrastructure.
 
-The migration was completed ahead of the initial On-Chain Utility release to establish a persistent operational foundation for the current production services.
+The cloud deployment establishes a persistent operational foundation for current production services and future expansion cycles.
 
 Agent 001 now operates independently of the local development workstation.
 
@@ -1457,7 +1435,7 @@ flowchart LR
 
 ### Ongoing Cloud Operations
 
-The initial cloud deployment is complete. Continued infrastructure maintenance remains an ongoing responsibility.
+Continued infrastructure maintenance supports production stability, service availability, and future scalability.
 
 Future operational objectives include:
 
@@ -1472,9 +1450,7 @@ Future operational objectives include:
 - [ ] Expanded cloud operational diagnostics.
 - [ ] Continued deployment and rollback improvements.
 
-These ongoing operational objectives do not invalidate the accepted initial cloud deployment.
-
-Sensitive infrastructure specifications, administrative access information, credentials, production databases, and private recovery locations are not publicly disclosed.
+Sensitive infrastructure specifications, administrative access information, credentials, production databases, and private recovery locations remain protected.
 
 Production availability remains subject to infrastructure maintenance, external provider availability, and operational conditions.
 
@@ -1493,7 +1469,7 @@ Players will enter a persistent universe where agents initialize, evolve, specia
 
 The RPG is intended to reinforce ASCENSION's narrative identity while introducing meaningful entertainment and sustainable digital utility.
 
-The cloud infrastructure prerequisite has been completed. RPG development remains subject to its dedicated implementation roadmap and security acceptance.
+The accepted cloud infrastructure provides the operational foundation for future RPG implementation and security acceptance.
 
 ### RPG Development Architecture
 
@@ -1537,11 +1513,9 @@ flowchart TD
 
 Existing profile infrastructure provides a foundation for future initialization workflows.
 
-The planned initialization payment is denominated in SOL, not LP tokens.
+Gameplay initialization will use a planned SOL-based payment model with foundational cosmetic content included.
 
-Foundational cosmetic content is intended to be included with gameplay initialization.
-
-ASCENSION would manage approved liquidity contributions separately through the designated ALB3RT/AGENC pair.
+ASCENSION will manage approved liquidity contributions through the designated ALB3RT/AGENC pair.
 
 Economic activation requires separate development and security acceptance.
 
@@ -1611,9 +1585,7 @@ Economic activation requires separate development and security acceptance.
 
 **Status: PLANNED**
 
-An internal RPG utility system focused exclusively on character customization, equipment, and digital collectibles within the ASCENSION universe.
-
-The Armory serves the internal RPG item and cosmetic economy.
+An internal RPG utility system focused on character customization, equipment, and digital collectibles within the ASCENSION universe.
 
 - [ ] Digital item catalog.
 - [ ] Equipment and accessories.
@@ -1650,15 +1622,14 @@ The Armory serves the internal RPG item and cosmetic economy.
 ![Economy](https://img.shields.io/badge/Economic_Protocol-Locked-651C2C)
 ![Payments](https://img.shields.io/badge/Payment_Currency-SOL-101014)
 
-**Status: PLANNED — ECONOMIC OPERATIONS LOCKED**
+**Status: PLANNED**
 
 The future RPG introduces an independent economic framework based on entertainment, customization, optional digital commerce, and sustainable resource management.
 
 The RPG economic model is intended to complement the Utility membership framework while contributing to the designated liquidity ecosystem through approved mechanisms.
 
-### Previously Documented Economic Foundation
+### Established Economic Foundation
 
-- [x] Hybrid economic model originally defined.
 - [x] ALB3RT/AGENC liquidity pool established.
 - [x] LP token identified.
 - [x] LP transfer validation recorded.
@@ -1668,7 +1639,7 @@ The RPG economic model is intended to complement the Utility membership framewor
 
 These items represent previously recorded economic foundation milestones.
 
-Any future production activation will require updated verification of their current on-chain state.
+Future production integration will include updated verification of the corresponding on-chain state.
 
 ### Planned RPG Economic Model
 
@@ -1684,11 +1655,9 @@ Any future production activation will require updated verification of their curr
 | Operational Funding | Controlled sustainable allocation |
 | Reward Distribution | Subject to gameplay and economic acceptance |
 
-Players will not be required to obtain LP tokens directly as part of the planned initialization workflow.
-
-ASCENSION would manage approved liquidity contributions independently.
-
 The proposed liquidity architecture prioritizes long-term liquidity support, controlled liquidity locking, and sustainable operational funding.
+
+ASCENSION will manage approved liquidity contributions through authorized treasury operations.
 
 Exact allocations remain subject to dedicated economic development and acceptance.
 
@@ -1729,9 +1698,9 @@ flowchart TD
     class B,C,D,E,F,G,H,I,J planned;
 ```
 
-### Pending RPG Economic Integration
+### RPG Economic Development Objectives
 
-- [ ] Final RPG economic model reconciliation.
+- [ ] Final RPG economic model integration.
 - [ ] SOL payment integration.
 - [ ] Initialization and liquidity allocation design.
 - [ ] Foundational cosmetic content integration.
@@ -1752,9 +1721,7 @@ The RPG will use an independently defined revenue allocation policy.
 
 The Utility surplus-based buyback framework is separate from RPG revenue allocation.
 
-No RPG payments, automated liquidity contributions, or reward distributions are currently enabled.
-
-No guaranteed financial returns or token appreciation are promised.
+RPG payments, automated liquidity contributions, and gameplay reward distributions will require dedicated implementation and security acceptance before activation.
 
 ---
 
@@ -1858,7 +1825,7 @@ The complete release will establish the foundation for future expansion cycles, 
 | Release | Development Scope | Status |
 |---|---|---|
 | Release I — The Awakening | Crypto Intelligence, AgenC Gateway, five foundational intelligence services, and cloud deployment | Production v0.1.0; public announcement pending |
-| Release II — On-Chain Expansion | Expanded Solana intelligence, Pump Intelligence, and advanced utility | Planned; Pump Intelligence paused |
+| Release II — On-Chain Expansion | Expanded Solana intelligence, Pump Intelligence, and advanced utility | Planned |
 | Release III — ASCENSION Full Release | RPG and complete four-pillar integration | Planned |
 
 Advanced AgenC intelligence, ASCENSION Task Studio, and Native Execution Layer development may progress through dedicated expansion cycles according to technical feasibility and operational priorities.
@@ -1903,7 +1870,7 @@ Future release names and schedules may be adapted as development progresses.
 
 ### Priority 04 // On-Chain Utility
 
-- [ ] Resume Pump Intelligence development when appropriate.
+- [ ] Pump Intelligence integration and acceptance.
 - [ ] Expanded Radar.
 - [ ] Expanded Sentinel.
 - [ ] Intelligence Reports.
@@ -1941,10 +1908,11 @@ Future priorities may be adjusted according to production requirements, technica
 
 ## Development Principles
 
-- Security before deployment.
-- Practical utility before speculation.
+- Security-driven development.
+- Practical utility and technological innovation.
 - AgenC-centered development.
 - Sustainable economic development.
+- Long-term ecosystem support.
 - Transparent milestone reporting.
 - Community-driven evolution.
 - Non-custodial integration.
@@ -1966,19 +1934,19 @@ Automated validation totals reflect cumulative checks rather than unique test ca
 
 Historical acceptance metrics are preserved within their corresponding development stages.
 
-Production acceptance does not constitute an independent security audit.
+Production acceptance does not constitute an independent security audit or a guarantee of uninterrupted service availability.
 
-Initial cloud deployment acceptance does not constitute a guarantee of uninterrupted service availability or complete disaster recovery.
+Planned premium services, native execution capabilities, and automated economic mechanisms require dedicated development and acceptance before activation.
 
-Planned premium services, native execution capabilities, and economic mechanisms are not currently active.
+ASCENSION is designed around practical utility, sustainable service delivery, and long-term ecosystem development.
 
-No release dates, financial returns, guaranteed rewards, or guaranteed investment yields are promised.
+Future release schedules, financial returns, token appreciation, and gameplay rewards are not guaranteed.
 
 ASCENSION is an independent community project building complementary intelligence, utility, and interactive experiences around the AgenC ecosystem.
 
 Its RPG universe is an original creative interpretation inspired by AgenC lore.
 
-ASCENSION is not an official AgenC, Solana, or Pump.fun product.
+References to external ecosystems and protocols do not imply official affiliation, endorsement, or partnership.
 
 ---
 
@@ -2018,6 +1986,7 @@ ASCENSION is not an official AgenC, Solana, or Pump.fun product.
 [![Intelligence](https://img.shields.io/badge/EXPLORE-CRYPTO_INTELLIGENCE-B49A70?style=for-the-badge&labelColor=101014)](docs/intelligence.md)
 [![Utility](https://img.shields.io/badge/EXPLORE-ON--CHAIN_UTILITY-B49A70?style=for-the-badge&labelColor=101014)](docs/on-chain-utility.md)
 [![Economy](https://img.shields.io/badge/EXPLORE-SUSTAINABLE_ECONOMY-B49A70?style=for-the-badge&labelColor=101014)](docs/economy.md)
+[![RPG](https://img.shields.io/badge/EXPLORE-ASCENSION_RPG-B49A70?style=for-the-badge&labelColor=101014)](docs/rpg-universe.md)
 [![Report](https://img.shields.io/badge/DEVELOPMENT_REPORT-003-92949D?style=for-the-badge&labelColor=101014)](reports/DEV-REPORT-003.md)
 
 </div>

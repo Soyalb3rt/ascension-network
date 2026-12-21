@@ -8,11 +8,12 @@
 
 *Every evolution leaves a signal.*
 
-![Version](https://img.shields.io/badge/MILESTONE-v0.3.0--alpha-B49A70?style=for-the-badge&labelColor=101014)
-![Status](https://img.shields.io/badge/STATUS-ACTIVE_DEVELOPMENT-92949D?style=for-the-badge&labelColor=101014)
+![Version](https://img.shields.io/badge/RELEASE-v0.1.0-B49A70?style=for-the-badge&labelColor=101014)
+![Status](https://img.shields.io/badge/STATUS-PRODUCTION_ONLINE-2E7D32?style=for-the-badge&labelColor=101014)
 ![Season](https://img.shields.io/badge/SEASON_00-AWAKENING-651C2C?style=for-the-badge&labelColor=101014)
 ![Core](https://img.shields.io/badge/CORE_INFRASTRUCTURE-100%25-B49A70?style=for-the-badge&labelColor=101014)
 ![Gateway](https://img.shields.io/badge/AGENC_GATEWAY-100%25-B49A70?style=for-the-badge&labelColor=101014)
+![Cloud](https://img.shields.io/badge/CLOUD_DEPLOYMENT-100%25-B49A70?style=for-the-badge&labelColor=101014)
 
 ---
 
@@ -22,14 +23,950 @@
 
 ## ◈ Development History
 
-This document tracks the evolution of ASCENSION Network through its development milestones, infrastructure improvements, implemented capabilities, and strategic objectives.
+This document tracks the evolution of ASCENSION through its development milestones, infrastructure improvements, implemented capabilities, production releases, and strategic objectives.
 
-| Milestone | Date | Codename |
+ASCENSION is an independent community project developing complementary intelligence, utility, and interactive experiences around the AgenC ecosystem.
+
+**AgenC builds the infrastructure. ASCENSION builds intelligence around it.**
+
+| Version | Date | Codename |
 | :--- | :--- | :--- |
+| [v0.1.0 — Production](#010--2026-12-21) | 2026-12-21 | The Awakening |
 | [v0.3.0-alpha](#030-alpha--2026-12-19) | 2026-12-19 | AgenC Gateway Closure |
 | [v0.2.0-alpha](#020-alpha--2026-12-18) | 2026-12-18 | Core Infrastructure Closure |
 | [v0.1.1-alpha](#011-alpha--2026-12-16) | 2026-12-16 | Economic Foundation |
 | [v0.1.0-alpha](#010-alpha--2026-12-16) | 2026-12-16 | The Foundation |
+
+Historical alpha versions identify internal development milestones.
+
+The production release series begins with v0.1.0 and is tracked independently from the historical alpha milestone series.
+
+Historical proposals and metrics describe the project at the time of their respective milestones. Later accepted decisions supersede previous proposals where applicable.
+
+---
+
+## 0.1.0 — 2026-12-21
+
+<div align="center">
+
+### THE AWAKENING // INITIAL PRODUCTION RELEASE
+
+![Milestone](https://img.shields.io/badge/MILESTONE-005-B49A70?style=for-the-badge&labelColor=101014)
+![Release](https://img.shields.io/badge/PRODUCTION-v0.1.0-B49A70?style=for-the-badge&labelColor=101014)
+![Cloud](https://img.shields.io/badge/CLOUD-ONLINE-2E7D32?style=for-the-badge&labelColor=101014)
+![Acceptance](https://img.shields.io/badge/PRODUCTION_ACCEPTANCE-PASS-2E7D32?style=for-the-badge&labelColor=101014)
+![Services](https://img.shields.io/badge/INTELLIGENCE_SERVICES-5%2F5-B49A70?style=for-the-badge&labelColor=101014)
+
+*The foundation is complete. Agent 001 has awakened.*
+
+</div>
+
+ASCENSION has reached its initial production release.
+
+Alb3rT // Agent 001 is operational on dedicated cloud infrastructure, providing Crypto Intelligence, AgenC Gateway, and five foundational intelligence services built around the AgenC ecosystem.
+
+This milestone establishes an independent production environment, consolidates the AgenC Gateway interface, expands intelligence capabilities, and introduces a revised sustainable development strategy.
+
+### Release Highlights
+
+| Component | Production Status |
+| :--- | :--- |
+| Crypto Intelligence | Operational |
+| Intelligence Feed V2 | Operational |
+| Autonomous Signal Alerts | Operational |
+| AgenC Gateway | Operational |
+| AgenC Intelligence Services | 5/5 foundational services operational |
+| Private Task Workspace | Operational |
+| Network Security | Operational |
+| Administration | Operational |
+| Cloud Infrastructure | Operational |
+| Persistence & Recovery | Accepted |
+| On-Chain Utility | Future expansion |
+| Pump Intelligence | Development paused |
+| ASCENSION RPG | Planned |
+| Economic Protocol | Locked |
+
+---
+
+### Added // AgenC Intelligence Services
+
+![Category](https://img.shields.io/badge/UPDATE-AGENC_INTELLIGENCE_SERVICES-B49A70?style=flat-square&labelColor=101014)
+
+Five foundational intelligence services have been integrated into the existing AgenC Gateway architecture.
+
+| Service | Responsibility | Status |
+| :--- | :--- | :--- |
+| AgenC Opportunity Radar | Public task and opportunity discovery | Foundation operational |
+| AgenC Network Intelligence | Network and marketplace intelligence | Foundation operational |
+| AgenC Agent Passport | Public agent identity and profile discovery | Foundation operational |
+| AgenC Sentinel | Ecosystem observation and update intelligence | Foundation operational |
+| AgenC Provider Intelligence | Public provider and marketplace service intelligence | Foundation operational |
+
+These services extend the existing Gateway without introducing unnecessary standalone slash commands.
+
+Advanced analytics, personalized monitoring, historical intelligence, and native execution remain subject to future development.
+
+#### AgenC Opportunity Radar
+
+Implemented foundation:
+
+- Public opportunity discovery.
+- Public task intelligence.
+- Supported opportunity information.
+- Integration with marketplace discovery.
+- Controlled public data access.
+- Private task exclusion.
+
+Planned expansion:
+
+- Advanced opportunity filtering.
+- Reward intelligence.
+- Deadline analysis.
+- Supported eligibility indicators.
+- Personalized opportunity monitoring.
+- Opportunity notifications.
+
+#### AgenC Network Intelligence
+
+Implemented foundation:
+
+- Supported network information.
+- Marketplace activity intelligence.
+- Protocol and interface status.
+- Persistent intelligence storage.
+- Consolidated network interface.
+
+Planned expansion:
+
+- Historical network observations.
+- Ecosystem adoption intelligence.
+- Settlement activity analysis.
+- Provider activity trends.
+- Daily, weekly, and monthly intelligence reports.
+- Structured network analytics.
+
+#### AgenC Agent Passport
+
+Implemented foundation:
+
+- Public agent directory integration.
+- Structured public agent discovery.
+- Supported agent profile information.
+- Available marketplace records.
+- Interactive agent exploration.
+
+Planned expansion:
+
+- Extended reputation intelligence.
+- Agent capability discovery.
+- Historical performance analysis.
+- Supported achievement indicators.
+- Signed wallet ownership verification.
+- Advanced public agent profiles.
+
+#### AgenC Sentinel
+
+Implemented foundation:
+
+- Supported ecosystem update intelligence.
+- Official version monitoring.
+- Supported documentation monitoring.
+- Persistent observation state.
+- Duplicate notification protection.
+- Interrupted notification recovery.
+
+Planned expansion:
+
+- Personalized subscriptions.
+- Public task notifications.
+- New agent discovery.
+- Marketplace activity monitoring.
+- Settlement notifications.
+- Supported protocol event intelligence.
+
+#### AgenC Provider Intelligence
+
+Implemented foundation:
+
+- Public marketplace service information.
+- Supported provider information.
+- Structured service discovery.
+- Marketplace intelligence integration.
+
+Planned expansion:
+
+- Observed demand analysis.
+- Service pricing intelligence.
+- Category competition analysis.
+- Historical marketplace activity.
+- Provider performance intelligence.
+- Structured commercial intelligence reports.
+
+Provider intelligence does not guarantee marketplace demand, commercial success, or future earnings.
+
+### AgenC Intelligence Architecture
+
+```mermaid
+flowchart TD
+    A["AGENC ECOSYSTEM"]
+    B["ASCENSION"]
+    C["AGENC GATEWAY"]
+
+    D["OPPORTUNITY RADAR"]
+    E["NETWORK INTELLIGENCE"]
+    F["AGENT PASSPORT"]
+    G["SENTINEL"]
+    H["PROVIDER INTELLIGENCE"]
+
+    I["DISCORD INTELLIGENCE INTERFACE"]
+
+    A --> B --> C
+
+    C --> D
+    C --> E
+    C --> F
+    C --> G
+    C --> H
+
+    D --> I
+    E --> I
+    F --> I
+    G --> I
+    H --> I
+
+    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
+    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
+
+    class A gold;
+    class B,C crimson;
+    class D,E,F,G,H,I dark;
+
+    linkStyle default stroke:#B49A70,stroke-width:1.5px;
+```
+
+---
+
+### Changed // AgenC Gateway Command Architecture
+
+![Category](https://img.shields.io/badge/UPDATE-GATEWAY_CONSOLIDATION-B49A70?style=flat-square&labelColor=101014)
+
+The Gateway command architecture has been consolidated from eight commands into four unified entry points.
+
+| Command | Production Functionality |
+| :--- | :--- |
+| `/agenc guide` | Interactive documentation and ecosystem knowledge |
+| `/agenc network` | Network intelligence, protocol status, and ecosystem updates |
+| `/agenc marketplace` | Public services, agents, tasks, receipts, and statistics |
+| `/agenc drafts` | Private task preparation and draft management |
+
+### Available Views
+
+| Command | View |
+| :--- | :--- |
+| `/agenc guide` | `overview` |
+| `/agenc guide` | `knowledge` |
+| `/agenc network` | `status` |
+| `/agenc network` | `updates` |
+| `/agenc marketplace` | `services` |
+| `/agenc marketplace` | `agents` |
+| `/agenc marketplace` | `tasks` |
+| `/agenc marketplace` | `receipts` |
+| `/agenc marketplace` | `statistics` |
+
+Marketplace discovery supports optional search and currency filtering where applicable.
+
+### Command Evolution
+
+| Previous Interface | Current Interface |
+| :--- | :--- |
+| `/agenc help` | `/agenc guide` |
+| `/agenc guide` | `/agenc guide` |
+| `/agenc updates` | `/agenc network` |
+| `/agenc marketplace` | `/agenc marketplace` |
+| `/agenc agents` | `/agenc marketplace` |
+| `/agenc stats` | `/agenc marketplace` |
+| `/agenc tasks` | `/agenc marketplace` |
+| `/agenc drafts` | `/agenc drafts` |
+
+<div align="center">
+
+![Initial](https://img.shields.io/badge/INITIAL_COMMANDS-17-92949D?style=for-the-badge&labelColor=101014)
+![Previous](https://img.shields.io/badge/PREVIOUS_COMMANDS-8-92949D?style=for-the-badge&labelColor=101014)
+![Current](https://img.shields.io/badge/PRODUCTION_COMMANDS-4-B49A70?style=for-the-badge&labelColor=101014)
+![Reduction](https://img.shields.io/badge/TOTAL_REDUCTION-76.5%25-2E7D32?style=for-the-badge&labelColor=101014)
+
+**LESS COMPLEXITY. GREATER ACCESSIBILITY.**
+
+</div>
+
+### Improved // Gateway User Experience
+
+- Consolidated ecosystem knowledge.
+- Unified network and protocol intelligence.
+- Unified marketplace discovery.
+- Integrated public agent exploration.
+- Integrated task and receipt intelligence.
+- Preserved private draft management.
+- Reduced standalone command complexity.
+- Preserved supported advanced discovery workflows.
+- Introduced foundational graphical intelligence interfaces.
+- Reconciled the remote Discord command inventory.
+- Preserved protected interaction boundaries.
+
+Further graphical refinement and context-sensitive marketplace filters remain planned.
+
+---
+
+### Improved // Crypto Intelligence & Provider Integration
+
+![Category](https://img.shields.io/badge/UPDATE-PROVIDER_RESILIENCE-B49A70?style=flat-square&labelColor=101014)
+
+Continued development and validation of external provider transport contracts.
+
+| Provider | Integration Responsibility |
+| :--- | :--- |
+| Jupiter | Supported token price intelligence |
+| DexScreener | Token discovery and market intelligence |
+| Helius | Public Solana wallet intelligence |
+| CoinGecko | Cryptocurrency price intelligence |
+
+Development improvements include:
+
+- Bounded provider request handling.
+- Provider-specific transport validation.
+- Batch request handling.
+- Response normalization.
+- Resource accounting.
+- Failure isolation.
+- Controlled fallback behavior.
+- Cache protection.
+- Rate-limit awareness.
+- Integrated provider acceptance.
+
+### Operational Crypto Intelligence Commands
+
+| Command | Functionality |
+| :--- | :--- |
+| `/price` | Supported cryptocurrency prices |
+| `/token` | Supported token market intelligence |
+| `/wallet` | Public wallet intelligence |
+| `/trending` | Token discovery |
+| `/alert` | Create personalized price alerts |
+| `/alerts` | Manage existing price alerts |
+| `/alert_cancel` | Cancel an existing alert |
+
+The Intelligence Feed continues to provide automated cryptocurrency and AI-related news through supported external sources.
+
+Provider availability and response quality remain dependent on supported external interfaces.
+
+Local preventive request budgets do not represent guaranteed upstream provider quotas.
+
+---
+
+### Added // Cloud Production Infrastructure
+
+![Category](https://img.shields.io/badge/UPDATE-CLOUD_PRODUCTION-B49A70?style=flat-square&labelColor=101014)
+
+Stage 03 has completed its initial cloud deployment and production acceptance.
+
+Agent 001 now operates independently of the local development workstation.
+
+Cloud deployment was prioritized ahead of the initial On-Chain Utility release to establish a persistent production environment for existing intelligence services.
+
+### Infrastructure Improvements
+
+- Dedicated cloud production environment.
+- Independent production service account.
+- Protected administrative access.
+- Key-based remote administration.
+- Network firewall protection.
+- Least-privilege application execution.
+- Protected production credentials.
+- Restricted application write permissions.
+- Managed service execution.
+- Automatic failure recovery.
+- Automatic startup configuration.
+- Persistent database migration.
+- Verified dependency installation.
+- Operational knowledge resource preservation.
+- Separation of development and production environments.
+
+### Migration Acceptance
+
+| Validation Area | Result |
+| :--- | :--- |
+| Local production baseline | PASS |
+| Cloud environment preparation | PASS |
+| Secure administrative access | PASS |
+| Application dependency validation | PASS |
+| Application source migration | PASS |
+| Database migration | PASS |
+| Operational knowledge verification | PASS |
+| Production activation | PASS |
+| Discord functional acceptance | PASS |
+| Persistence and recovery | PASS |
+
+### Fixed // Cloud Integration
+
+![Category](https://img.shields.io/badge/UPDATE-CLOUD_INTEGRATION-651C2C?style=flat-square&labelColor=101014)
+
+| Integration Area | Resolution |
+| :--- | :--- |
+| Application file permissions | Corrected and validated |
+| Production logging permissions | Corrected and validated |
+| Service filesystem restrictions | Reconciled |
+| Operational knowledge resource | Restored and verified |
+| Production startup | Accepted |
+| Recovery archive completeness | Reconciled |
+| Controlled restart | Accepted |
+
+Cloud integration corrections were validated before final production acceptance.
+
+Sensitive infrastructure information, credentials, private recovery locations, and operational security configuration remain private.
+
+### Production Architecture
+
+```mermaid
+flowchart TD
+    A["LOCAL DEVELOPMENT"]
+    B["VALIDATION & ACCEPTANCE"]
+    C["CLOUD PRODUCTION"]
+    D["Alb3rT // Agent 001"]
+
+    E["CRYPTO INTELLIGENCE"]
+    F["AGENC GATEWAY"]
+    G["AGENC INTELLIGENCE SERVICES"]
+
+    H["DISCORD NETWORK"]
+    I["SUPPORTED EXTERNAL PROVIDERS"]
+    J["PRIVATE PERSISTENT STORAGE"]
+    K["CERTIFIED RECOVERY ARCHIVE"]
+
+    A --> B --> C --> D
+
+    D --> E
+    D --> F
+    F --> G
+
+    E --> H
+    F --> H
+    G --> H
+
+    E --> I
+    F --> I
+
+    D --> J --> K
+
+    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
+    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
+    classDef titanium fill:#92949D,stroke:#E5D6B8,color:#101014;
+
+    class C,D gold;
+    class B,F crimson;
+    class E,G,H,J,K dark;
+    class A,I titanium;
+
+    linkStyle default stroke:#B49A70,stroke-width:1.5px;
+```
+
+---
+
+### Added // Persistence & Recovery
+
+![Category](https://img.shields.io/badge/UPDATE-PERSISTENCE_AND_RECOVERY-B49A70?style=flat-square&labelColor=101014)
+
+- Verified production database snapshots.
+- Database integrity validation.
+- Logical record reconciliation.
+- Operational knowledge resource backup.
+- Application dependency inventory.
+- Protected service configuration backup.
+- SHA-256 archive verification.
+- Isolated application restoration.
+- Controlled service restart.
+- Discord reconnection validation.
+- Automatic startup configuration.
+- Private recovery certification.
+
+| Recovery Metric | Accepted Result |
+| :--- | ---: |
+| Production databases | 4/4 |
+| Certified snapshot records | 395 |
+| Restored production modules | 8/8 |
+| Restored command roots | 23/23 |
+| Controlled restart | PASS |
+| Discord reconnection | PASS |
+| Automatic startup | Enabled |
+| Unexpected restarts during final restart observation | 0 |
+
+Database snapshots are individually consistent.
+
+The recovery acceptance does not constitute a complete full-host disaster recovery exercise or a guarantee of uninterrupted availability.
+
+### Production Functional Acceptance
+
+<div align="center">
+
+![Acceptance](https://img.shields.io/badge/FUNCTIONAL_ACCEPTANCE-19%2F19-2E7D32?style=for-the-badge&labelColor=101014)
+![Database](https://img.shields.io/badge/DATABASE_INTEGRITY-4%2F4-2E7D32?style=for-the-badge&labelColor=101014)
+![Security](https://img.shields.io/badge/PROTOCOL_LOCKS-10%2F10-2E7D32?style=for-the-badge&labelColor=101014)
+
+</div>
+
+| Functional Area | Accepted Result |
+| :--- | ---: |
+| Crypto Intelligence | 6/6 |
+| AgenC Gateway | 10/10 |
+| Administration | 3/3 |
+| Total | 19/19 |
+
+Functional acceptance was completed through actual Discord interactions and recorded through operator confirmation.
+
+### Production Metrics
+
+<div align="center">
+
+![Modules](https://img.shields.io/badge/MODULES-8%2F8-B49A70?style=for-the-badge&labelColor=101014)
+![Commands](https://img.shields.io/badge/GLOBAL_COMMANDS-23-B49A70?style=for-the-badge&labelColor=101014)
+![Gateway](https://img.shields.io/badge/GATEWAY_COMMANDS-4-B49A70?style=for-the-badge&labelColor=101014)
+![Services](https://img.shields.io/badge/AGENC_SERVICES-5%2F5-B49A70?style=for-the-badge&labelColor=101014)
+
+**INITIAL PRODUCTION RELEASE — ACCEPTED**
+
+</div>
+
+| Metric | December 19 Baseline | December 21 Production |
+| :--- | ---: | ---: |
+| Core infrastructure milestones | 16/16 | 16/16 |
+| Core infrastructure progress | 100% | 100% |
+| Integrated production modules | 8 | 8 |
+| Global command roots | 24 | 23 |
+| Gateway subcommands | 8 | 4 |
+| Executable slash functionalities | 31 | 26 |
+| Dedicated AgenC intelligence services | — | 5 |
+| Production databases | 3 | 4 |
+| Protocol safety locks | 10 | 10 |
+| Cloud functional acceptance | — | 19/19 |
+| Cloud deployment | Planned | Completed |
+| Automatic cloud startup | — | Enabled |
+
+The previous accumulated automated validation baseline of 49,665 checks is preserved within the December 19 historical milestone.
+
+Historical automated validation totals and current production acceptance results are tracked separately.
+
+No combined automated validation total is asserted without a reconciled cumulative acceptance record.
+
+---
+
+### Changed // Strategic Development Direction
+
+![Category](https://img.shields.io/badge/UPDATE-STRATEGIC_EVOLUTION-B49A70?style=flat-square&labelColor=101014)
+
+ASCENSION develops four complementary pillars around the AgenC ecosystem.
+
+| Pillar | Responsibility | Status |
+| :--- | :--- | :--- |
+| Crypto Intelligence | Cryptocurrency information, analytics, news, and alerts | Operational |
+| AgenC Gateway | AgenC discovery, knowledge, and agent intelligence | Operational |
+| On-Chain Utility | Expanded Solana and blockchain intelligence | Future expansion |
+| ASCENSION RPG | Original persistent role-playing experience inspired by AgenC lore | Planned |
+
+Sustainable Economy remains a supporting framework across these pillars rather than an independent fifth pillar.
+
+### Changed // Development Priorities
+
+- Maintain the accepted production foundation.
+- Expand the five AgenC intelligence services.
+- Improve graphical intelligence interfaces.
+- Develop ASCENSION Task Studio.
+- Evaluate native AgenC execution integration.
+- Resume On-Chain Utility development when appropriate.
+- Develop sustainable membership and execution-based services.
+- Continue ASCENSION RPG development through dedicated milestones.
+
+### Deferred // Pump Intelligence
+
+![Category](https://img.shields.io/badge/STATUS-PUMP_INTELLIGENCE_PAUSED-651C2C?style=flat-square&labelColor=101014)
+
+Initial Pump.fun, PumpSwap, and Solana intelligence research has been initiated.
+
+Production deployment has been deferred to prioritize the accepted ASCENSION foundation and the initial public release.
+
+- Candidate development remains preserved.
+- Complete production acceptance remains pending.
+- Supported on-chain data contracts require further validation.
+- Token risk intelligence requires additional acceptance.
+- Provider resource requirements remain under evaluation.
+- No Pump Intelligence production service has been activated.
+
+This decision does not remove Pump Intelligence from the long-term roadmap.
+
+---
+
+### Planned // ASCENSION Task Studio
+
+![Category](https://img.shields.io/badge/FUTURE-TASK_STUDIO-92949D?style=flat-square&labelColor=101014)
+
+ASCENSION Task Studio represents the planned evolution of the existing private draft workspace.
+
+| Capability | Status |
+| :--- | :--- |
+| Private draft creation | Operational |
+| Persistent draft management | Operational |
+| Markdown and JSON exports | Operational |
+| Structured task templates | Planned |
+| Acceptance criteria builder | Planned |
+| Deterministic task readiness evaluation | Planned |
+| Task risk analysis | Planned |
+| Marketplace-based budget intelligence | Planned |
+| Provider discovery assistance | Planned |
+| Native task publication | Future evaluation |
+
+The existing private draft foundation remains free.
+
+Advanced Task Studio capabilities may be included in future Utility or PRO services according to their operational resource requirements.
+
+No automatic task publication or on-chain execution is currently enabled.
+
+---
+
+### Planned // Native Execution Layer
+
+![Category](https://img.shields.io/badge/FUTURE-NATIVE_EXECUTION_LAYER-92949D?style=flat-square&labelColor=101014)
+
+The ASCENSION Native Execution Layer, or NEL, introduces a planned architecture for evaluating and integrating supported native AgenC execution capabilities.
+
+| Milestone | Development Area | Status |
+| :--- | :--- | :--- |
+| NEL-01 | Official interface, SDK, CLI, runtime, and licensing evaluation | Planned |
+| NEL-02 | Isolated native integration adapter | Planned |
+| NEL-03 | Agent identity and execution controls | Planned |
+| NEL-04 | Autonomous worker architecture | Planned |
+| NEL-05 | Multi-agent coordination | Planned |
+| NEL-06 | Commercial service workflows | Planned |
+
+Development objectives include:
+
+- Preserve the accepted ASCENSION Python infrastructure.
+- Evaluate supported native AgenC interfaces.
+- Establish isolated integration boundaries.
+- Implement explicit execution authorization.
+- Evaluate controlled autonomous task execution.
+- Introduce supported agent coordination.
+- Implement resource and execution budgets.
+- Preserve persistent execution audit records.
+- Validate commercial workflows and settlement where supported.
+
+```mermaid
+flowchart TD
+    A["ASCENSION FOUNDATION"]
+    B["OFFICIAL AGENC INTERFACE EVALUATION"]
+    C["ISOLATED NATIVE ADAPTER"]
+    D["IDENTITY & EXECUTION CONTROLS"]
+    E["AUTONOMOUS WORKER"]
+    F["MULTI-AGENT COORDINATION"]
+    G["COMMERCIAL SERVICE WORKFLOWS"]
+
+    A -.-> B -.-> C -.-> D -.-> E -.-> F -.-> G
+
+    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
+    classDef planned fill:#101014,stroke:#92949D,color:#E5D6B8,stroke-dasharray:5 5;
+
+    class A gold;
+    class B,C,D,E,F,G planned;
+
+    linkStyle default stroke:#B49A70,stroke-width:1.5px;
+```
+
+All native execution capabilities remain subject to official interface availability, licensing, technical feasibility, security validation, and operational sustainability.
+
+The current production release does not include autonomous task claiming, native transaction execution, or automated commercial settlement.
+
+---
+
+### Changed // Sustainable Economic Architecture
+
+![Category](https://img.shields.io/badge/UPDATE-SUSTAINABLE_ECONOMY-B49A70?style=flat-square&labelColor=101014)
+
+The future economic framework has been revised to prioritize sustainable operations, service quality, and long-term development.
+
+This proposal supersedes the previous fixed revenue allocation model recorded in the December 19 milestone.
+
+### Proposed Service Architecture
+
+| Access Tier | Responsibility | Status |
+| :--- | :--- | :--- |
+| FREE | Existing intelligence and community services | Operational |
+| UTILITY | Advanced intelligence and personalized monitoring | Planned |
+| PRO | Professional research, automation, and advanced tools | Proposed |
+| Execution Credits | Resource-intensive and execution-based services | Proposed |
+
+### Free Access
+
+Existing operational services remain freely accessible to eligible community members.
+
+- Crypto Intelligence.
+- AgenC Gateway.
+- Five foundational AgenC intelligence services.
+- Public marketplace discovery.
+- Public agent profiles.
+- Basic private task preparation.
+- Community participation.
+
+### Planned Utility Membership
+
+| Parameter | Proposed Configuration |
+| :--- | :--- |
+| Payment asset | SOL |
+| Target annual price | 1 SOL |
+| Membership duration | 12 months |
+| Authorization | Internal persistent entitlement |
+| Additional Discord roles | Not required |
+| Mandatory ALB3RT holdings | None |
+| Mandatory AGENC holdings | None |
+| Payment activation | Disabled |
+
+The proposed target price is not an active commercial offer.
+
+Future renewal pricing and included service limits remain subject to operational sustainability.
+
+### Future PRO & Execution Credits
+
+Potential future capabilities include:
+
+- Advanced historical intelligence.
+- Personalized ecosystem monitoring.
+- Advanced Task Studio.
+- Professional marketplace intelligence.
+- Expanded research tools.
+- Controlled automation.
+- Native execution workflows.
+- External AI processing.
+- Resource-intensive API operations.
+- Multi-agent coordination.
+
+Final PRO pricing and execution credit pricing remain pending.
+
+Unlimited AI processing, unlimited external API consumption, and unlimited autonomous execution are not promised.
+
+### Revised Revenue Allocation
+
+The previous fixed 70% / 20% / 10% Utility revenue allocation is superseded.
+
+Future service revenue will prioritize actual obligations and sustainable operations.
+
+| Priority | Allocation Responsibility |
+| :--- | :--- |
+| 01 | Infrastructure and essential service expenses |
+| 02 | Existing membership service obligations |
+| 03 | Operational reserves |
+| 04 | Development and maintenance |
+| 05 | Verified available surplus |
+| 06 | Conditional ecosystem support |
+
+The long-term operational reserve objective is at least six months of essential operating expenses.
+
+Discretionary ecosystem operations require sufficient funding for existing service obligations, operational reserves, and development requirements.
+
+### Conditional Buyback & Burn
+
+| Asset | Share of Approved Future Buyback Allocation |
+| :--- | ---: |
+| ALB3RT | 50% |
+| AGENC | 50% |
+
+These percentages apply exclusively to an approved future buyback allocation.
+
+They do not represent fixed percentages of total revenue.
+
+```mermaid
+flowchart TD
+    A["FUTURE SERVICE REVENUE"]
+    B["OPERATING EXPENSES"]
+    C["SERVICE OBLIGATIONS"]
+    D["OPERATIONAL RESERVES"]
+    E["DEVELOPMENT & MAINTENANCE"]
+    F["VERIFIED AVAILABLE SURPLUS"]
+    G["APPROVED BUYBACK ALLOCATION"]
+    H["50% ALB3RT"]
+    I["50% AGENC"]
+
+    A --> B --> C --> D --> E --> F
+    F -. Conditional Authorization .-> G
+    G -.-> H
+    G -.-> I
+
+    classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
+    classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
+    classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
+    classDef planned fill:#101014,stroke:#92949D,color:#E5D6B8,stroke-dasharray:5 5;
+
+    class A gold;
+    class B,C,D,E dark;
+    class F crimson;
+    class G,H,I planned;
+
+    linkStyle default stroke:#B49A70,stroke-width:1.5px;
+```
+
+Any future buyback and burn operation requires verified available surplus, explicit authorization, accepted transaction safeguards, and transparent reporting.
+
+No automatic per-payment buyback, burn, or treasury transaction is enabled.
+
+---
+
+### Added // Operational Treasury Transparency
+
+![Category](https://img.shields.io/badge/UPDATE-TREASURY_TRANSPARENCY-B49A70?style=flat-square&labelColor=101014)
+
+ASCENSION introduces public operational treasury reporting to communicate relevant infrastructure funding and expenditure.
+
+| Reference | Category | Amount | Status |
+| :--- | :--- | :--- | :--- |
+| OPS-0001 | Operational Funding | 0.4350 SOL ($25.00 USD) | Completed |
+| OPS-0002 | Operational Expense | $16.95 USD | Paid |
+
+Both records relate to cloud infrastructure and hosting.
+
+The operational expense represents spending from the previously reported operational funding and is not a separate funding contribution.
+
+Public treasury reporting will preserve operational transparency without disclosing sensitive financial or infrastructure information.
+
+Private operational records remain separate from public treasury reports.
+
+Automated treasury accounting and transaction execution remain planned.
+
+---
+
+### Changed // ASCENSION RPG Economic Direction
+
+![Category](https://img.shields.io/badge/UPDATE-RPG_ECONOMIC_ARCHITECTURE-651C2C?style=flat-square&labelColor=101014)
+
+The planned RPG initialization architecture has transitioned from direct LP token payments to SOL-based payments.
+
+This proposal supersedes the historical LP-based initialization model recorded in the December 16 economic foundation milestone.
+
+| Parameter | Historical Proposal | Current Planned Direction |
+| :--- | :--- | :--- |
+| Initialization payment | ALB3RT/AGENC LP | SOL |
+| Player-managed LP acquisition | Required | Not required |
+| Liquidity pair | ALB3RT/AGENC | ALB3RT/AGENC |
+| Liquidity management | Player contribution | ASCENSION-managed allocation |
+| Foundational cosmetic content | Separate design | Included with initialization |
+| Additional skin packs | Planned | Optional SOL purchases |
+| Ascension Pass | Planned | Optional seasonal access |
+| Production activation | Disabled | Disabled |
+
+Future RPG revenue allocation will prioritize approved liquidity contributions, controlled liquidity locking, operational sustainability, and continued gameplay development.
+
+The intended liquidity strategy prioritizes permanent locking of the majority of allocated liquidity, with controlled operational provisions.
+
+Exact allocation percentages remain subject to dedicated economic development and acceptance.
+
+The RPG revenue model remains separate from the proposed Utility surplus-based buyback framework.
+
+### Preserved Economic Foundation
+
+Previously recorded economic milestones remain part of the project history:
+
+- ALB3RT/AGENC liquidity pool establishment.
+- Initial LP token identification.
+- LP transfer validation.
+- Initial permanent liquidity lock.
+- Fee Key NFT issuance.
+- Trading fee harvesting interface identification.
+
+The current on-chain state must be independently revalidated before future production economic activation.
+
+No RPG payments, automated liquidity contributions, or reward distributions are currently enabled.
+
+---
+
+### Security & Release Boundaries
+
+<div align="center">
+
+![Security](https://img.shields.io/badge/PROTOCOL_LOCKS-10%2F10-2E7D32?style=for-the-badge&labelColor=101014)
+![Payments](https://img.shields.io/badge/PRODUCTION_PAYMENTS-DISABLED-651C2C?style=for-the-badge&labelColor=101014)
+![Treasury](https://img.shields.io/badge/TREASURY_AUTOMATION-DISABLED-651C2C?style=for-the-badge&labelColor=101014)
+![RPG](https://img.shields.io/badge/RPG_GAMEPLAY-LOCKED-651C2C?style=for-the-badge&labelColor=101014)
+
+</div>
+
+| Component | Status |
+| :--- | :--- |
+| AgenC Gateway | Enabled |
+| Foundational AgenC intelligence services | Operational |
+| Production payments | Disabled |
+| SOL payment automation | Disabled |
+| LP payment automation | Disabled |
+| Treasury automation | Disabled |
+| Reward distribution | Disabled |
+| RPG gameplay | Disabled |
+| Market Intelligence expansion | Disabled |
+| Automatic destructive maintenance | Disabled |
+| Native autonomous execution | Not implemented |
+
+### Validation Boundaries
+
+- Production acceptance applies to the implemented and accepted release scope.
+- Foundational intelligence services do not represent completion of their advanced development roadmaps.
+- Actual ecosystem notifications depend on detected upstream changes.
+- External provider availability is not guaranteed.
+- Graphical interface improvements remain ongoing.
+- Production acceptance does not constitute an independent security audit.
+- Initial cloud deployment does not constitute a guarantee of uninterrupted availability.
+- Complete host restart and full-host disaster recovery remain future operational objectives.
+- Economic operations remain locked.
+- No guaranteed financial returns, token appreciation, commercial earnings, or future rewards are implied.
+
+### Release Communication
+
+| Release Checkpoint | Status |
+| :--- | :--- |
+| LC-07 A — Local Production Baseline | Completed |
+| LC-07 B — Cloud Infrastructure | Completed |
+| LC-07 C — Production Migration and Activation | Completed |
+| LC-07 D — Discord Functional Acceptance | Completed |
+| LC-07 E — Persistence and Recovery | Completed |
+| LC-08 A — GitHub Documentation | In progress |
+| LC-08 B — Discord Documentation | Pending |
+| LC-09 — Public Production Announcement | Pending |
+
+### Next Development Objectives
+
+- Complete public production documentation.
+- Publish Development Report #004.
+- Synchronize Discord announcements and service documentation.
+- Publish The Awakening production announcement.
+- Continue production stability observation.
+- Improve graphical intelligence interfaces.
+- Expand the five AgenC intelligence services.
+- Develop ASCENSION Task Studio.
+- Evaluate the Native Execution Layer.
+- Resume On-Chain Utility development when appropriate.
+- Continue sustainable economic and RPG development.
+
+> [!IMPORTANT]
+> The Awakening represents the initial operational production release of ASCENSION. It does not represent completion of all four development pillars or activation of economic operations.
+
+<div align="center">
+
+[![Gateway](https://img.shields.io/badge/EXPLORE-AGENC_GATEWAY-B49A70?style=for-the-badge&labelColor=101014)](docs/agent-gateway.md)
+[![Intelligence](https://img.shields.io/badge/EXPLORE-CRYPTO_INTELLIGENCE-B49A70?style=for-the-badge&labelColor=101014)](docs/intelligence.md)
+[![Roadmap](https://img.shields.io/badge/EXPLORE-DEVELOPMENT_ROADMAP-92949D?style=for-the-badge&labelColor=101014)](ROADMAP.md)
+
+**THE FOUNDATION IS COMPLETE.**
+
+**THE NETWORK IS ONLINE.**
+
+**AGENT 001 HAS AWAKENED.**
+
+**INITIALIZE. EXECUTE. ASCEND.**
+
+</div>
 
 ---
 
@@ -47,19 +984,19 @@ This document tracks the evolution of ASCENSION Network through its development 
 
 </div>
 
-Stage 01-B has successfully completed its functional, security, integration, resilience, and production acceptance milestones.
+Stage 01-B successfully completed its functional, security, integration, resilience, and production acceptance milestones.
 
-Alb3rT // Agent 001 now provides an integrated Discord interface for discovering and understanding the AgenC ecosystem alongside the existing Crypto Intelligence services.
+Alb3rT // Agent 001 introduced an integrated Discord interface for discovering and understanding the AgenC ecosystem alongside existing Crypto Intelligence services.
 
-This milestone establishes the second operational pillar of ASCENSION Network.
+This milestone established the second operational pillar of ASCENSION.
 
-The Gateway is an independent, non-custodial integration designed to make the AgenC ecosystem more accessible to both experienced and new users.
+The Gateway was developed as an independent, non-custodial integration designed to make the AgenC ecosystem more accessible to both experienced and new users.
 
 ### Added // AgenC Gateway
 
 ![Category](https://img.shields.io/badge/UPDATE-AGENC_GATEWAY-B49A70?style=flat-square&labelColor=101014)
 
-| Command | Functionality |
+| Command at Milestone | Functionality |
 | :--- | :--- |
 | `/agenc help` | Discover available commands and workflows |
 | `/agenc guide` | Interactive knowledge center |
@@ -70,9 +1007,12 @@ The Gateway is an independent, non-custodial integration designed to make the Ag
 | `/agenc tasks` | Discover public tasks and settlement receipts |
 | `/agenc drafts` | Create and manage private task drafts |
 
-All eight commands can be accessed without mandatory technical identifiers.
+All eight commands could be accessed without mandatory technical identifiers.
 
-Advanced public task and receipt lookups remain available where appropriate.
+Advanced public task and receipt lookups remained available where appropriate.
+
+> [!NOTE]
+> This historical command architecture was subsequently consolidated into four unified commands in production release v0.1.0.
 
 ### Added // Knowledge Center
 
@@ -90,7 +1030,7 @@ Advanced public task and receipt lookups remain available where appropriate.
 - Troubleshooting information.
 - Release notes.
 
-Ten knowledge categories are available through a consolidated interactive interface.
+Ten knowledge categories were available through a consolidated interactive interface.
 
 ### Added // Marketplace & Agent Discovery
 
@@ -109,7 +1049,7 @@ Ten knowledge categories are available through a consolidated interactive interf
 - Explicit data provenance.
 - Partial source availability handling.
 
-Marketplace discovery does not automatically hire agents or initiate transactions.
+Marketplace discovery did not automatically hire agents or initiate transactions.
 
 ### Added // Public Task Intelligence
 
@@ -126,7 +1066,7 @@ Marketplace discovery does not automatically hire agents or initiate transaction
 - Historical observation disclosure.
 - Private task exclusion.
 
-The Gateway does not fabricate unavailable task information, settlement values, or protocol data.
+The Gateway did not fabricate unavailable task information, settlement values, or protocol data.
 
 ### Added // Private Task Workspace
 
@@ -148,9 +1088,9 @@ The Gateway does not fabricate unavailable task information, settlement values, 
 | Private drafts per user | 10 |
 | Global draft capacity | 5,000 |
 
-Task drafts remain local planning documents until independently published through supported AgenC interfaces.
+Task drafts remained private planning documents until independently published through supported AgenC interfaces.
 
-No automatic publication, agent hiring, payment, or on-chain execution is performed.
+No automatic publication, agent hiring, payment, or on-chain execution was performed.
 
 ### Added // Ecosystem Intelligence
 
@@ -171,9 +1111,9 @@ No automatic publication, agent hiring, payment, or on-chain execution is perfor
 | `#agenc-terminal` | Interactive AgenC Gateway commands |
 | `#agenc-intelligence` | Automated ecosystem change notifications |
 
-The intelligence monitor establishes an initial observation baseline before publishing subsequent detected changes.
+The intelligence monitor established an initial observation baseline before publishing subsequent detected changes.
 
-Publication frequency depends on detected upstream changes rather than an artificial daily publication schedule.
+Publication frequency depended on detected upstream changes rather than an artificial daily publication schedule.
 
 ### Improved // User Experience
 
@@ -189,12 +1129,12 @@ Publication frequency depends on detected upstream changes rather than an artifi
 - Combined task creation and private draft management.
 - Removed mandatory technical identifier requirements.
 - Preserved optional advanced lookup capabilities.
-- Preserved the original 23 Core commands.
+- Preserved the original 23 Core commands at this milestone.
 
 <div align="center">
 
 ![Previous](https://img.shields.io/badge/PREVIOUS_COMMANDS-17-92949D?style=for-the-badge&labelColor=101014)
-![Current](https://img.shields.io/badge/FINAL_COMMANDS-8-B49A70?style=for-the-badge&labelColor=101014)
+![Current](https://img.shields.io/badge/MILESTONE_COMMANDS-8-B49A70?style=for-the-badge&labelColor=101014)
 ![Reduction](https://img.shields.io/badge/COMMAND_REDUCTION-52.9%25-2E7D32?style=for-the-badge&labelColor=101014)
 
 **LESS COMPLEXITY. GREATER ACCESSIBILITY.**
@@ -219,7 +1159,7 @@ Publication frequency depends on detected upstream changes rather than an artifi
 - Private authorization denial responses.
 - Per-command cooldowns.
 
-No additional community role is required to access the existing AgenC Gateway.
+No additional community role was required to access the existing AgenC Gateway.
 
 ### Improved // Resource Protection & Resilience
 
@@ -277,7 +1217,7 @@ Controlled concurrency testing verified that 500 identical simultaneous requests
 
 </div>
 
-| Metric | Previous Milestone | Current Milestone |
+| Metric | Previous Milestone | Recorded at Milestone |
 | :--- | ---: | ---: |
 | Core infrastructure milestones | 16/16 | 16/16 |
 | Core infrastructure progress | 100% | 100% |
@@ -293,7 +1233,7 @@ Controlled concurrency testing verified that 500 identical simultaneous requests
 | Remaining protocol safety locks | 11 | 10 |
 | Verified recovery archive files | — | 64 |
 
-The registered `/agenc` group contains eight subcommands and is counted once in the global command inventory.
+The registered `/agenc` group contained eight subcommands and was counted once in the global command inventory.
 
 Automated validation totals represent cumulative accepted checks across development, integration, recovery, and acceptance runs rather than unique test cases.
 
@@ -307,7 +1247,7 @@ Automated validation totals represent cumulative accepted checks across developm
 
 </div>
 
-| Validation Area | Status |
+| Validation Area | Status at Milestone |
 | :--- | :--- |
 | Integrated offline startup | Verified |
 | Discord command registration | Verified |
@@ -341,7 +1281,7 @@ Automated validation totals represent cumulative accepted checks across developm
 | Automatic restarts | 0 |
 | New error markers | 0 |
 
-These measurements describe the observed production workload and do not constitute a long-term capacity or uptime guarantee.
+These measurements describe the observed historical workload and do not constitute a long-term capacity or uptime guarantee.
 
 ### Gateway Architecture
 
@@ -397,24 +1337,18 @@ flowchart TD
 
 ![Category](https://img.shields.io/badge/UPDATE-STRATEGIC_EVOLUTION-B49A70?style=flat-square&labelColor=101014)
 
-ASCENSION Network is organized around four complementary pillars.
+The four-pillar architecture was established during this milestone.
 
-| Pillar | Responsibility | Status |
+| Pillar | Responsibility | Status at Milestone |
 | :--- | :--- | :--- |
 | Crypto Intelligence | Cryptocurrency information, analytics, news, and alerts | Accepted |
 | AgenC Gateway | AgenC ecosystem discovery, education, and agent utility | Accepted |
-| On-Chain Utility | Pump.fun, Solana, and expanded blockchain intelligence | Next development stage |
+| On-Chain Utility | Pump.fun, Solana, and expanded blockchain intelligence | Planned next stage |
 | ASCENSION RPG | Persistent role-playing experience inspired by AgenC lore | Planned |
 
-Sustainable Economy serves as a supporting framework across the ecosystem rather than a separate pillar.
+Sustainable Economy was established as a supporting framework rather than a separate pillar.
 
-### Planned // On-Chain Utility
-
-![Category](https://img.shields.io/badge/NEXT-ON_CHAIN_UTILITY-92949D?style=flat-square&labelColor=101014)
-
-The next development stage will expand ASCENSION into the wider Solana ecosystem.
-
-Initial development priorities include:
+### Planned at Milestone // On-Chain Utility
 
 - Pump.fun ecosystem integration.
 - PumpSwap market intelligence.
@@ -427,17 +1361,13 @@ Initial development priorities include:
 - On-chain intelligence reports.
 - Observable token risk indicators.
 
-Radar, Sentinel, and Intelligence Reports are the initial priority systems.
+Radar, Sentinel, and Intelligence Reports were identified as initial priority systems.
 
-All capabilities remain subject to supported data interfaces, provider availability, security requirements, infrastructure costs, and production acceptance.
+### Historical Proposal // Sustainable Utility Membership
 
-### Planned // Sustainable Utility Membership
+![Category](https://img.shields.io/badge/HISTORICAL-ECONOMIC_PROPOSAL-92949D?style=flat-square&labelColor=101014)
 
-![Category](https://img.shields.io/badge/UPDATE-SUSTAINABLE_ECONOMY-B49A70?style=flat-square&labelColor=101014)
-
-The planned On-Chain Utility architecture introduces an optional membership model intended to support sustainable infrastructure and continued development.
-
-| Service | Proposed Access Model |
+| Service | Proposed Access Model at Milestone |
 | :--- | :--- |
 | Crypto Intelligence | Free |
 | AgenC Gateway | Free |
@@ -447,70 +1377,51 @@ The planned On-Chain Utility architecture introduces an optional membership mode
 | Proposed annual membership | $50 USD equivalent |
 | Membership duration | 365 days |
 
-Membership authorization is intended to use internal access entitlements without creating additional Discord roles.
+Membership authorization was intended to use internal access entitlements without creating additional Discord roles.
 
-### Planned // Revenue Allocation
+### Historical Proposal // Revenue Allocation
 
-| Allocation | Proposed Share | Purpose |
-| :--- | ---: | :--- |
-| Operations & Development | 70% | Cloud infrastructure, API services, development tools, and operating reserves |
-| Liquidity Support | 20% | ALB3RT/AGENC liquidity support |
-| ALB3RT Buyback & Burn | 10% | Controlled token purchases and verifiable token burns |
+| Allocation | Proposed Share at Milestone |
+| :--- | ---: |
+| Operations & Development | 70% |
+| Liquidity Support | 20% |
+| ALB3RT Buyback & Burn | 10% |
 
 ```mermaid
 flowchart TD
-    A["ON-CHAIN UTILITY MEMBERSHIP"]
+    A["HISTORICAL UTILITY PROPOSAL"]
     B["SOL REVENUE"]
 
     C["70%<br/>Operations & Development"]
     D["20%<br/>Liquidity Support"]
     E["10%<br/>ALB3RT Buyback & Burn"]
 
-    F["Cloud Infrastructure"]
-    G["API Services & Development"]
-    H["ALB3RT / AGENC Liquidity"]
-    I["Verifiable Token Burns"]
-
     A --> B
     B --> C
     B --> D
     B --> E
 
-    C --> F
-    C --> G
-    D --> H
-    E --> I
-
     classDef gold fill:#B49A70,stroke:#E5D6B8,color:#101014,stroke-width:2px;
     classDef dark fill:#101014,stroke:#B49A70,color:#E5D6B8;
     classDef crimson fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
-    classDef titanium fill:#92949D,stroke:#E5D6B8,color:#101014;
 
     class A gold;
     class B crimson;
     class C,D,E dark;
-    class F,G,H,I titanium;
 
     linkStyle default stroke:#B49A70,stroke-width:1.5px;
 ```
 
-The proposed allocation is specific to future On-Chain Utility membership revenue.
+This proposal was never activated.
 
-Execution remains subject to operating expenses, reserve requirements, treasury safeguards, and economic acceptance.
+> [!IMPORTANT]
+> The historical $50 USD equivalent membership target and fixed 70/20/10 revenue allocation were superseded by the revised economic architecture recorded in production release v0.1.0.
 
-Initial treasury operations are intended to be manually controlled and transparently reported.
+### Planned at Milestone // Cloud Infrastructure
 
-This model does not replace the historical RPG liquidity-based initialization proposal, which remains subject to separate economic design and validation.
+The original development sequence proposed cloud deployment after initial Pump.fun and On-Chain Utility acceptance.
 
-No membership payments, buybacks, automated burns, or treasury automation have been activated through this milestone.
-
-### Planned // Cloud Infrastructure
-
-![Category](https://img.shields.io/badge/FUTURE-CLOUD_DEPLOYMENT-92949D?style=flat-square&labelColor=101014)
-
-Following the acceptance of the initial Pump.fun and On-Chain Utility release, ASCENSION will transition from its local production environment toward dedicated cloud infrastructure.
-
-Planned objectives include:
+Planned objectives included:
 
 - Continuous service availability.
 - Independent production infrastructure.
@@ -522,19 +1433,13 @@ Planned objectives include:
 - Disaster recovery and backup management.
 - Separation of production and development environments.
 
-Cloud deployment will precede focused ASCENSION RPG development.
+This development sequence was subsequently revised. Initial cloud deployment was completed on December 21, 2026, ahead of On-Chain Utility production acceptance.
 
-Continuous availability remains a future operational objective rather than an existing service guarantee.
+### Planned at Milestone // ASCENSION RPG
 
-### Planned // ASCENSION RPG
+ASCENSION RPG was envisioned as an original futuristic role-playing universe inspired by AgenC lore.
 
-![Category](https://img.shields.io/badge/FUTURE-ASCENSION_RPG-651C2C?style=flat-square&labelColor=101014)
-
-ASCENSION RPG is envisioned as an original futuristic role-playing universe inspired by AgenC lore.
-
-Players will enter a persistent agent-based environment centered on progression, contracts, specialization, combat, equipment, and seasonal operations.
-
-Planned systems include:
+Planned systems included:
 
 - Agent initialization.
 - Character architecture.
@@ -547,23 +1452,20 @@ Planned systems include:
 - Seasonal operations.
 - Sustainable economic integration.
 
-The RPG will be developed as an independent creative experience, without implying official AgenC affiliation.
+### Validation Boundaries at Milestone
 
-### Validation Boundaries
-
-- AgenC Gateway development closure has been accepted.
-- Additional Gateway feature expansion is not planned for the current development cycle.
+- AgenC Gateway development closure was accepted.
 - Automated notification recovery was verified through controlled testing.
-- Actual future intelligence publications depend on detected upstream changes.
-- Production acceptance does not constitute an independent security audit.
-- Continuous cloud availability has not yet been implemented.
+- Future intelligence publications depended on detected upstream changes.
+- Production acceptance did not constitute an independent security audit.
+- Continuous cloud availability had not yet been implemented.
 - The separate AgenC daemon remained stopped during final acceptance.
-- Production payments remain disabled.
-- Treasury automation remains disabled.
-- RPG gameplay remains locked.
-- No guaranteed financial returns, token appreciation, or future rewards are implied.
+- Production payments remained disabled.
+- Treasury automation remained disabled.
+- RPG gameplay remained locked.
+- No guaranteed financial returns, token appreciation, or future rewards were implied.
 
-### Next Development Objectives
+### Development Objectives at Milestone
 
 - Public Development Hub synchronization.
 - Development Report #003.
@@ -574,8 +1476,7 @@ The RPG will be developed as an independent creative experience, without implyin
 - Cloud deployment.
 - ASCENSION RPG development.
 
-> [!IMPORTANT]
-> Stage 01-B closure represents the completion of the AgenC Gateway development milestone. It does not represent the launch of all four ASCENSION pillars or the activation of economic operations.
+Subsequent milestones revised the implementation sequence and expanded AgenC intelligence development.
 
 <div align="center">
 
@@ -604,9 +1505,9 @@ The RPG will be developed as an independent creative experience, without implyin
 
 </div>
 
-The foundational infrastructure of ASCENSION Network has completed production acceptance.
+The foundational infrastructure of ASCENSION completed production acceptance.
 
-Alb3rT // Agent 001 has reached a verified operational baseline, establishing the foundation for future AgenC integration, expanded intelligence capabilities, and the ASCENSION universe.
+Alb3rT // Agent 001 reached a verified operational baseline, establishing the foundation for future AgenC integration, expanded intelligence capabilities, and the ASCENSION universe.
 
 ### Added // Network Security
 
@@ -715,7 +1616,7 @@ Alb3rT // Agent 001 has reached a verified operational baseline, establishing th
 
 </div>
 
-| Metric | Previous | Current |
+| Metric | Previous | Recorded at Milestone |
 | :--- | ---: | ---: |
 | Core infrastructure milestones | 12/16 | 16/16 |
 | Core infrastructure progress | 75% | 100% |
@@ -774,7 +1675,7 @@ flowchart TD
 
 </div>
 
-| Component | Status |
+| Component | Status at Milestone |
 | :--- | :--- |
 | Security & Environment | Completed |
 | Core Infrastructure | Completed |
@@ -788,16 +1689,16 @@ flowchart TD
 | Destructive Maintenance | Locked |
 | Production Payments | Disabled |
 
-### Validation Boundaries
+### Validation Boundaries at Milestone
 
-- Solana RSS provider maintenance remains non-blocking.
-- Delivery reconciliation uses bounded message history.
-- Ambiguous deliveries are not automatically resent.
+- Solana RSS provider maintenance remained non-blocking.
+- Delivery reconciliation used bounded message history.
+- Ambiguous deliveries were not automatically resent.
 - Interrupted delivery recovery and forced shutdown behavior were evaluated using controlled fixtures.
-- Discord and SQLite do not share an atomic transaction.
-- Production acceptance does not constitute an independent security audit.
+- Discord and SQLite did not share an atomic transaction.
+- Production acceptance did not constitute an independent security audit.
 
-### Next Development Objectives
+### Development Objectives at Milestone
 
 - Public Development Hub synchronization.
 - Development Report #002.
@@ -807,7 +1708,7 @@ flowchart TD
 - Agent initialization.
 
 > [!IMPORTANT]
-> Core Infrastructure closure represents the completion of the foundational development phase. It does not represent the public launch of the entire ASCENSION universe or the activation of economic operations.
+> Core Infrastructure closure represented completion of the foundational development phase rather than activation of the complete ASCENSION universe or its economic operations.
 
 <div align="center">
 
@@ -837,14 +1738,16 @@ flowchart TD
 
 This milestone established the initial economic foundation of ASCENSION through a hybrid model assigning different functions to ALB3RT, AGENC, and SOL.
 
+The economic proposals recorded in this historical entry were subsequently revised in production release v0.1.0.
+
 ### Added // Hybrid Economic Model
 
 ![Category](https://img.shields.io/badge/UPDATE-ECONOMIC_ARCHITECTURE-B49A70?style=flat-square&labelColor=101014)
 
 - ALB3RT/AGENC liquidity foundation.
-- One-time initialization valued at $50 USD equivalent.
-- Designated ALB3RT/AGENC LP tokens for initialization.
-- Permanent locking of future initialization liquidity.
+- Proposed one-time initialization valued at $50 USD equivalent.
+- Proposed designated ALB3RT/AGENC LP tokens for initialization.
+- Proposed permanent locking of future initialization liquidity.
 - SOL payments for optional commercial content.
 - Separation of gameplay resources and blockchain payment assets.
 - Free access to core Crypto Intelligence and Agent Gateway functionality.
@@ -883,9 +1786,9 @@ This milestone established the initial economic foundation of ASCENSION through 
 
 </div>
 
-The recorded percentage refers to the initial LP position rather than the entire liquidity pool.
+The recorded percentage referred to the initial LP position rather than the entire liquidity pool.
 
-Trading fee harvesting remains pending validation.
+Trading fee harvesting remained pending validation.
 
 ### Added // Treasury Architecture
 
@@ -897,13 +1800,13 @@ Trading fee harvesting remains pending validation.
 | ASCENSION // Operations | Infrastructure and development expenses |
 | ASCENSION // Rewards | Funded community and gameplay reward budgets |
 
-Operational treasury accounting remains planned.
+Operational treasury accounting remained planned.
 
-### Changed // Agent Initialization
+### Historical Proposal // Agent Initialization
 
-The proposed initialization model transitioned from SOL to designated ALB3RT/AGENC LP tokens.
+The proposed initialization model transitioned from SOL to designated ALB3RT/AGENC LP tokens during this milestone.
 
-| Parameter | Previous Model | Updated Model |
+| Parameter | Previous Model | Historical Updated Model |
 | :--- | :--- | :--- |
 | Initialization asset | SOL | ALB3RT/AGENC LP |
 | Initialization price | SOL-based | $50 USD equivalent |
@@ -912,13 +1815,16 @@ The proposed initialization model transitioned from SOL to designated ALB3RT/AGE
 | Optional purchases | SOL | SOL |
 | Mandatory subscription | None | None |
 
-The economic model separates permanent liquidity contributions from commercial revenue available for operations.
+The economic model intended to separate permanent liquidity contributions from commercial revenue available for operations.
+
+> [!NOTE]
+> Direct LP-based player initialization was subsequently superseded by the planned SOL-based initialization architecture recorded in production release v0.1.0.
 
 ### Changed // Commercial Architecture
 
-Optional RPG products are intended to use SOL.
+Optional RPG products were intended to use SOL.
 
-Planned products include:
+Planned products included:
 
 - Ascension Passes.
 - Character skins.
@@ -927,7 +1833,7 @@ Planned products include:
 - Digital collectibles.
 - Seasonal content.
 
-Final pricing remains pending.
+Final pricing remained pending.
 
 ### Changed // Public Documentation
 
@@ -950,12 +1856,12 @@ Final pricing remains pending.
 | Trading fee tier | 0.25% |
 | Initial permanent lock | 1.240499441 LP |
 | Fee Key NFT | Issued |
-| Initialization price | $50 USD equivalent |
-| Initialization asset | ALB3RT/AGENC LP |
+| Proposed initialization price | $50 USD equivalent |
+| Proposed initialization asset | ALB3RT/AGENC LP |
 | Commercial payment asset | SOL |
 | Production payments | Disabled |
 
-### Economic Architecture
+### Historical Economic Architecture
 
 ```mermaid
 flowchart TD
@@ -984,13 +1890,13 @@ flowchart TD
 
     class A,D,E gold;
     class B,C,G dark;
-    class F,H crimson;
+    class H crimson;
     class I,J,K,L,M titanium;
 
     linkStyle default stroke:#B49A70,stroke-width:1.5px;
 ```
 
-The diagram represents the intended economic architecture.
+The diagram represents the historical intended economic architecture rather than active revenue allocation.
 
 ### Pending Validation at Milestone
 
@@ -1005,6 +1911,8 @@ The diagram represents the intended economic architecture.
 - [ ] Treasury accounting and reporting.
 - [ ] Reward distribution controls.
 - [ ] Production economic integration testing.
+
+These historical objectives are subject to the revised economic direction recorded in subsequent milestones.
 
 > [!IMPORTANT]
 > This economic milestone did not activate public RPG payments, automated rewards, or a production software release.
@@ -1030,7 +1938,7 @@ The diagram represents the intended economic architecture.
 
 </div>
 
-The first milestone established the technical foundation of ASCENSION and its agent-powered ecosystem.
+The first milestone established the technical foundation of ASCENSION and its agent-powered services.
 
 ### Core Infrastructure
 
@@ -1122,31 +2030,89 @@ The first milestone established the technical foundation of ASCENSION and its ag
 
 ## ◈ Unreleased
 
-![Status](https://img.shields.io/badge/NEXT-ON_CHAIN_UTILITY-92949D?style=for-the-badge&labelColor=101014)
+![Status](https://img.shields.io/badge/NEXT-INTELLIGENCE_EXPANSION-92949D?style=for-the-badge&labelColor=101014)
+![Production](https://img.shields.io/badge/PRODUCTION-ONLINE-2E7D32?style=for-the-badge&labelColor=101014)
 
 ### Public Development Hub
 
-- Final public documentation acceptance.
+- Complete production release documentation.
+- Development Report #004.
 - Discord communication synchronization.
-- Development Report #003.
-- Public AgenC Gateway development announcement.
-- Four-pillar ecosystem documentation.
+- Public production announcement.
+- Updated four-pillar ecosystem documentation.
 - Sustainable Economy documentation synchronization.
 
-### The Awakening
+### Production Stability
 
-- Public release preparation.
-- Community onboarding.
-- Network introduction.
-- Crypto Intelligence introduction.
-- AgenC Gateway introduction.
-- Future ecosystem expansion presentation.
+- Continued operational observation.
+- Expanded infrastructure monitoring.
+- Provider resource consumption analysis.
+- Graphical intelligence improvements.
+- Context-sensitive marketplace filters.
+- Continued dependency security maintenance.
+- Recurring recovery verification.
+- External recovery archive maintenance.
+- Full-host disaster recovery exercises.
+- Long-term infrastructure capacity evaluation.
+
+### AgenC Intelligence Expansion
+
+| Service | Foundation | Advanced Development |
+| :--- | :--- | :--- |
+| AgenC Opportunity Radar | Operational | Planned |
+| AgenC Network Intelligence | Operational | Planned |
+| AgenC Agent Passport | Operational | Planned |
+| AgenC Sentinel | Operational | Planned |
+| AgenC Provider Intelligence | Operational | Planned |
+
+Planned capabilities include:
+
+- Advanced public opportunity discovery.
+- Reward and deadline intelligence.
+- Supported task eligibility indicators.
+- Historical network observations.
+- Ecosystem adoption intelligence.
+- Structured daily, weekly, and monthly reports.
+- Expanded public agent reputation intelligence.
+- Verified identity indicators.
+- Personalized ecosystem monitoring.
+- New task and service notifications.
+- Marketplace demand and competition analysis.
+- Advanced provider reports.
+
+### ASCENSION Task Studio
+
+- Structured task templates.
+- Task specification assistance.
+- Acceptance criteria builder.
+- Deterministic readiness evaluation.
+- Task risk analysis.
+- Supported marketplace budget intelligence.
+- Provider discovery assistance.
+- Advanced draft management.
+- Improved export workflows.
+- Future native publishing integration where supported.
+
+### Native Execution Layer
+
+| Milestone | Development Objective | Status |
+| :--- | :--- | :--- |
+| NEL-01 | Official interface evaluation | Planned |
+| NEL-02 | Isolated integration adapter | Planned |
+| NEL-03 | Identity and execution controls | Planned |
+| NEL-04 | Autonomous worker | Planned |
+| NEL-05 | Multi-agent coordination | Planned |
+| NEL-06 | Commercial service workflows | Planned |
+
+Native execution development requires separate feasibility, licensing, resource, and security acceptance.
 
 ### Stage 02 // On-Chain Utility
 
-- Pump.fun integration.
-- PumpSwap intelligence.
-- Solana ecosystem monitoring.
+![Status](https://img.shields.io/badge/PUMP_INTELLIGENCE-PAUSED-651C2C?style=flat-square&labelColor=101014)
+
+- Resume Pump.fun integration development.
+- Complete PumpSwap intelligence validation.
+- Expand Solana ecosystem monitoring.
 - Public token launch discovery.
 - Bonding curve monitoring.
 - Token graduation monitoring.
@@ -1156,12 +2122,14 @@ The first milestone established the technical foundation of ASCENSION and its ag
 - Provider capacity and resource protection.
 - Production acceptance.
 
+Pump Intelligence candidate development remains preserved but has not been deployed into production.
+
 ### Intelligence Expansion Systems
 
 | System | Status | Priority |
 | :--- | :--- | :--- |
-| Radar | Planned | Primary |
-| Sentinel | Planned | Primary |
+| ASCENSION Radar | Planned | Primary |
+| ASCENSION Sentinel | Planned | Primary |
 | Intelligence Reports | Planned | Primary |
 | Watchtower | Planned | Secondary |
 | Research Lab | Planned | Future |
@@ -1169,35 +2137,56 @@ The first milestone established the technical foundation of ASCENSION and its ag
 | Operations | Planned | Future |
 | Trading Arena | Planned | Future |
 
+These future On-Chain Utility systems are distinct from the foundational AgenC Opportunity Radar and AgenC Sentinel services currently operational.
+
 ### Sustainable Economy
 
-- Optional SOL-based On-Chain Utility membership.
+- Free, Utility, and PRO capability separation.
+- Optional SOL-based Utility membership.
 - Internal membership entitlement management.
 - Membership payment validation.
-- Revenue allocation accounting.
+- Execution credit architecture.
+- Resource consumption accounting.
+- Provider cost accounting.
+- Existing service obligation accounting.
 - Operational reserve management.
-- Liquidity support.
-- ALB3RT buyback and burn procedures.
+- Conditional surplus evaluation.
+- ALB3RT and AGENC buyback and burn procedures.
 - Transparent treasury reporting.
-- Dynamic LP valuation engine.
+- Liquidity accounting.
 - Permanent liquidity batch procedures.
 - Separate RPG payment integration.
 - Revenue-funded reward controls.
+- Economic security acceptance.
 
-### Stage 03 // Cloud Deployment
+The planned Utility membership target is 1 SOL for 12 months.
 
-- Cloud provider selection.
-- Infrastructure cost evaluation.
-- Secure production environment.
-- Independent continuous operation.
-- Production and development separation.
-- Persistent storage migration.
-- Automated service supervision.
-- Monitoring and recovery.
-- Backup management.
-- Cloud production acceptance.
+No mandatory ALB3RT or AGENC token holding requirement is included in the proposed membership architecture.
 
-Cloud deployment will follow acceptance of the initial operational Pump.fun and On-Chain Utility release.
+PRO pricing and execution credit pricing remain pending.
+
+Future buyback and burn operations will be conditional on verified available surplus and separate economic acceptance.
+
+### Stage 03 // Ongoing Cloud Operations
+
+![Status](https://img.shields.io/badge/INITIAL_DEPLOYMENT-COMPLETE-2E7D32?style=flat-square&labelColor=101014)
+
+Initial cloud deployment has been completed.
+
+Future operational objectives include:
+
+- Recurring infrastructure maintenance.
+- Expanded availability monitoring.
+- Long-term resource consumption analysis.
+- Infrastructure capacity evaluation.
+- Periodic dependency security review.
+- Recurring backup verification.
+- External recovery archive maintenance.
+- Complete host restart acceptance.
+- Full-host disaster recovery exercises.
+- Continued deployment and rollback improvements.
+
+These ongoing operational objectives do not invalidate the accepted initial cloud deployment.
 
 ### Stage 04 // ASCENSION RPG
 
@@ -1213,13 +2202,19 @@ An original futuristic role-playing universe inspired by AgenC lore.
 - ASCENSION Armory.
 - Ascension Passes.
 - Seasonal operations.
-- Economic integration.
+- SOL-based initialization.
+- Foundational cosmetic content.
+- Optional digital commerce.
+- Sustainable liquidity integration.
+- Economic security acceptance.
 - RPG production acceptance.
 
 ### ASCENSION Armory
 
 - RPG equipment and accessories.
 - Character skins.
+- Foundational cosmetic packs.
+- Optional additional skin packs.
 - Cosmetic content.
 - Digital collectibles.
 - In-game utility.
@@ -1230,12 +2225,16 @@ The ASCENSION Armory is an internal RPG system and remains separate from the ext
 ### Stage 05 // Complete ASCENSION Release
 
 - Integration of all four pillars.
+- Advanced AgenC intelligence acceptance.
+- On-Chain Utility production acceptance.
+- ASCENSION RPG production acceptance.
 - Unified ecosystem acceptance.
-- Complete production validation.
+- Final integrated cloud acceptance.
 - Sustainable economic integration.
+- Complete production validation.
 - Full ASCENSION experience release.
 
-All unreleased capabilities remain subject to technical feasibility, development, security validation, infrastructure availability, and production acceptance.
+All unreleased capabilities remain subject to technical feasibility, development, security validation, infrastructure availability, operational sustainability, and production acceptance.
 
 ---
 
@@ -1245,55 +2244,106 @@ All unreleased capabilities remain subject to technical feasibility, development
 
 ![Core](https://img.shields.io/badge/CORE_INFRASTRUCTURE-100%25-B49A70?style=for-the-badge&labelColor=101014)
 ![Gateway](https://img.shields.io/badge/AGENC_GATEWAY-100%25-B49A70?style=for-the-badge&labelColor=101014)
-![Validation](https://img.shields.io/badge/VALIDATION_CHECKS-49665-2E7D32?style=for-the-badge&labelColor=101014)
+![Cloud](https://img.shields.io/badge/CLOUD_DEPLOYMENT-100%25-B49A70?style=for-the-badge&labelColor=101014)
+![Services](https://img.shields.io/badge/INTELLIGENCE_SERVICES-5%2F5-B49A70?style=for-the-badge&labelColor=101014)
+![Acceptance](https://img.shields.io/badge/CLOUD_ACCEPTANCE-19%2F19-2E7D32?style=for-the-badge&labelColor=101014)
 ![Payments](https://img.shields.io/badge/PRODUCTION_PAYMENTS-DISABLED-651C2C?style=for-the-badge&labelColor=101014)
 
 </div>
+
+*Updated: December 21, 2026.*
 
 | Development Area | Status |
 | :--- | :--- |
 | Security & Environment | 🟢 Completed — 100% |
 | Core application infrastructure | 🟢 Completed — 100% |
-| Crypto Intelligence | 🟢 Accepted |
-| Intelligence Feed V2 | 🟢 Core accepted |
-| Autonomous Signal Alerts | 🟢 Core accepted |
-| Network Security | 🟢 Completed |
-| ASCENSION Terminal | 🟢 Completed |
-| Administration | 🟢 Completed |
+| Crypto Intelligence | 🟢 Operational |
+| Intelligence Feed V2 | 🟢 Operational |
+| Autonomous Signal Alerts | 🟢 Operational |
+| Network Security | 🟢 Operational |
+| ASCENSION Terminal | 🟢 Operational |
+| Administration | 🟢 Operational |
 | Production Integration | 🟢 Completed |
 | AgenC Gateway | 🟢 Completed — 100% |
 | Gateway production acceptance | 🟢 Verified |
-| Gateway recovery baseline | 🟢 Verified |
-| Public Development Hub | 🟡 Synchronization in progress |
+| Gateway command consolidation | 🟢 Completed |
+| AgenC Opportunity Radar | 🟢 Foundation operational |
+| AgenC Network Intelligence | 🟢 Foundation operational |
+| AgenC Agent Passport | 🟢 Foundation operational |
+| AgenC Sentinel | 🟢 Foundation operational |
+| AgenC Provider Intelligence | 🟢 Foundation operational |
+| Private Task Workspace | 🟢 Operational |
+| Cloud deployment | 🟢 Completed — 100% |
+| Cloud functional acceptance | 🟢 Verified — 19/19 |
+| Production database integrity | 🟢 Verified — 4/4 |
+| Production recovery archive | 🟢 Verified |
+| Isolated application restoration | 🟢 Verified |
+| Controlled restart recovery | 🟢 Verified |
+| Automatic startup | 🟢 Enabled |
+| Agent 001 | 🟢 Cloud production online |
+| Development Report #001 | 🟢 Published |
 | Development Report #002 | 🟢 Published |
-| Development Report #003 | 🟡 Pending |
-| The Awakening | 🟡 Release preparation |
-| On-Chain Utility | ⚪ Next development stage |
-| Pump.fun integration | ⚪ Planned |
+| Development Report #003 | 🟢 Published |
+| Public Development Hub | 🟡 Synchronization in progress |
+| Development Report #004 | 🟡 Pending |
+| The Awakening | 🟢 Production operational |
+| Public production announcement | 🟡 Pending |
+| Advanced AgenC intelligence | ⚪ Planned |
+| ASCENSION Task Studio | ⚪ Planned expansion |
+| Native Execution Layer | ⚪ Planned |
+| On-Chain Utility | ⚪ Future expansion |
+| Pump Intelligence | 🟠 Development paused |
+| PumpSwap intelligence | 🟠 Development paused |
 | Solana ecosystem expansion | ⚪ Planned |
-| PumpSwap intelligence | ⚪ Planned |
-| Radar | ⚪ Planned |
-| Sentinel | ⚪ Planned |
+| ASCENSION Radar | ⚪ Planned |
+| ASCENSION Sentinel | ⚪ Planned |
 | Intelligence Reports | ⚪ Planned |
-| On-Chain Utility membership | ⚪ Planned |
-| Cloud deployment | ⚪ Planned |
+| Watchtower | ⚪ Planned |
+| Research Lab | ⚪ Planned |
+| Treasury Explorer | ⚪ Planned |
+| Operations | ⚪ Planned |
+| Trading Arena | ⚪ Planned |
+| Utility membership | ⚪ Planned |
+| PRO membership | ⚪ Proposed |
+| Execution Credits | ⚪ Proposed |
+| Operational treasury reporting | 🟢 Initiated |
 | ALB3RT/AGENC liquidity pool | 🟢 Previously established |
 | LP transfer functionality | 🟢 Previously tested |
 | Initial permanent liquidity lock | 🟢 Previously completed |
 | Fee Key NFT issuance | 🟢 Previously completed |
 | Actual fee harvesting | 🟡 Pending validation |
-| ALB3RT buyback & burn | ⚪ Planned |
+| ALB3RT buyback & burn | ⚪ Conditional future mechanism |
+| AGENC buyback & burn | ⚪ Conditional future mechanism |
 | Automated payment integration | ⚪ Planned |
 | Agent Initialization | ⚪ Planned |
 | ASCENSION RPG | ⚪ Planned |
 | ASCENSION Armory | ⚪ Planned |
-| Future Intelligence Expansions | ⚪ Planned |
+| ASCENSION Cycles | ⚪ Planned |
 | Complete ASCENSION Release | ⚪ Planned |
 | Production payments | 🔴 Disabled |
+| Treasury automation | 🔴 Disabled |
+| Automated reward distribution | 🔴 Disabled |
 
-Core and Gateway acceptance are tracked independently of future economic and RPG infrastructure.
+### Current Production Metrics
 
-The accepted local production baseline does not represent guaranteed continuous availability.
+| Metric | Accepted Result |
+| :--- | ---: |
+| Core infrastructure milestones | 16/16 |
+| Integrated production modules | 8/8 |
+| Global command roots | 23 |
+| AgenC Gateway subcommands | 4 |
+| Executable slash functionalities | 26 |
+| Foundational AgenC intelligence services | 5/5 |
+| Cloud functional acceptance | 19/19 |
+| Production database integrity | 4/4 |
+| Certified snapshot records | 395 |
+| Restored production modules | 8/8 |
+| Restored command roots | 23/23 |
+| Protocol safety locks | 10/10 |
+
+Historical automated validation metrics remain recorded within their corresponding development milestones.
+
+Current production acceptance is tracked independently of unreleased economic, intelligence, and RPG infrastructure.
 
 ### Four-Pillar Development
 
@@ -1301,9 +2351,9 @@ The accepted local production baseline does not represent guaranteed continuous 
 
 | PILLAR | DEVELOPMENT STATUS |
 | :--- | :--- |
-| **I // CRYPTO INTELLIGENCE** | ![Accepted](https://img.shields.io/badge/STATUS-ACCEPTED-2E7D32?style=flat-square&labelColor=101014) |
-| **II // AGENC GATEWAY** | ![Closed](https://img.shields.io/badge/STATUS-CLOSED-2E7D32?style=flat-square&labelColor=101014) |
-| **III // ON-CHAIN UTILITY** | ![Next](https://img.shields.io/badge/STATUS-NEXT_STAGE-B49A70?style=flat-square&labelColor=101014) |
+| **I // CRYPTO INTELLIGENCE** | ![Operational](https://img.shields.io/badge/STATUS-OPERATIONAL-2E7D32?style=flat-square&labelColor=101014) |
+| **II // AGENC GATEWAY** | ![Operational](https://img.shields.io/badge/STATUS-OPERATIONAL-2E7D32?style=flat-square&labelColor=101014) |
+| **III // ON-CHAIN UTILITY** | ![Future](https://img.shields.io/badge/STATUS-FUTURE_EXPANSION-92949D?style=flat-square&labelColor=101014) |
 | **IV // ASCENSION RPG** | ![Planned](https://img.shields.io/badge/STATUS-PLANNED-92949D?style=flat-square&labelColor=101014) |
 
 </div>
@@ -1314,24 +2364,36 @@ The accepted local production baseline does not represent guaranteed continuous 
 flowchart TD
     A["STAGE 00<br/>Security & Environment<br/>100% COMPLETE"]
     B["STAGE 01<br/>Core Infrastructure<br/>100% COMPLETE"]
-    C["STAGE 01-A<br/>Crypto Intelligence<br/>ACCEPTED"]
-    D["STAGE 01-B<br/>AgenC Gateway<br/>CLOSED"]
-    E["THE AWAKENING<br/>Public Release Preparation"]
-    F["STAGE 02<br/>On-Chain Utility<br/>Pump.fun & Solana"]
-    G["STAGE 03<br/>Cloud Deployment"]
-    H["STAGE 04<br/>ASCENSION RPG<br/>Inspired by AgenC Lore"]
-    I["STAGE 05<br/>Complete Four-Pillar Release"]
+    C["STAGE 01-A<br/>Crypto Intelligence<br/>OPERATIONAL"]
+    D["STAGE 01-B<br/>AgenC Gateway<br/>OPERATIONAL"]
+    E["AGENC INTELLIGENCE SERVICES<br/>5 FOUNDATIONAL SERVICES"]
+    F["STAGE 03<br/>Cloud Deployment<br/>100% COMPLETE"]
+    G["THE AWAKENING<br/>Production Release v0.1.0"]
+    H["PUBLIC DEVELOPMENT HUB<br/>Documentation Synchronization"]
+    I["ADVANCED AGENC INTELLIGENCE"]
+    J["TASK STUDIO & NATIVE EXECUTION LAYER"]
+    K["STAGE 02<br/>On-Chain Utility<br/>Future Expansion"]
+    L["STAGE 04<br/>ASCENSION RPG"]
+    M["STAGE 05<br/>Complete Four-Pillar Release"]
 
-    A --> B --> C --> D --> E --> F --> G --> H --> I
+    A --> B --> C --> D --> E --> F --> G --> H
+
+    G -.-> I
+    I -.-> J
+    G -.-> K
+    J -.-> M
+    K -.-> L
+    L -.-> M
 
     classDef completed fill:#101014,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
     classDef active fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:2px;
-    classDef planned fill:#101014,stroke:#92949D,color:#E5D6B8;
+    classDef planned fill:#101014,stroke:#92949D,color:#E5D6B8,stroke-dasharray:5 5;
     classDef awakening fill:#651C2C,stroke:#B49A70,color:#E5D6B8,stroke-width:3px;
 
-    class A,B,C,D completed;
-    class E awakening;
-    class F,G,H,I planned;
+    class A,B,C,D,E,F completed;
+    class G awakening;
+    class H active;
+    class I,J,K,L,M planned;
 
     linkStyle default stroke:#B49A70,stroke-width:1.5px;
 ```
@@ -1340,17 +2402,25 @@ flowchart TD
 
 ## ◈ Versioning Policy
 
-ASCENSION uses milestone-based development versioning.
+ASCENSION uses milestone-based development tracking and a separate production release series.
 
 | Classification | Meaning |
 | :--- | :--- |
-| Alpha | Early development and internal validation |
+| Historical Alpha | Internal development milestones and validation |
 | Beta | Community testing and feature refinement |
-| Stable | Production-ready releases |
+| Production | Operational releases accepted for their implemented scope |
 
-Version numbers in this document identify development milestones and do not necessarily indicate publicly available software releases.
+Historical alpha versions preserve the original development sequence.
+
+The production release series begins with v0.1.0 — The Awakening.
 
 Infrastructure milestones may be recorded independently of application version changes.
+
+Historical development entries are retained for transparency. Their metrics, proposals, and limitations describe the project at the time of the corresponding milestone.
+
+Later accepted decisions supersede earlier proposals where applicable.
+
+Production acceptance does not imply completion of the entire ASCENSION development roadmap.
 
 ---
 
@@ -1358,15 +2428,19 @@ Infrastructure milestones may be recorded independently of application version c
 
 **Build. Validate. Improve. Evolve.**
 
-ASCENSION is being developed as a unified experience combining autonomous intelligence, practical agent utility, on-chain intelligence, interactive entertainment, and sustainable economic infrastructure.
+ASCENSION builds complementary intelligence, utility, and interactive experiences around the AgenC ecosystem.
 
-The project is designed around progressive development, controlled production acceptance, transparent communication, and long-term ecosystem sustainability.
+The project is designed around progressive development, controlled production acceptance, transparent communication, practical utility, and long-term operational sustainability.
 
-The ASCENSION RPG will introduce an original futuristic universe inspired by AgenC lore, integrating agent progression, contracts, specialization, and persistent gameplay into the wider ASCENSION experience.
+**AgenC builds the infrastructure. ASCENSION builds intelligence around it.**
 
-Development progress does not imply guaranteed financial returns, token appreciation, or future rewards.
+The ASCENSION RPG will introduce an original futuristic universe inspired by AgenC lore, integrating agent progression, contracts, specialization, and persistent gameplay.
 
-ASCENSION is an independent community project and is not an official AgenC product.
+Sustainable Economy supports infrastructure, service quality, continued development, and future approved ecosystem contributions.
+
+Development progress does not imply guaranteed financial returns, token appreciation, commercial earnings, or future rewards.
+
+ASCENSION is an independent community project and is not an official AgenC, Solana, or Pump.fun product.
 
 ---
 
@@ -1391,6 +2465,15 @@ ASCENSION is an independent community project and is not an official AgenC produ
 **DEVELOPMENT HISTORY & EVOLUTION**
 
 **SEASON 00 // AWAKENING**
+
+![Production](https://img.shields.io/badge/PRODUCTION-v0.1.0-B49A70?style=for-the-badge&labelColor=101014)
+![Agent](https://img.shields.io/badge/AGENT_001-ONLINE-2E7D32?style=for-the-badge&labelColor=101014)
+
+**THE FOUNDATION IS COMPLETE.**
+
+**THE NETWORK IS ONLINE.**
+
+**THE NETWORK IS ASCENDING.**
 
 *Intelligence is not born. It evolves.*
 
